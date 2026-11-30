@@ -1408,13 +1408,16 @@ function findMatchingTest(testName, seriesId) {
 
   if (sId && window.testBackendIdMap) {
     let compKey = Object.keys(window.testBackendIdMap).find((key) => {
-      return key.startsWith(sId + "|") && testName.includes(key.split("|")[1]);
+      if (!key.startsWith(sId + "|")) return false;
+      const subKey = key.split("|")[1].toLowerCase().trim();
+      return testName.toLowerCase().trim() === subKey;
     });
     if (compKey) return compKey;
   }
 
   if (window.testBackendIdMap) {
-    return Object.keys(window.testBackendIdMap).find((key) => !key.includes("|") && testName.includes(key));
+    const tLower = testName.toLowerCase().trim();
+    return Object.keys(window.testBackendIdMap).find((key) => !key.includes("|") && key.toLowerCase().trim() === tLower);
   }
   return null;
 }
@@ -2864,7 +2867,18 @@ function confirmSubmit() {
   let testSeriesId = pendingTestSeriesId || (typeof currentTestListId !== "undefined" ? currentTestListId : "") || (typeof currentDetailId !== "undefined" ? currentDetailId : "") || "";
   const currentTitle = (document.getElementById("playerTopTitle").textContent || "").trim();
   if (!testSeriesId && window.apexTestRegistry && Array.isArray(window.apexTestRegistry)) {
-    const reg = window.apexTestRegistry.find(tr => tr.name === currentTitle || currentTitle.includes(tr.name));
+    const curBracket = currentTitle.match(/\(([^)]+)\)/);
+    const curBracketLower = curBracket ? curBracket[1].trim().toLowerCase() : null;
+    const curLower = currentTitle.toLowerCase();
+    const reg = window.apexTestRegistry.find(tr => {
+      if (!tr || !tr.name) return false;
+      const trLower = tr.name.toLowerCase();
+      if (tr.name === currentTitle || trLower === curLower) return true;
+      if (curBracketLower && trLower === curBracketLower) return true;
+      const trBr = tr.name.match(/\(([^)]+)\)/);
+      if (trBr && curBracketLower && trBr[1].trim().toLowerCase() === curBracketLower) return true;
+      return false;
+    });
     if (reg && reg.series) testSeriesId = reg.series;
   }
 
@@ -3007,29 +3021,54 @@ function openPastResult(testName, seriesId) {
     currentDetailId = seriesId;
   }
 
+  // 1. Strict series-matched search:
+  // First pass: Exact match on full testName (case-insensitive)
   let result = allRev.find(r => {
     if (!r || !r.testName) return false;
     if (seriesId && typeof isResultForSeries === 'function' && !isResultForSeries(r, seriesId)) return false;
     const rSeriesId = (r.seriesId && r.seriesId !== 'undefined' && r.seriesId !== 'null') ? String(r.seriesId).trim() : null;
     if (seriesId && rSeriesId && rSeriesId !== String(seriesId)) return false;
     const rLower = r.testName.trim().toLowerCase();
-    if (r.testName === testName || rLower === testLower) return true;
-    if (bracketLower && rLower === bracketLower) return true;
-    const rBr = r.testName.match(/\(([^)]+)\)/);
-    if (rBr) {
-      const rBrLower = rBr[1].trim().toLowerCase();
-      if (bracketLower && rBrLower === bracketLower) return true;
-      if (testLower.includes(rBrLower)) return true;
-    }
-    return false;
+    return r.testName === testName || rLower === testLower;
   });
 
+  // Second pass: Exact bracket match (no loose substring .includes())
+  if (!result && bracketLower) {
+    result = allRev.find(r => {
+      if (!r || !r.testName) return false;
+      if (seriesId && typeof isResultForSeries === 'function' && !isResultForSeries(r, seriesId)) return false;
+      const rSeriesId = (r.seriesId && r.seriesId !== 'undefined' && r.seriesId !== 'null') ? String(r.seriesId).trim() : null;
+      if (seriesId && rSeriesId && rSeriesId !== String(seriesId)) return false;
+      const rLower = r.testName.trim().toLowerCase();
+      if (rLower === bracketLower) return true;
+      const rBr = r.testName.match(/\(([^)]+)\)/);
+      if (rBr) {
+        const rBrLower = rBr[1].trim().toLowerCase();
+        if (rBrLower === bracketLower) return true;
+      }
+      return false;
+    });
+  }
+
+  // Fallback if seriesId wasn't stored on older results:
   if (!result) {
     result = allRev.find(r => {
       if (!r || !r.testName) return false;
       const rLower = r.testName.trim().toLowerCase();
-      if (r.testName === testName || rLower === testLower) return true;
-      if (bracketLower && rLower === bracketLower) return true;
+      return r.testName === testName || rLower === testLower;
+    });
+  }
+
+  if (!result && bracketLower) {
+    result = allRev.find(r => {
+      if (!r || !r.testName) return false;
+      const rLower = r.testName.trim().toLowerCase();
+      if (rLower === bracketLower) return true;
+      const rBr = r.testName.match(/\(([^)]+)\)/);
+      if (rBr) {
+        const rBrLower = rBr[1].trim().toLowerCase();
+        if (rBrLower === bracketLower) return true;
+      }
       return false;
     });
   }
@@ -3087,29 +3126,54 @@ function openSolutionMode(testName, seriesId) {
   const targetLower = cleanName.toLowerCase();
   const targetSeriesId = seriesId || (lastResult && lastResult.seriesId) || pendingTestSeriesId || (typeof currentTestListId !== "undefined" ? currentTestListId : "");
 
+  // 1. Strict series-matched search:
+  // First pass: Exact match on full testName (case-insensitive)
   let result = allRev.find(r => {
     if (!r || !r.testName) return false;
     if (targetSeriesId && typeof isResultForSeries === 'function' && !isResultForSeries(r, targetSeriesId)) return false;
     const rSeriesId = (r.seriesId && r.seriesId !== 'undefined' && r.seriesId !== 'null') ? String(r.seriesId).trim() : null;
     if (targetSeriesId && rSeriesId && rSeriesId !== String(targetSeriesId)) return false;
     const rLower = r.testName.trim().toLowerCase();
-    if (rLower === targetLower) return true;
-    if (bracketLower && rLower === bracketLower) return true;
-    const rBr = r.testName.match(/\(([^)]+)\)/);
-    if (rBr) {
-      const rBrLower = rBr[1].trim().toLowerCase();
-      if (bracketLower && rBrLower === bracketLower) return true;
-      if (targetLower.includes(rBrLower)) return true;
-    }
-    return false;
+    return rLower === targetLower;
   });
 
+  // Second pass: Exact bracket match (no loose substring .includes())
+  if (!result && bracketLower) {
+    result = allRev.find(r => {
+      if (!r || !r.testName) return false;
+      if (targetSeriesId && typeof isResultForSeries === 'function' && !isResultForSeries(r, targetSeriesId)) return false;
+      const rSeriesId = (r.seriesId && r.seriesId !== 'undefined' && r.seriesId !== 'null') ? String(r.seriesId).trim() : null;
+      if (targetSeriesId && rSeriesId && rSeriesId !== String(targetSeriesId)) return false;
+      const rLower = r.testName.trim().toLowerCase();
+      if (rLower === bracketLower) return true;
+      const rBr = r.testName.match(/\(([^)]+)\)/);
+      if (rBr) {
+        const rBrLower = rBr[1].trim().toLowerCase();
+        if (rBrLower === bracketLower) return true;
+      }
+      return false;
+    });
+  }
+
+  // Fallback if seriesId wasn't stored on older results:
   if (!result) {
     result = allRev.find(r => {
       if (!r || !r.testName) return false;
       const rLower = r.testName.trim().toLowerCase();
-      if (rLower === targetLower) return true;
-      if (bracketLower && rLower === bracketLower) return true;
+      return rLower === targetLower;
+    });
+  }
+
+  if (!result && bracketLower) {
+    result = allRev.find(r => {
+      if (!r || !r.testName) return false;
+      const rLower = r.testName.trim().toLowerCase();
+      if (rLower === bracketLower) return true;
+      const rBr = r.testName.match(/\(([^)]+)\)/);
+      if (rBr) {
+        const rBrLower = rBr[1].trim().toLowerCase();
+        if (rBrLower === bracketLower) return true;
+      }
       return false;
     });
   }
@@ -3200,8 +3264,17 @@ function getTestBreakdown(testName, questions, userAnswers) {
 
   const cleanName = (testName || "").trim();
   const lowerName = cleanName.toLowerCase();
+  const bracketMatch = cleanName.match(/\(([^)]+)\)/);
+  const bracketLower = bracketMatch ? bracketMatch[1].trim().toLowerCase() : null;
   const regTest = (window.apexTestRegistry && Array.isArray(window.apexTestRegistry))
-    ? window.apexTestRegistry.find(t => t.name === cleanName || (t.name && t.name.toLowerCase() === lowerName) || cleanName.includes(t.name) || (t.name && t.name.includes(cleanName)))
+    ? (window.apexTestRegistry.find(t => t.name === cleanName || (t.name && t.name.toLowerCase() === lowerName)) ||
+       (bracketLower ? window.apexTestRegistry.find(t => {
+         if (!t || !t.name) return false;
+         const tLower = t.name.toLowerCase();
+         if (tLower === bracketLower) return true;
+         const tBr = t.name.match(/\(([^)]+)\)/);
+         return tBr && tBr[1].trim().toLowerCase() === bracketLower;
+       }) : null))
     : null;
 
   const isNeet = /neet|biotechnology|biology/i.test(cleanName) || (regTest && regTest.series === "neet-ug-practice");

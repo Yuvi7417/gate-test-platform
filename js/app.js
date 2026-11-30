@@ -9818,7 +9818,7 @@ window.findEETestResult = function (test, seriesId = "ee-gate-pyq-2027") {
       if (rSeriesId && seriesId && rSeriesId !== String(seriesId)) return false;
       const m = r.testName.match(/\(([^)]+)\)/);
       if (m && m[1].toLowerCase().trim() === target) return true;
-      if (r.testName.toLowerCase().includes(target)) return true;
+      if (r.testName.toLowerCase().trim() === target) return true;
       return false;
     });
     if (found) return found;
