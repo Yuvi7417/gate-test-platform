@@ -1564,7 +1564,7 @@ function renderBookmarks() {
         ${optsHtml}
         <div class="bm-card-actions">
           <button id="bm-ans-btn-${cardIdx}" class="bm-btn-ans" onclick="toggleBookmarkAnswer(${cardIdx})">Show Ans</button>
-          <button class="bm-btn-saved" onclick="removeBookmark('${safeKey}')">&#9989; Saved</button>
+          <button class="bm-btn-saved" onclick="removeBookmark('${safeKey}')">Remove</button>
         </div>
         <div id="bm-ans-${cardIdx}" class="bm-ans-box">
           <div class="bm-ans-title">Correct Answer: ${corrInfo.label}</div>
@@ -1575,7 +1575,7 @@ function renderBookmarks() {
       bodyHtml = `
         <div class="bm-q-text">${b.text || "Saved question preview unavailable."}</div>
         <div class="bm-card-actions">
-          <button class="bm-btn-saved" onclick="removeBookmark('${safeKey}')">&#9989; Saved</button>
+          <button class="bm-btn-saved" onclick="removeBookmark('${safeKey}')">Remove</button>
         </div>
       `;
     }
