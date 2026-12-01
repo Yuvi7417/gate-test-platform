@@ -1722,6 +1722,10 @@ async function fetchCloudBookmarks() {
     if (data.success) {
       cloudBookmarks = data.bookmarks;
       localStorage.setItem("apex_bookmarks", JSON.stringify(cloudBookmarks));
+      const bmView = document.getElementById("view-bookmarks");
+      if (bmView && bmView.classList.contains("active") && typeof renderBookmarks === "function") {
+        renderBookmarks();
+      }
     }
   } catch (err) { console.error(err); }
 }
@@ -2451,7 +2455,7 @@ function togglePlayerBookmark() {
     fetch('/api/sync/bookmark', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer ${token}` },
-      body: JSON.stringify({ testId, qKey, qIndex: playerCurrent, isBookmarked })
+      body: JSON.stringify(payload)
     }).catch(e => console.error("Bookmark sync error:", e));
   }
 }
@@ -4022,10 +4026,18 @@ window.toggleModalBookmark = function(idx, testName) {
 
   const token = (typeof localStorage !== 'undefined') ? localStorage.getItem('apexcore_token') : null;
   if (token) {
+    const bmObj = cloudBookmarks[qKey];
     fetch('/api/sync/bookmark', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer ${token}` },
-      body: JSON.stringify({ testId: testName, qKey, qIndex: idx, isBookmarked })
+      body: JSON.stringify({
+        testId: testName,
+        qKey,
+        qIndex: idx,
+        isBookmarked,
+        text: isBookmarked && bmObj ? bmObj.text : "",
+        subject: isBookmarked && bmObj ? bmObj.subject : ""
+      })
     }).catch(e => console.error(e));
   }
 

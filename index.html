@@ -13,7 +13,7 @@
     href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap"
     rel="stylesheet">
   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-  <link rel="stylesheet" href="css/style.css?v=24">
+  <link rel="stylesheet" href="css/style.css?v=25">
   <style>
     /* Security Styles */
     body {
@@ -409,23 +409,21 @@
         <div class="crumb"><a href="#" onclick="showView('home');return false;">Home</a><span class="sep">/</span><span
             class="current">Bookmarks</span></div>
         <div class="page-title">My Bookmarks</div>
-        <div style="background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.1);">
-          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
-            <h3 style="margin: 0; color: #334155;">Saved Questions</h3>
-            <select id="bookmarkSubjectFilter" onchange="renderBookmarks()"
-              style="padding: 8px; border-radius: 4px; border: 1px solid #cbd5e1; background: #fff; font-size: 14px;">
-              <option value="All">All Subjects</option>
-              <option value="Civil Engineering">Civil Engineering</option>
-              <option value="Computer Science">Computer Science</option>
-              <option value="Electronics & Communication">Electronics & Communication</option>
-              <option value="Electrical Engineering">Electrical Engineering</option>
-              <option value="Mechanical Engineering">Mechanical Engineering</option>
-              <option value="DATA SCIENCE AND ARTIFICIAL INTELLIGENCE">Data Science (DA)</option>
-            </select>
+
+        <div class="bm-toolbar">
+          <div class="bm-subjects-wrap">
+            <span class="bm-subjects-label">Subjects:</span>
+            <div id="bookmarkSubjectPills" class="bm-pills"></div>
           </div>
-          <div id="bookmarkContainer" style="display: flex; flex-direction: column; gap: 15px;">
+          <div class="bm-toolbar-right">
+            <span id="bookmarkTotalCount" class="bm-total-count">0 Saved Qs</span>
+            <button id="attemptBookmarkedBtn" class="bm-attempt-btn" onclick="attemptBookmarkedSubject()" style="display: none;">
+              🚀 Attempt Subject
+            </button>
           </div>
         </div>
+
+        <div id="bookmarkContainer" class="bm-list"></div>
       </section>
 
       <!-- ===================== CONTACT VIEW ===================== -->

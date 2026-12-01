@@ -1335,51 +1335,278 @@ function openDetail(id, pushHistory = true) {
 }
 
 // Bookmark Logic
-function renderBookmarks() {
-  const container = document.getElementById("bookmarkContainer");
-  const filterSelect = document.getElementById("bookmarkSubjectFilter");
+window._activeBookmarkSubject = window._activeBookmarkSubject || "All";
+window._resolvedBookmarkList = [];
 
-  if (!container || !filterSelect) return;
+function resolveBookmarkedQuestion(testId, qIndex) {
+  if (!testId || qIndex === undefined || qIndex === null) return null;
+  const idx = Number(qIndex);
+  if (isNaN(idx) || idx < 0) return null;
 
-  const filter = filterSelect.value;
-  container.innerHTML = "";
+  const cleanTestId = String(testId).replace(/^Solutions:\s*/i, "").trim();
 
-  let bookmarks = JSON.parse(localStorage.getItem("apex_bookmarks") || "{}");
-  let items = Object.entries(bookmarks).map(([key, val]) => ({ key, ...val }));
-
-  if (filter !== "All") {
-    items = items.filter(b => b.subject === filter);
+  if (typeof window.findTestDefinition === "function") {
+    const def = window.findTestDefinition(cleanTestId);
+    if (def && Array.isArray(def.questions) && def.questions[idx]) {
+      return def.questions[idx];
+    }
   }
 
-  if (items.length === 0) {
-    container.innerHTML = `<div style="padding: 20px; text-align: center; color: #64748b;">No saved questions found.</div>`;
+  if (typeof window.findMatchingTest === "function" && window.testBackendIdMap && window.testMap) {
+    const testKey = window.findMatchingTest(cleanTestId);
+    if (testKey) {
+      const backendTestId = window.testBackendIdMap[testKey];
+      if (backendTestId && Array.isArray(window.testMap[backendTestId]) && window.testMap[backendTestId][idx]) {
+        return window.testMap[backendTestId][idx];
+      }
+    }
+  }
+
+  if (Array.isArray(window.apexTestRegistry)) {
+    const lower = cleanTestId.toLowerCase();
+    const reg = window.apexTestRegistry.find(t => t && t.name && t.name.toLowerCase() === lower);
+    if (reg && Array.isArray(reg.questions) && reg.questions[idx]) {
+      return reg.questions[idx];
+    }
+  }
+
+  return null;
+}
+
+function getBookmarkSubjectTag(b, q) {
+  const src = (((q && q.subject) || "") + " " + (b.testId || "")).toLowerCase();
+  if (/operating\s*system|\bos\b/.test(src)) return "OS";
+  if (/computer\s*network|\bcn\b/.test(src)) return "CN";
+  if (/dbms|database/.test(src)) return "DBMS";
+  if (/theory\s*of\s*computation|\btoc\b|automata/.test(src)) return "TOC";
+  if (/compiler|\bcd\b/.test(src)) return "CD";
+  if (/\bcoa\b|organization|architecture/.test(src)) return "COA";
+  if (/digital\s*logic|\bdld\b/.test(src)) return "DLD";
+  if (/algorithm|\balgo\b/.test(src)) return "Algo";
+  if (/data\s*structure|\bds\b/.test(src)) return "DS";
+  if (/c[\s-]*program|\bc\s*prog\b/.test(src)) return "C-Prog";
+  if (/discrete\s*math/.test(src)) return "DM";
+  if (/math/.test(src)) return "Engg Math";
+  if (/aptitude/.test(src)) return "Aptitude";
+  if (/physics/.test(src)) return "Physics";
+  if (/chemistry/.test(src)) return "Chemistry";
+  if (/biology|botany|zoology/.test(src)) return "Biology";
+  if (b.subject && b.subject !== "General") return b.subject;
+  return "General";
+}
+
+function getBookmarkCorrectInfo(q) {
+  if (!q) return { label: "N/A", indices: [] };
+  const raw = q.correct !== undefined ? q.correct : q.answer;
+  if (raw === undefined || raw === null) return { label: "N/A", indices: [] };
+
+  if (q.type === "NAT") {
+    const label = Array.isArray(raw) ? raw.join(" to ") : String(raw);
+    return { label, indices: [] };
+  }
+
+  const toIdx = (v) => {
+    if (typeof v === "number") return v;
+    const s = String(v).trim().toUpperCase();
+    if (/^[A-Z]$/.test(s)) return s.charCodeAt(0) - 65;
+    const n = parseInt(s, 10);
+    return isNaN(n) ? -1 : n;
+  };
+
+  const arr = Array.isArray(raw) ? raw : [raw];
+  const indices = arr.map(toIdx).filter(i => i >= 0);
+  const label = indices.length > 0
+    ? indices.map(i => String.fromCharCode(65 + i)).join(", ")
+    : String(raw);
+  return { label, indices };
+}
+
+window.selectBookmarkSubject = function (subj) {
+  window._activeBookmarkSubject = subj;
+  renderBookmarks();
+};
+
+window.toggleBookmarkAnswer = function (cardIdx) {
+  const box = document.getElementById("bm-ans-" + cardIdx);
+  const btn = document.getElementById("bm-ans-btn-" + cardIdx);
+  const card = document.getElementById("bm-card-" + cardIdx);
+  if (!box || !btn) return;
+
+  const isShown = box.classList.toggle("show");
+  btn.textContent = isShown ? "Hide Ans" : "Show Ans";
+
+  if (card) {
+    const corrStr = card.getAttribute("data-correct-indices") || "";
+    const corrIndices = corrStr ? corrStr.split(",").map(x => parseInt(x, 10)) : [];
+    card.querySelectorAll(".bm-opt-item").forEach((el, oi) => {
+      if (isShown && corrIndices.includes(oi)) {
+        el.classList.add("correct-highlight");
+      } else {
+        el.classList.remove("correct-highlight");
+      }
+    });
+  }
+
+  if (isShown && window.MathJax && window.MathJax.typesetPromise) {
+    window.MathJax.typesetPromise([box]).catch(() => {});
+  }
+};
+
+window.attemptBookmarkedSubject = function () {
+  const subj = window._activeBookmarkSubject || "All";
+  const list = (window._resolvedBookmarkList || []).filter(item => {
+    return item.q && (subj === "All" || item.subjTag === subj);
+  });
+
+  if (list.length === 0) {
+    alert("No full questions available to attempt for this subject.");
     return;
   }
 
-  items.reverse().forEach(b => {
-    const el = document.createElement("div");
-    el.style.border = "1px solid #e2e8f0";
-    el.style.borderRadius = "6px";
-    el.style.padding = "15px";
-    el.style.background = "#f8fafc";
+  const questions = list.map(item => item.q);
+  if (typeof window.startPlayer === "function") {
+    if (typeof pendingTestSeriesId !== "undefined") pendingTestSeriesId = "";
+    const title = subj === "All"
+      ? "Bookmarked Practice (All Subjects)"
+      : "Bookmarked Practice (" + subj + ")";
+    window.startPlayer(title, questions, false);
+  }
+};
 
-    el.innerHTML = `
-      <div style="font-size: 12px; color: #64748b; margin-bottom: 8px; text-transform: uppercase; font-weight: bold; display: flex; justify-content: space-between;">
-        <span>${b.subject} &bull; Bookmarked on ${b.date || "Unknown Date"}</span>
-        <span style="color: #3b82f6;">${b.testId} (Q${(b.qIndex !== undefined ? Number(b.qIndex) + 1 : "Unknown")})</span>
+function renderBookmarks() {
+  const container = document.getElementById("bookmarkContainer");
+  const pillsContainer = document.getElementById("bookmarkSubjectPills");
+  const countEl = document.getElementById("bookmarkTotalCount");
+  const attemptBtn = document.getElementById("attemptBookmarkedBtn");
+
+  if (!container) return;
+
+  let bookmarks = {};
+  try {
+    bookmarks = JSON.parse(localStorage.getItem("apex_bookmarks") || "{}");
+  } catch (e) {
+    bookmarks = {};
+  }
+
+  let items = Object.entries(bookmarks).map(([key, val]) => {
+    const q = resolveBookmarkedQuestion(val.testId, val.qIndex);
+    const subjTag = getBookmarkSubjectTag(val, q);
+    return { key, ...val, q, subjTag };
+  }).reverse();
+
+  window._resolvedBookmarkList = items;
+
+  const subjCounts = {};
+  items.forEach(item => {
+    subjCounts[item.subjTag] = (subjCounts[item.subjTag] || 0) + 1;
+  });
+
+  if (!window._activeBookmarkSubject || (window._activeBookmarkSubject !== "All" && !subjCounts[window._activeBookmarkSubject])) {
+    window._activeBookmarkSubject = "All";
+  }
+  const activeSubj = window._activeBookmarkSubject;
+
+  if (pillsContainer) {
+    const subjects = Object.keys(subjCounts).sort();
+    let pillsHtml = `<button class="bm-pill ${activeSubj === 'All' ? 'active' : ''}" onclick="selectBookmarkSubject('All')">All (${items.length})</button>`;
+    subjects.forEach(s => {
+      const safeS = s.replace(/'/g, "\\'");
+      pillsHtml += `<button class="bm-pill ${activeSubj === s ? 'active' : ''}" onclick="selectBookmarkSubject('${safeS}')">${s} (${subjCounts[s]})</button>`;
+    });
+    pillsContainer.innerHTML = pillsHtml;
+  }
+
+  const filtered = activeSubj === "All" ? items : items.filter(b => b.subjTag === activeSubj);
+
+  if (countEl) {
+    countEl.textContent = `${filtered.length} Saved Qs`;
+  }
+  if (attemptBtn) {
+    const hasAttemptable = filtered.some(b => !!b.q);
+    attemptBtn.style.display = hasAttemptable ? "inline-flex" : "none";
+  }
+
+  container.innerHTML = "";
+
+  if (filtered.length === 0) {
+    container.innerHTML = `<div class="bm-empty">No saved questions found.</div>`;
+    return;
+  }
+
+  filtered.forEach((b, cardIdx) => {
+    const q = b.q;
+    const qNumLabel = (b.qIndex !== undefined && !isNaN(Number(b.qIndex))) ? (Number(b.qIndex) + 1) : (cardIdx + 1);
+    const qType = q ? (q.type === "MCQ" ? "Multiple Choice" : (q.type || "Question")) : "Saved Question";
+    const cleanTestName = (b.testId || "").replace(/^Solutions:\s*/i, "").trim();
+    const safeKey = b.key.replace(/'/g, "\\'");
+    const corrInfo = getBookmarkCorrectInfo(q);
+
+    let bodyHtml = "";
+    if (q) {
+      let qImgHtml = q.image ? `<div style="margin: 10px 0;"><img src="${q.image}" alt="Question Image" style="max-width:100%; border-radius:6px;"></div>` : "";
+      let optsHtml = "";
+      if (Array.isArray(q.options) && q.options.length > 0 && q.type !== "NAT") {
+        optsHtml = `<div class="bm-options-list">` +
+          q.options.map((opt, oi) => {
+            const letter = String.fromCharCode(65 + oi);
+            return `<div class="bm-opt-item"><span class="bm-opt-label">${letter}.</span><div>${opt}</div></div>`;
+          }).join("") +
+          `</div>`;
+      }
+
+      const solHtml = q.solution
+        ? `<div class="bm-sol-content">${q.solution}</div>`
+        : `<div class="bm-sol-content" style="color:#64748b;">No detailed explanation available.</div>`;
+
+      bodyHtml = `
+        <div class="bm-q-text">${q.text || b.text || ""}</div>
+        ${qImgHtml}
+        ${optsHtml}
+        <div class="bm-card-actions">
+          <button id="bm-ans-btn-${cardIdx}" class="bm-btn-ans" onclick="toggleBookmarkAnswer(${cardIdx})">Show Ans</button>
+          <button class="bm-btn-saved" onclick="removeBookmark('${safeKey}')">&#9989; Saved</button>
+        </div>
+        <div id="bm-ans-${cardIdx}" class="bm-ans-box">
+          <div class="bm-ans-title">Correct Answer: ${corrInfo.label}</div>
+          ${solHtml}
+        </div>
+      `;
+    } else {
+      bodyHtml = `
+        <div class="bm-q-text">${b.text || "Saved question preview unavailable."}</div>
+        <div class="bm-card-actions">
+          <button class="bm-btn-saved" onclick="removeBookmark('${safeKey}')">&#9989; Saved</button>
+        </div>
+      `;
+    }
+
+    const card = document.createElement("div");
+    card.className = "bm-card";
+    card.id = "bm-card-" + cardIdx;
+    card.setAttribute("data-correct-indices", corrInfo.indices.join(","));
+    card.innerHTML = `
+      <div class="bm-card-head">
+        <div class="bm-head-badges">
+          <span class="bm-q-badge">Q#${qNumLabel}</span>
+          <span class="bm-meta-badge">${qType}</span>
+          <span class="bm-meta-badge">Saved: ${b.date || "Unknown"}</span>
+          <span class="bm-meta-badge bm-test-badge">${cleanTestName}</span>
+        </div>
+        <button class="bm-star-btn" title="Remove Bookmark" onclick="removeBookmark('${safeKey}')">&#9733;</button>
       </div>
-      <div style="font-size: 15px; color: #334155; line-height: 1.5; margin-bottom: 12px;">${b.text}</div>
-      <div style="display: flex; gap: 12px; align-items: center;">
-        <button onclick="viewBookmark('${b.testId}', ${(b.qIndex !== undefined ? Number(b.qIndex) + 1 : 0)})" style="background: #3b82f6; border: none; color: #fff; font-size: 13px; font-weight: 500; cursor: pointer; padding: 6px 12px; border-radius: 4px;">
-          View Full Question
-        </button>
-        <button onclick="removeBookmark('${b.key}')" style="background: none; border: none; color: #ef4444; font-size: 13px; font-weight: 500; cursor: pointer; padding: 6px 0;">
-          Remove Bookmark
-        </button>
+      <div class="bm-card-body">
+        ${bodyHtml}
       </div>
     `;
-    container.appendChild(el);
+    container.appendChild(card);
   });
+
+  if (window.MathJax && window.MathJax.typesetPromise) {
+    window.MathJax.typesetPromise([container]).catch(() => {});
+  }
+  if (window.Prism && window.Prism.highlightAllUnder) {
+    window.Prism.highlightAllUnder(container);
+  }
 }
 
 function removeBookmark(key) {
