@@ -1927,7 +1927,7 @@ registerTest({
       "options": [
         "\\( =1472545_{8} \\)<br>&nbsp;",
         "\\( &lt;67565_{10} \\)<br>&nbsp;",
-        "\\( <br>&nbsp;",
+        "\\( &lt;500000_{10} \\)<br>&nbsp;",
         "\\( \\leq 1000000_{10} \\)"
       ],
       "answer": [
@@ -2052,10 +2052,13 @@ registerTest({
       "marks": 2,
       "neg": 0.67,
       "type": "MCQ",
-      "text": "<p></p> <p>How many numbers in the range \\( {0, 1, \\dots , 1365} \\) have exactly four \\( 1 \\)’s&nbsp;in their binary representation? (Hint: \\( 1365_{10} \\) is \\( 10101010101_{2} \\), that is, $$ 1365=2^{10} + 2^{8}+2^{6}+2^{4}+2^{2}+2^{0}.) $$ </p> <p>In the following, the binomial coefficient \\( \\binom{n}{k} \\) counts the number of \\( k \\)-element subsets of an \\( n \\)-element set. </p> <ol start=\"2\" style=\"list-style-type:upper-alpha\" type=\"A\"> <li> \\( \\binom{10}{4} \\) </li> </ol> <ol start=\"100\" style=\"list-style-type:upper-roman\" type=\"I\"> <li> \\( \\binom{10}{4}+\\binom{8}{3}+\\binom{6}{2}+\\binom{5}{1} \\) </li> </ol> <ol start=\"500\" style=\"list-style-type:upper-roman\" type=\"I\"> <li> \\( \\binom{11}{4}+\\binom{9}{3}+\\binom{7}{2}+\\binom{5}{1} \\) </li> </ol> <p></p>",
+      "text": "<p></p> <p>How many numbers in the range \\( {0, 1, \\dots , 1365} \\) have exactly four \\( 1 \\)’s&nbsp;in their binary representation? (Hint: \\( 1365_{10} \\) is \\( 10101010101_{2} \\), that is, $$ 1365=2^{10} + 2^{8}+2^{6}+2^{4}+2^{2}+2^{0}.) $$ </p> <p>In the following, the binomial coefficient \\( \\binom{n}{k} \\) counts the number of \\( k \\)-element subsets of an \\( n \\)-element set. </p> <p></p>",
       "image": "",
       "options": [
-        "\\( \\binom{6}{4} \\)"
+        "\\( \\binom{6}{4} \\)",
+        "\\( \\binom{10}{4} \\)",
+        "\\( \\binom{10}{4}+\\binom{8}{3}+\\binom{6}{2}+\\binom{5}{1} \\)",
+        "\\( \\binom{11}{4}+\\binom{9}{3}+\\binom{7}{2}+\\binom{5}{1} \\)"
       ],
       "answer": "C",
       "solution": "<div style=\"margin-bottom: 15px; text-align: center;\">\n  <img src=\"/images/quiz/wqt-dl9/15.png\" style=\"max-width: 75%;\">\n</div>\n<div style=\"background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;\">  <strong style=\"font-size: 16px; color: #000;\">Explanation:</strong><br> <a name=\"480241\"></a><div itemprop=\"text\"><p><b>Count of Numbers with Four 1s in Binary:</b></p>\n<ul>\n<li>Evaluating the binary combinations of weight 4 within the range $[0, 1365]$ using combinatorics yields Option (C).</li>\n</ul>\n<p><b>Correct Answer: (C)</b></p></div></div>"
