@@ -2486,6 +2486,186 @@ window.NEET_SUBJECTS = [
     regex: /(test series for neet|aakash)/i
   },
   {
+    id: "neet_phys_laws_motion",
+    name: "Physics: Laws of Motion (Chapter Drill & PYQs)",
+    iconType: "svg",
+    iconVal: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="2"/><path d="M12 2a10 5 0 0 1 0 20 10 5 0 0 1 0-20"/><path d="M2 12a5 10 0 0 1 20 0 5 10 0 0 1-20 0"/></svg>`,
+    iconBg: "#dbeafe",
+    iconColor: "#2563eb",
+    regex: /laws of motion/i
+  },
+  {
+    id: "neet_phys_motion_plane",
+    name: "Physics: Motion in a Plane (Chapter Drill & PYQs)",
+    iconType: "svg",
+    iconVal: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="2"/><path d="M12 2a10 5 0 0 1 0 20 10 5 0 0 1 0-20"/><path d="M2 12a5 10 0 0 1 20 0 5 10 0 0 1-20 0"/></svg>`,
+    iconBg: "#dbeafe",
+    iconColor: "#2563eb",
+    regex: /motion in a plane/i
+  },
+  {
+    id: "neet_phys_motion_line",
+    name: "Physics: Motion in a Straight Line (Chapter Drill & PYQs)",
+    iconType: "svg",
+    iconVal: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="2"/><path d="M12 2a10 5 0 0 1 0 20 10 5 0 0 1 0-20"/><path d="M2 12a5 10 0 0 1 20 0 5 10 0 0 1-20 0"/></svg>`,
+    iconBg: "#dbeafe",
+    iconColor: "#2563eb",
+    regex: /motion in a straight line/i
+  },
+  {
+    id: "neet_phys_wave_optics",
+    name: "Physics: Wave Optics (Chapter Drill & PYQs)",
+    iconType: "svg",
+    iconVal: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="2"/><path d="M12 2a10 5 0 0 1 0 20 10 5 0 0 1 0-20"/><path d="M2 12a5 10 0 0 1 20 0 5 10 0 0 1-20 0"/></svg>`,
+    iconBg: "#dbeafe",
+    iconColor: "#2563eb",
+    regex: /wave optics/i
+  },
+  {
+    id: "neet_chem_structure_atom",
+    name: "Chemistry: Structure of Atom (Chapter Drill & PYQs)",
+    iconType: "svg",
+    iconVal: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 3h6M10 3v6l-4 8a2 2 0 0 0 2 3h8a2 2 0 0 0 2-3l-4-8V3"/></svg>`,
+    iconBg: "#fef3c7",
+    iconColor: "#d97706",
+    regex: /structure of atom/i
+  },
+  {
+    id: "neet_bio_living_world",
+    name: "Biology: The Living World (Chapter Drill & PYQs)",
+    iconType: "svg",
+    iconVal: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>`,
+    iconBg: "#dcfce7",
+    iconColor: "#16a34a",
+    regex: /the living world/i
+  },
+  {
+    id: "neet_bio_classification",
+    name: "Biology: Biological Classification (Chapter Drill & PYQs)",
+    iconType: "svg",
+    iconVal: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>`,
+    iconBg: "#dcfce7",
+    iconColor: "#16a34a",
+    regex: /biological classification/i
+  },
+  {
+    id: "neet_bio_plant_kingdom",
+    name: "Biology: Plant Kingdom (Chapter Drill & PYQs)",
+    iconType: "svg",
+    iconVal: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>`,
+    iconBg: "#dcfce7",
+    iconColor: "#16a34a",
+    regex: /plant kingdom/i
+  },
+  {
+    id: "neet_bio_morphology",
+    name: "Biology: Morphology of Flowering Plants (Chapter Drill & PYQs)",
+    iconType: "svg",
+    iconVal: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>`,
+    iconBg: "#dcfce7",
+    iconColor: "#16a34a",
+    regex: /morphology of flowering plants/i
+  },
+  {
+    id: "neet_bio_anatomy",
+    name: "Biology: Anatomy of Flowering Plants (Chapter Drill & PYQs)",
+    iconType: "svg",
+    iconVal: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>`,
+    iconBg: "#dcfce7",
+    iconColor: "#16a34a",
+    regex: /anatomy of flowering plants/i
+  },
+  {
+    id: "neet_bio_cell_unit",
+    name: "Biology: Cell: The Unit of Life (Chapter Drill & PYQs)",
+    iconType: "svg",
+    iconVal: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/></svg>`,
+    iconBg: "#e0f2fe",
+    iconColor: "#0284c7",
+    regex: /cell: the unit of life/i
+  },
+  {
+    id: "neet_bio_biomolecules",
+    name: "Biology: Biomolecules (Chapter Drill & PYQs)",
+    iconType: "svg",
+    iconVal: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 3h6M10 3v6l-4 8a2 2 0 0 0 2 3h8a2 2 0 0 0 2-3l-4-8V3"/></svg>`,
+    iconBg: "#ede9fe",
+    iconColor: "#7c3aed",
+    regex: /biomolecules/i
+  },
+  {
+    id: "neet_bio_cell_cycle",
+    name: "Biology: Cell Cycle and Cell Division (Chapter Drill & PYQs)",
+    iconType: "svg",
+    iconVal: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/></svg>`,
+    iconBg: "#e0f2fe",
+    iconColor: "#0284c7",
+    regex: /cell cycle and cell division/i
+  },
+  {
+    id: "neet_bio_photosynthesis",
+    name: "Biology: Photosynthesis in Higher Plants (Chapter Drill & PYQs)",
+    iconType: "svg",
+    iconVal: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>`,
+    iconBg: "#dcfce7",
+    iconColor: "#16a34a",
+    regex: /photosynthesis in higher plants/i
+  },
+  {
+    id: "neet_bio_respiration",
+    name: "Biology: Respiration in Plants (Chapter Drill & PYQs)",
+    iconType: "svg",
+    iconVal: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>`,
+    iconBg: "#dcfce7",
+    iconColor: "#16a34a",
+    regex: /respiration in plants/i
+  },
+  {
+    id: "neet_bio_plant_growth",
+    name: "Biology: Plant Growth and Development (Chapter Drill & PYQs)",
+    iconType: "svg",
+    iconVal: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>`,
+    iconBg: "#dcfce7",
+    iconColor: "#16a34a",
+    regex: /plant growth and development/i
+  },
+  {
+    id: "neet_bio_sexual_reprod",
+    name: "Biology: Sexual Reproduction in Flowering Plants (Chapter Drill & PYQs)",
+    iconType: "svg",
+    iconVal: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>`,
+    iconBg: "#fce7f3",
+    iconColor: "#db2777",
+    regex: /sexual reproduction in flowering plants/i
+  },
+  {
+    id: "neet_bio_reproductive_health",
+    name: "Biology: Reproductive Health (Chapter Drill & PYQs)",
+    iconType: "svg",
+    iconVal: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>`,
+    iconBg: "#ffe4e6",
+    iconColor: "#e11d48",
+    regex: /reproductive health/i
+  },
+  {
+    id: "neet_bio_human_health",
+    name: "Biology: Human Health and Diseases (Chapter Drill & PYQs)",
+    iconType: "svg",
+    iconVal: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>`,
+    iconBg: "#ffe4e6",
+    iconColor: "#e11d48",
+    regex: /human health and diseases/i
+  },
+  {
+    id: "neet_bio_microbes",
+    name: "Biology: Microbes in Human Welfare (Chapter Drill & PYQs)",
+    iconType: "svg",
+    iconVal: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/></svg>`,
+    iconBg: "#d1fae5",
+    iconColor: "#059669",
+    regex: /microbes in human welfare/i
+  },
+  {
     id: "neet_bio_principles",
     name: "Biotechnology: Principles and Processes (Chapter Drill & PYQs)",
     iconType: "svg",
@@ -2513,6 +2693,24 @@ window.NEET_SUBJECTS = [
     regex: /(organisms and populations|organisms & populations|ecology.*population)/i
   },
   {
+    id: "neet_bio_ecosystem",
+    name: "Ecology: Ecosystem (Chapter Drill & PYQs)",
+    iconType: "svg",
+    iconVal: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>`,
+    iconBg: "#fef3c7",
+    iconColor: "#d97706",
+    regex: /ecosystem/i
+  },
+  {
+    id: "neet_bio_biodiversity",
+    name: "Ecology: Biodiversity and Conservation (Chapter Drill & PYQs)",
+    iconType: "svg",
+    iconVal: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>`,
+    iconBg: "#fef3c7",
+    iconColor: "#d97706",
+    regex: /biodiversity and conservation/i
+  },
+  {
     id: "neet_genetics",
     name: "Genetics & Molecular Basis of Inheritance",
     iconType: "svg",
@@ -2521,46 +2719,6 @@ window.NEET_SUBJECTS = [
     iconColor: "#7c3aed",
     comingSoon: true,
     regex: /(genetics|molecular basis|inheritance)/i
-  },
-  {
-    id: "neet_plant",
-    name: "Plant Physiology & Photosynthesis",
-    iconType: "svg",
-    iconVal: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>`,
-    iconBg: "#dcfce7",
-    iconColor: "#16a34a",
-    comingSoon: true,
-    regex: /(plant physiology|photosynthesis|respiration in plants)/i
-  },
-  {
-    id: "neet_human",
-    name: "Human Physiology & Health",
-    iconType: "svg",
-    iconVal: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>`,
-    iconBg: "#ffe4e6",
-    iconColor: "#e11d48",
-    comingSoon: true,
-    regex: /(human physiology|human health|locomotion|neural control)/i
-  },
-  {
-    id: "neet_physics",
-    name: "NEET Physics - Mechanics, Optics & Modern Physics",
-    iconType: "svg",
-    iconVal: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="2"/><path d="M12 2a10 5 0 0 1 0 20 10 5 0 0 1 0-20"/><path d="M2 12a5 10 0 0 1 20 0 5 10 0 0 1-20 0"/></svg>`,
-    iconBg: "#dbeafe",
-    iconColor: "#2563eb",
-    comingSoon: true,
-    regex: /(neet physics|mechanics|optics|modern physics)/i
-  },
-  {
-    id: "neet_chemistry",
-    name: "NEET Chemistry - Organic, Inorganic & Physical",
-    iconType: "svg",
-    iconVal: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 3h6M10 3v6l-4 8a2 2 0 0 0 2 3h8a2 2 0 0 0 2-3l-4-8V3"/></svg>`,
-    iconBg: "#fef3c7",
-    iconColor: "#d97706",
-    comingSoon: true,
-    regex: /(neet chemistry|organic chemistry|inorganic chemistry|physical chemistry)/i
   }
 ];
 
