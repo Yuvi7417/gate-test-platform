@@ -2429,8 +2429,11 @@ function togglePlayerBookmark() {
     let previewText = plainText.textContent || plainText.innerText || "";
     if (previewText.length > 150) previewText = previewText.substring(0, 150) + "...";
 
+    const activeSeriesId = (typeof pendingTestSeriesId !== "undefined" && pendingTestSeriesId) || (typeof currentTestListId !== "undefined" && currentTestListId) || "";
+
     cloudBookmarks[qKey] = {
       testId: testId,
+      seriesId: activeSeriesId,
       qIndex: playerCurrent,
       text: previewText,
       subject: subject,
@@ -2446,6 +2449,7 @@ function togglePlayerBookmark() {
   if (token) {
     const payload = {
       testId,
+      seriesId: isBookmarked ? cloudBookmarks[qKey].seriesId : "",
       qKey,
       qIndex: playerCurrent,
       isBookmarked,
@@ -4011,8 +4015,11 @@ window.toggleModalBookmark = function(idx, testName) {
     let previewText = plainText.textContent || plainText.innerText || "";
     if (previewText.length > 150) previewText = previewText.substring(0, 150) + "...";
 
+    const activeSeriesId = (typeof lastResult !== "undefined" && lastResult && lastResult.seriesId) || (typeof pendingTestSeriesId !== "undefined" && pendingTestSeriesId) || (typeof currentTestListId !== "undefined" && currentTestListId) || "";
+
     cloudBookmarks[qKey] = {
       testId: testName,
+      seriesId: activeSeriesId,
       qIndex: idx,
       text: previewText,
       subject: subject,
@@ -4032,6 +4039,7 @@ window.toggleModalBookmark = function(idx, testName) {
       headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer ${token}` },
       body: JSON.stringify({
         testId: testName,
+        seriesId: isBookmarked && bmObj ? bmObj.seriesId : "",
         qKey,
         qIndex: idx,
         isBookmarked,

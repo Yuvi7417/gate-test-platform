@@ -75,6 +75,7 @@ const Answer = mongoose.model('Answer', answerSchema);
 const bookmarkSchema = new mongoose.Schema({
   userId: { type: mongoose.Schema.Types.ObjectId, ref: 'User' },
   testId: String,
+  seriesId: String,
   qKey: String, // testId_Q0
   qIndex: Number,
   text: String,
@@ -1083,11 +1084,11 @@ app.delete('/api/answers/:id', authenticateToken, async (req, res) => {
 
 app.post('/api/sync/bookmark', authenticateToken, async (req, res) => {
   try {
-    const { testId, qKey, qIndex, isBookmarked, text, subject } = req.body;
+    const { testId, seriesId, qKey, qIndex, isBookmarked, text, subject } = req.body;
     if (isBookmarked) {
       await Bookmark.updateOne(
         { userId: req.user._id, qKey },
-        { testId, qIndex, text, subject, createdAt: Date.now() },
+        { testId, seriesId: seriesId || "", qIndex, text, subject, createdAt: Date.now() },
         { upsert: true }
       );
     } else {
@@ -1107,6 +1108,7 @@ app.get('/api/sync/bookmarks', authenticateToken, async (req, res) => {
     bookmarks.forEach(b => {
       formatted[b.qKey] = { 
         testId: b.testId,
+        seriesId: b.seriesId || "",
         qIndex: b.qIndex,
         text: b.text,
         subject: b.subject,

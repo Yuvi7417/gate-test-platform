@@ -1338,22 +1338,97 @@ function openDetail(id, pushHistory = true) {
 window._activeBookmarkSubject = window._activeBookmarkSubject || "All";
 window._resolvedBookmarkList = [];
 
-function resolveBookmarkedQuestion(testId, qIndex) {
+function stripBookmarkHtml(str) {
+  return String(str || "")
+    .replace(/<[^>]+>/g, " ")
+    .replace(/&nbsp;/gi, " ")
+    .replace(/&amp;/gi, "&")
+    .replace(/&lt;/gi, "<")
+    .replace(/&gt;/gi, ">")
+    .replace(/\s+/g, " ")
+    .trim()
+    .toLowerCase();
+}
+
+function resolveBookmarkedQuestion(testId, qIndex, textHint, seriesIdHint) {
   if (!testId || qIndex === undefined || qIndex === null) return null;
   const idx = Number(qIndex);
   if (isNaN(idx) || idx < 0) return null;
 
   const cleanTestId = String(testId).replace(/^Solutions:\s*/i, "").trim();
+  const cleanLower = cleanTestId.toLowerCase();
+  const matchName = cleanTestId.replace(/^[A-Za-z0-9_]+\s*-\s*/, "").trim();
+  const matchLower = matchName.toLowerCase();
+  const bracketMatch = cleanTestId.match(/\(([^)]+)\)/);
+  const bracketLower = bracketMatch ? bracketMatch[1].trim().toLowerCase() : "";
+  const isGenericBracket = /^(part\s*\d+|set\s*\d+|mock\s*test\s*\d+)$/i.test(bracketLower);
 
-  if (typeof window.findTestDefinition === "function") {
-    const def = window.findTestDefinition(cleanTestId);
-    if (def && Array.isArray(def.questions) && def.questions[idx]) {
-      return def.questions[idx];
+  const hintClean = stripBookmarkHtml(String(textHint || "").replace(/\.\.\.$/, "")).slice(0, 60);
+  const targetSeries = String(seriesIdHint || "").trim().toLowerCase();
+
+  const allRegistries = (window.apexTestRegistry || []).concat(
+    window.NEET_DEFAULT_TESTS || [],
+    window.PYQ_PW_LEVEL_DEFAULT_TESTS || [],
+    window.PYQ_PW_DEFAULT_TESTS || [],
+    window.PYQ_DPP_DEFAULT_TESTS || []
+  );
+
+  let bestQ = null;
+  let bestScore = -999999;
+
+  allRegistries.forEach((t) => {
+    if (!t || !t.name || !Array.isArray(t.questions) || !t.questions[idx]) return;
+    const tLower = t.name.trim().toLowerCase();
+    const tMatch = t.name.replace(/^[A-Za-z0-9_]+\s*-\s*/, "").trim().toLowerCase();
+    const tBrMatch = t.name.match(/\(([^)]+)\)/);
+    const tBrLower = tBrMatch ? tBrMatch[1].trim().toLowerCase() : "";
+
+    let nameMatched = false;
+    let score = 0;
+
+    if (tLower === cleanLower) {
+      nameMatched = true;
+      score += 500;
+    } else if (tLower === matchLower || tMatch === cleanLower || (matchLower && tMatch === matchLower)) {
+      nameMatched = true;
+      score += 300;
+    } else if (bracketLower && !isGenericBracket && (tLower === bracketLower || tBrLower === bracketLower)) {
+      nameMatched = true;
+      score += 200;
+    } else if (tBrLower && !/^(part\s*\d+|set\s*\d+)$/i.test(tBrLower) && (cleanLower === tBrLower || matchLower === tBrLower)) {
+      nameMatched = true;
+      score += 200;
     }
-  }
+
+    if (!nameMatched) return;
+
+    const tSeries = String(t.series || "").trim().toLowerCase();
+    if (targetSeries && tSeries) {
+      if (tSeries === targetSeries) score += 3000;
+      else score -= 1000;
+    }
+
+    const qObj = t.questions[idx];
+    if (hintClean.length >= 12) {
+      const qPlain = stripBookmarkHtml(qObj.text || "");
+      const prefix = hintClean.slice(0, Math.min(40, hintClean.length));
+      if (qPlain.includes(prefix) || (qPlain.length >= 12 && hintClean.includes(qPlain.slice(0, 30)))) {
+        score += 2500;
+      } else {
+        score -= 1500;
+      }
+    }
+
+    if (score > bestScore) {
+      bestScore = score;
+      bestQ = qObj;
+    }
+  });
+
+  if (bestQ) return bestQ;
 
   if (typeof window.findMatchingTest === "function" && window.testBackendIdMap && window.testMap) {
-    const testKey = window.findMatchingTest(cleanTestId);
+    const testKey = window.findMatchingTest(cleanTestId, seriesIdHint);
     if (testKey) {
       const backendTestId = window.testBackendIdMap[testKey];
       if (backendTestId && Array.isArray(window.testMap[backendTestId]) && window.testMap[backendTestId][idx]) {
@@ -1362,11 +1437,10 @@ function resolveBookmarkedQuestion(testId, qIndex) {
     }
   }
 
-  if (Array.isArray(window.apexTestRegistry)) {
-    const lower = cleanTestId.toLowerCase();
-    const reg = window.apexTestRegistry.find(t => t && t.name && t.name.toLowerCase() === lower);
-    if (reg && Array.isArray(reg.questions) && reg.questions[idx]) {
-      return reg.questions[idx];
+  if (typeof window.findTestDefinition === "function") {
+    const def = window.findTestDefinition(cleanTestId, seriesIdHint);
+    if (def && Array.isArray(def.questions) && def.questions[idx]) {
+      return def.questions[idx];
     }
   }
 
@@ -1489,7 +1563,7 @@ function renderBookmarks() {
   }
 
   let items = Object.entries(bookmarks).map(([key, val]) => {
-    const q = resolveBookmarkedQuestion(val.testId, val.qIndex);
+    const q = resolveBookmarkedQuestion(val.testId, val.qIndex, val.text, val.seriesId);
     const subjTag = getBookmarkSubjectTag(val, q);
     return { key, ...val, q, subjTag };
   }).reverse();
