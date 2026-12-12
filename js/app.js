@@ -9437,7 +9437,8 @@ window.renderPYQAccordion = function (isEnrolled = true, statusFilter = "all", s
       // Check result (most recent first, exact/bracket match without loose substring cross-matching)
       const allRes = (userResults || []).slice().reverse();
       const rawLower = (rawName || "").trim().toLowerCase();
-      const bracketLower = bracketMatch ? bracketMatch[1].trim().toLowerCase() : null;
+      const rawBracketLower = bracketMatch ? bracketMatch[1].trim().toLowerCase() : null;
+      const bracketLower = (rawBracketLower && !/^(part\s*\d+|set\s*\d+|mock\s*test\s*\d+)$/i.test(rawBracketLower)) ? rawBracketLower : null;
 
       const res = allRes.find(r => {
         if (!r || !r.testName) return false;

@@ -1163,7 +1163,8 @@ function renderTestList(t, filter) {
   items.forEach(it => {
     const itLower = (it.name || "").trim().toLowerCase();
     const rawLower = (it.rawName || "").trim().toLowerCase();
-    const bracketLower = (it.bracket || "").trim().toLowerCase();
+    const rawBracketLower = (it.bracket || "").trim().toLowerCase();
+    const bracketLower = (rawBracketLower && !/^(part\s*\d+|set\s*\d+|mock\s*test\s*\d+)$/i.test(rawBracketLower)) ? rawBracketLower : "";
 
     const result = allRevResults.find(r => {
       if (!r || !r.testName) return false;
@@ -2928,7 +2929,8 @@ function confirmSubmit() {
   // Immediate local update so user can see result right away
   const payLower = (payload.testName || "").trim().toLowerCase();
   const bracketMatch = payload.testName.match(/\(([^)]+)\)/);
-  const payBracket = bracketMatch ? bracketMatch[1].trim().toLowerCase() : null;
+  const rawPayBracket = bracketMatch ? bracketMatch[1].trim().toLowerCase() : null;
+  const payBracket = (rawPayBracket && !/^(part\s*\d+|set\s*\d+|mock\s*test\s*\d+)$/i.test(rawPayBracket)) ? rawPayBracket : null;
 
   const existingIndex = userResults.findIndex(r => {
     if (!r || !r.testName) return false;
@@ -3021,7 +3023,8 @@ function openPastResult(testName, seriesId) {
   const allRev = allResults.slice().reverse();
   const testLower = (testName || "").trim().toLowerCase();
   const bracketMatch = testName.match(/\(([^)]+)\)/);
-  const bracketLower = bracketMatch ? bracketMatch[1].trim().toLowerCase() : null;
+  const rawBracketLower = bracketMatch ? bracketMatch[1].trim().toLowerCase() : null;
+  const bracketLower = (rawBracketLower && !/^(part\s*\d+|set\s*\d+|mock\s*test\s*\d+)$/i.test(rawBracketLower)) ? rawBracketLower : null;
 
   if (seriesId) {
     pendingTestSeriesId = seriesId;
@@ -3130,7 +3133,8 @@ function openSolutionMode(testName, seriesId) {
   const allRev = allResults.slice().reverse();
   const cleanName = (testName || "").replace(/^Solutions:\s*/i, "").trim();
   const bracketMatch = cleanName.match(/\(([^)]+)\)/);
-  const bracketLower = bracketMatch ? bracketMatch[1].trim().toLowerCase() : null;
+  const rawBracketLower = bracketMatch ? bracketMatch[1].trim().toLowerCase() : null;
+  const bracketLower = (rawBracketLower && !/^(part\s*\d+|set\s*\d+|mock\s*test\s*\d+)$/i.test(rawBracketLower)) ? rawBracketLower : null;
   const targetLower = cleanName.toLowerCase();
   const targetSeriesId = seriesId || (lastResult && lastResult.seriesId) || pendingTestSeriesId || (typeof currentTestListId !== "undefined" ? currentTestListId : "");
 
