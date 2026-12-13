@@ -8329,7 +8329,7 @@ registerTest({
         `<p>Can not be used to implement NOR gate</p>`,
         `<p>Can be used to implement OR gate</p>`,
       ],
-      answer: ["A", "D"],
+      answer: ["B", "C", "D"],
       solution: `<p><a href="https://www.pw.live/watch/?type=penpencilvdo&mode=public-feeds&cameFrom=test-series&testId=69f4aec1986809213f5d0146&questionId=6a62ed91a4846bdbf8a60adf&batchId=&testCategoryId=&parentId=6960b6755c7508c1bb165ed9&childId=69f4aec1986809213f5d0146&vType=TEST_SERIES_QUESTION&secondaryChildId=6a62ed91a4846bdbf8a60adf&secondaryParentId=undefined&src=https%3A%2F%2Fd1d34p8vz63oiq.cloudfront.net%2Fa75657e9-cd99-4754-bc4c-47fe64a9c984%2Fmaster.mpd&is_comments_enabled=false&is_report_enabled=true&is_rating_enabled=true&is_products_enabled=false&is_header_enabled=true&typeKey=BATCH_QUIZ_VIDEO_SOLUTION&reportTypeKey=questionId&typeId=6a62ed91a4846bdbf8a60ae0&back_button=false" target="_blank" style="display:inline-flex;align-items:center;gap:6px;padding:8px 16px;background:#5a4bda;color:#ffffff;border-radius:6px;text-decoration:none;font-weight:600;font-size:14px;margin:8px 0;">▶ Watch Video Solution (00:03:32)</a></p>
 <p>&bull;&nbsp; &nbsp;Output f is 1 if y = 0 &amp; f is x if y = 1.</p>
 <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&#8756;</mo><mo>&#160;</mo><mo>&#160;</mo><mi mathvariant="normal">f</mi><mo>=</mo><mi mathvariant="normal">x</mi><mo>+</mo><mover accent="true"><mi mathvariant="normal">y</mi><mo>&#175;</mo></mover><mo>&#8594;</mo><mi>OR</mi></math> &amp; NOT both are present so this Ckt can work as universal Ckt and can implement any logical function or logical gate.</p>
