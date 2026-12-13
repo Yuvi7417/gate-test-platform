@@ -3136,6 +3136,25 @@ main {
   filter: contrast(1.05);
 }
 
+/* Amit Khurana AIMT-1/2 Retina PNGs: match question, option & solution text scale */
+.player-qtext img[src*="ak-aimt-"],
+.qp-text img[src*="ak-aimt-"],
+.solution img[src*="ak-aimt-"] {
+  max-width: 100%;
+  height: auto;
+  zoom: 1.25;
+}
+
+.player-opt img[src*="ak-aimt-"],
+.qp-opt img[src*="ak-aimt-"] {
+  width: revert !important;
+  height: revert !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  max-width: 100% !important;
+  zoom: 1.25;
+}
+
 .player-footer {
   flex-shrink: 0;
   display: flex;
