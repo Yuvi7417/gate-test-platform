@@ -465,6 +465,42 @@ window.testSeries = [
     // comingSoon: true
   },
   {
+    id: "cse-full-mocks",
+    code: "CSE",
+    examTag: "GATE 2027",
+    subjectTag: "Full Length Mocks",
+    title: "CSE Full Length Mock Test Series",
+    f: "gate",
+    lang: "English",
+    objective: "Objective",
+    tests: 44,
+    startDate: "2026-03-01",
+    endDate: "2027-02-15",
+    session: "2026-2027",
+    desc: "All-in-One Computer Science (CSE) Full Length Mock Test Series combining GO Classes FST & AIMT mocks, Basic/Mock/Advance Level FSTs, and GBG Full Length Mocks for complete 180-minute GATE exam simulation.",
+    features: [
+      "44 Full Length CSE Mock Tests",
+      "180-Min Real GATE Exam Simulation",
+      "GO Classes, AIMT & GBG Full Mocks",
+      "Basic, Mock & Advance Level FSTs",
+      "Detailed Step-by-Step Solutions",
+      "All-India Rank & Score Analysis",
+    ],
+    batches: [
+      {
+        name: "Batch 1",
+        start: "March 01, 2026",
+        time: "12:00 AM – 11:59 PM",
+        selected: true,
+      },
+    ],
+    schedule: [],
+    oldPrice: "₹999",
+    price: "₹149",
+    basePrice: 149,
+    brandLabel: "APEX FULL MOCKS"
+  },
+  {
     id: "weekly-cs-gate-2027",
     code: "CSE",
     learnTag: "GO WEEKLY QUIZ CSE",
@@ -1287,7 +1323,7 @@ function openDetail(id, pushHistory = true) {
     .join("");
 
   const dSchedule = document.getElementById("dSchedule");
-  if (id === "cse-gate-2027" || id === "cs-gate-pyq" || id === "ee-gate-pyq-2027" || id === "ee-gate-ace-2026" || id === "pw-cs-gate-2026" || id === "pw-cs-gate" || id === "neet-ug-practice" || id === "cse-dpp-2027") {
+  if (id === "cse-gate-2027" || id === "cs-gate-pyq" || id === "ee-gate-pyq-2027" || id === "ee-gate-ace-2026" || id === "pw-cs-gate-2026" || id === "pw-cs-gate" || id === "neet-ug-practice" || id === "cse-dpp-2027" || id === "cse-full-mocks") {
     const enrolled = (window.isEnrolledSeries && window.isEnrolledSeries(id)) || false;
     if (dSchedule) {
       dSchedule.classList.add("pyq-full-width");
@@ -9163,6 +9199,13 @@ window.renderPYQAccordion = function (isEnrolled = true, statusFilter = "all", s
     (window.PYQ_DPP_DEFAULT_TESTS || []).forEach(t => {
       registeredMap.set(t.name, { ...t });
     });
+  } else if (seriesId === "cse-full-mocks") {
+    if (typeof window.initCSEFullMocksSeries === "function") {
+      window.initCSEFullMocksSeries();
+    }
+    (window.CSE_FULL_MOCKS_TESTS || []).forEach(t => {
+      registeredMap.set(t.name, { ...t });
+    });
   }
 
   // 2. Tests from apexTestRegistry
@@ -9262,10 +9305,12 @@ window.renderPYQAccordion = function (isEnrolled = true, statusFilter = "all", s
   // Render each subject card
   let html = `<div class="pyq-accordion-wrap">`;
 
-  const rawTargetSubjects = (seriesId === "neet-ug-practice")
+  const rawTargetSubjects = (seriesId === "cse-full-mocks")
+    ? (window.CSE_FULL_MOCKS_SUBJECTS || [])
+    : (seriesId === "neet-ug-practice")
     ? (window.NEET_SUBJECTS || [])
     : ((seriesId === "ee-gate-pyq-2027" || seriesId === "ee-gate-ace-2026") ? (window.PYQ_EE_SUBJECTS || []) : (window.PYQ_CS_SUBJECTS || []));
-  let targetSubjects = (seriesId === "cse-gate-2027" || seriesId === "neet-ug-practice")
+  let targetSubjects = (seriesId === "cse-gate-2027" || seriesId === "neet-ug-practice" || seriesId === "cse-full-mocks")
     ? rawTargetSubjects
     : rawTargetSubjects.filter(s => s.id !== "isro" && s.id !== "gate_pyq");
 
@@ -10408,3 +10453,156 @@ try {
     document.body.classList.remove("dark-mode");
   }
 } catch (e) { }
+
+
+/* ==========================================================================
+   CSE Full Length Mock Test Series (Aggregates non-PYQ CSE Full Mocks)
+   ========================================================================== */
+window.CSE_FULL_MOCKS_SUBJECTS = [
+  {
+    id: "fm_goclasses",
+    name: "GO Classes & AIMT Full Mocks",
+    iconType: "text",
+    iconVal: "🎯",
+    iconBg: "#eff6ff",
+    iconColor: "#1d4ed8",
+  },
+  {
+    id: "fm_level",
+    name: "Basic, Mock & Advance Level FSTs",
+    iconType: "text",
+    iconVal: "⚡",
+    iconBg: "#fef3c7",
+    iconColor: "#d97706",
+  },
+  {
+    id: "fm_gbg",
+    name: "Wallah GBG Full Length Mocks",
+    iconType: "text",
+    iconVal: "🚀",
+    iconBg: "#ecfdf5",
+    iconColor: "#059669",
+  },
+];
+
+window.CSE_FULL_MOCKS_TESTS = [];
+let _cseFullMocksInitLen = -1;
+
+window.initCSEFullMocksSeries = function () {
+  const reg = Array.isArray(window.apexTestRegistry) ? window.apexTestRegistry : [];
+  if (_cseFullMocksInitLen === reg.length && window.CSE_FULL_MOCKS_TESTS.length > 0) {
+    return;
+  }
+  _cseFullMocksInitLen = reg.length;
+
+  const collected = [];
+  const seenNames = new Set();
+  window.testMap = window.testMap || {};
+  window.testBackendIdMap = window.testBackendIdMap || {};
+
+  function addMock(item, subjectId, order) {
+    if (!item || !item.name || seenNames.has(item.name)) return;
+    seenNames.add(item.name);
+
+    const safeId = ("cse-full-mocks_" + item.name).toLowerCase().replace(/[^a-z0-9]/g, "_");
+    if (Array.isArray(item.questions) && item.questions.length > 0) {
+      window.testMap[safeId] = item.questions;
+    }
+    window.testBackendIdMap["cse-full-mocks|" + item.name] = safeId;
+    const matchName = item.name.replace(/^[A-Za-z\s]+-\s*/, "");
+    if (matchName) {
+      window.testBackendIdMap["cse-full-mocks|" + matchName] = safeId;
+    }
+
+    collected.push({
+      series: "cse-full-mocks",
+      name: item.name,
+      date: item.date || "Available Now",
+      subject: subjectId,
+      order: order,
+      testLabel: item.testLabel || item.name,
+      testType: item.testType || "Full Length",
+      bracket: item.bracket || "Complete GATE CSE Syllabus",
+      duration: item.duration || "180 Min",
+      totalMarks: item.totalMarks || 100,
+      topicsCovered: item.topicsCovered || "Complete GATE CSE Syllabus",
+      questions: item.questions,
+    });
+  }
+
+  let orderIdx = 1;
+
+  // 1. GO Classes & AIMT Full Mocks (cs-gate-classes)
+  reg.forEach((t) => {
+    if (
+      t.series === "cs-gate-classes" &&
+      t.name &&
+      /(FST|Full|Mock|AIMT)/i.test(t.name) &&
+      Array.isArray(t.questions) &&
+      t.questions.length > 0
+    ) {
+      addMock(t, "fm_goclasses", orderIdx++);
+    }
+  });
+
+  // 2. CSE Level-Wise Full Mocks (cse-gate-2026-pyq: Basic, Mock, Advance FSTs)
+  reg.forEach((t) => {
+    if (
+      t.series === "cse-gate-2026-pyq" &&
+      t.name &&
+      /(FST|Full|Mock|AIMT)/i.test(t.name) &&
+      Array.isArray(t.questions) &&
+      t.questions.length > 0
+    ) {
+      addMock(t, "fm_level", orderIdx++);
+    }
+  });
+
+  // 3. Wallah GBG Full Length Mocks (pw-cs-gate-2026: GBG 01 - GBG 12)
+  const gbgDefaults = (window.PYQ_PW_DEFAULT_TESTS || []).filter(
+    (t) => t.subject === "flt" || /^GBG\b/i.test(t.name || "")
+  );
+  gbgDefaults.forEach((def) => {
+    const gbgCodeMatch = (def.name || "").match(/^(GBG\s*\d+)/i);
+    const regMatch = reg.find((r) => {
+      if (r.series !== "pw-cs-gate-2026" || !r.name) return false;
+      if (r.name.toLowerCase().trim() === def.name.toLowerCase().trim()) return true;
+      if (gbgCodeMatch) {
+        const rCode = r.name.match(/^(GBG\s*\d+)/i);
+        if (rCode && rCode[1].replace(/\s+/g, " ").toUpperCase() === gbgCodeMatch[1].replace(/\s+/g, " ").toUpperCase()) {
+          return true;
+        }
+      }
+      return false;
+    });
+    addMock(
+      {
+        ...def,
+        ...(regMatch || {}),
+        name: def.name,
+        questions: (regMatch && regMatch.questions) || def.questions,
+      },
+      "fm_gbg",
+      orderIdx++
+    );
+  });
+
+  window.CSE_FULL_MOCKS_TESTS = collected;
+
+  const seriesObj = (window.testSeries || []).find((s) => s.id === "cse-full-mocks");
+  if (seriesObj && collected.length > 0) {
+    seriesObj.tests = collected.length;
+  }
+};
+
+document.addEventListener("DOMContentLoaded", () => {
+  if (typeof window.initCSEFullMocksSeries === "function") {
+    window.initCSEFullMocksSeries();
+    if (typeof renderTS === "function") {
+      const activeTab = document.querySelector("#filterTabsList .tab.active");
+      const activeF = activeTab ? activeTab.dataset.f : "all";
+      const searchEl = document.getElementById("tsSearch");
+      renderTS(activeF, searchEl ? searchEl.value : "");
+    }
+  }
+});
