@@ -477,11 +477,11 @@ window.testSeries = [
     startDate: "2026-03-01",
     endDate: "2027-02-15",
     session: "2026-2027",
-    desc: "All-in-One Computer Science (CSE) Full Length Mock Test Series combining GO Classes FST & AIMT mocks, Basic/Mock/Advance Level FSTs, and GBG Full Length Mocks for complete 180-minute GATE exam simulation.",
+    desc: "All-in-One Computer Science (CSE) Full Length Mock Test Series combining Apex Classes FST & AIMT mocks, Basic/Mock/Advance Level FSTs, and GBG Full Length Mocks for complete 180-minute GATE exam simulation.",
     features: [
       "44 Full Length CSE Mock Tests",
       "180-Min Real GATE Exam Simulation",
-      "GO Classes, AIMT & GBG Full Mocks",
+      "Apex Classes, AIMT & GBG Full Mocks",
       "Basic, Mock & Advance Level FSTs",
       "Detailed Step-by-Step Solutions",
       "All-India Rank & Score Analysis",
@@ -10461,7 +10461,7 @@ try {
 window.CSE_FULL_MOCKS_SUBJECTS = [
   {
     id: "fm_goclasses",
-    name: "GO Classes & AIMT Full Mocks",
+    name: "Apex Classes & AIMT Full Mocks",
     iconType: "text",
     iconVal: "🎯",
     iconBg: "#eff6ff",
