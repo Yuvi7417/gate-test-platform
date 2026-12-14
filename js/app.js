@@ -10604,5 +10604,12 @@ document.addEventListener("DOMContentLoaded", () => {
       const searchEl = document.getElementById("tsSearch");
       renderTS(activeF, searchEl ? searchEl.value : "");
     }
+    if (
+      typeof currentDetailId !== "undefined" &&
+      currentDetailId === "cse-full-mocks" &&
+      typeof openDetail === "function"
+    ) {
+      openDetail("cse-full-mocks", false);
+    }
   }
 });
