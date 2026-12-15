@@ -58,6 +58,8 @@ const TestResult = mongoose.model('TestResult', testResultSchema);
 
 const testSchema = new mongoose.Schema({
   testId: { type: String, unique: true }, // e.g. "gate_topicwise_test_1"
+  series: String,
+  name: String,
   questions: mongoose.Schema.Types.Mixed // Flexible array of questions
 });
 const Test = mongoose.model('Test', testSchema);
@@ -614,17 +616,24 @@ app.post('/api/razorpay-webhook', async (req, res) => {
 app.get('/api/test/:courseId/:testId', authenticateToken, async (req, res) => {
   const { courseId, testId } = req.params;
 
-  // Verify user is enrolled in the course that contains this test
   try {
     const user = await User.findById(req.user._id);
-    if (!user || !user.enrolledCourses.includes(courseId)) {
+    if (!user) {
       return res.status(403).json({ success: false, message: "You are not enrolled in this course." });
     }
 
-    // Fetch test questions from DB
     const testDoc = await Test.findOne({ testId });
     if (!testDoc) {
       return res.status(404).json({ success: false, message: "Test not found." });
+    }
+
+    const enrolled = Array.isArray(user.enrolledCourses) ? user.enrolledCourses : [];
+    const hasAccess =
+      enrolled.includes(courseId) ||
+      (testDoc.series && enrolled.includes(testDoc.series));
+
+    if (!hasAccess) {
+      return res.status(403).json({ success: false, message: "You are not enrolled in this course." });
     }
 
     res.json({ success: true, questions: testDoc.questions });

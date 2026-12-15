@@ -37,9 +37,13 @@ window.registerTest = function (config) {
   }
 
   window.testMap = window.testMap || {};
-  window.testMap[safeId] = config.questions;
+  if (Array.isArray(config.questions) && config.questions.length > 0) {
+    window.testMap[safeId] = config.questions;
+  }
 
   window.testBackendIdMap = window.testBackendIdMap || {};
+  window.testBackendIdMap[config.series + "|" + config.name] = safeId;
+  window.testBackendIdMap[config.name] = safeId;
   let matchName = config.name.replace(/^[A-Za-z]+\s*-\s*/, "");
   let compositeKey = config.series + "|" + matchName;
   window.testBackendIdMap[compositeKey] = safeId;
@@ -61,7 +65,7 @@ document.addEventListener("DOMContentLoaded", () => {
         series.schedule.push([
           config.name,
           config.date,
-          config.questions ? config.questions.length : 0,
+          config.questionCount || (config.questions ? config.questions.length : 0),
         ]);
       } else {
         console.warn("Could not find test series for:", config.series);

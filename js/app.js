@@ -1604,6 +1604,43 @@ function renderBookmarks() {
     return { key, ...val, q, subjTag };
   }).reverse();
 
+  // On-demand fetch for bookmarked tests that are stored on backend
+  const token = localStorage.getItem("apexcore_token");
+  if (token && typeof window.findMatchingTest === "function" && window.testBackendIdMap) {
+    window._bookmarkFetchAttempted = window._bookmarkFetchAttempted || new Set();
+    const toFetch = new Map();
+    items.forEach(item => {
+      if (item.q) return;
+      const cleanName = String(item.testId || "").replace(/^Solutions:\s*/i, "").trim();
+      const testKey = window.findMatchingTest(cleanName, item.seriesId);
+      const backendTestId = testKey ? window.testBackendIdMap[testKey] : null;
+      if (backendTestId && (!window.testMap || !window.testMap[backendTestId]) && !window._bookmarkFetchAttempted.has(backendTestId)) {
+        const courseId = item.seriesId || (testKey.includes("|") ? testKey.split("|")[0] : "cs-gate-classes");
+        toFetch.set(backendTestId, courseId);
+      }
+    });
+    if (toFetch.size > 0) {
+      Promise.all([...toFetch.entries()].map(([backendTestId, courseId]) => {
+        window._bookmarkFetchAttempted.add(backendTestId);
+        return fetch(`/api/test/${encodeURIComponent(courseId)}/${encodeURIComponent(backendTestId)}`, {
+          headers: { Authorization: "Bearer " + token }
+        })
+          .then(r => r.json())
+          .then(d => {
+            if (d && d.success && Array.isArray(d.questions)) {
+              window.testMap = window.testMap || {};
+              window.testMap[backendTestId] = d.questions;
+              return true;
+            }
+            return false;
+          })
+          .catch(() => false);
+      })).then(results => {
+        if (results.some(Boolean)) renderBookmarks();
+      });
+    }
+  }
+
   window._resolvedBookmarkList = items;
 
   const subjCounts = {};
@@ -10504,7 +10541,7 @@ window.initCSEFullMocksSeries = function () {
     if (!item || !item.name || seenNames.has(item.name)) return;
     seenNames.add(item.name);
 
-    const safeId = ("cse-full-mocks_" + item.name).toLowerCase().replace(/[^a-z0-9]/g, "_");
+    const safeId = ((item.series || "cse-full-mocks") + "_" + item.name).toLowerCase().replace(/[^a-z0-9]/g, "_");
     if (Array.isArray(item.questions) && item.questions.length > 0) {
       window.testMap[safeId] = item.questions;
     }
