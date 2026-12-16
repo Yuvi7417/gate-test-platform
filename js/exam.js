@@ -1734,7 +1734,42 @@ async function fetchCloudBookmarks() {
 async function startPlayer(testName, fetchedQuestions, isSolution) {
   solutionMode = !!isSolution;
   examTabSwitchCount = 0;
-  playerQuestions = fetchedQuestions;
+  playerQuestions = (fetchedQuestions || []).map((origQ) => {
+    const q = { ...origQ };
+    if (q.correct === undefined) {
+      if (q.isMTA || q.answer === "N/A") {
+        q.correct = "N/A";
+      } else if (q.type === "NAT") {
+        if (Array.isArray(q.answer)) {
+          q.correct = q.answer.map(Number);
+        } else if (typeof q.answer === "string" && /\s*(?:to|-)\s*/i.test(q.answer.trim()) && !/^-?\d+(?:\.\d+)?$/.test(q.answer.trim())) {
+          const parts = q.answer.trim().split(/\s*(?:to|-)\s*/i).map(Number);
+          q.correct = parts.length >= 2 && !isNaN(parts[0]) && !isNaN(parts[1]) ? [parts[0], parts[1]] : [parseFloat(q.answer), parseFloat(q.answer)];
+        } else {
+          const n = parseFloat(q.answer);
+          q.correct = isNaN(n) ? [0, 0] : [n, n];
+        }
+      } else {
+        const toIdx = (v) => {
+          if (typeof v === "number") return v;
+          const s = String(v ?? "").trim().toUpperCase();
+          if (/^[A-Z]$/.test(s)) return s.charCodeAt(0) - 65;
+          const n = parseInt(s, 10);
+          return isNaN(n) ? -1 : n;
+        };
+        if (q.type === "MSQ") {
+          const arr = Array.isArray(q.answer) ? q.answer : (q.answer ? [q.answer] : []);
+          q.correct = arr.map(toIdx).filter((idx) => idx >= 0);
+        } else if (Array.isArray(q.answer)) {
+          q.correct = q.answer.map(toIdx).filter((idx) => idx >= 0);
+        } else {
+          const idx = toIdx(q.answer);
+          q.correct = idx >= 0 ? idx : undefined;
+        }
+      }
+    }
+    return q;
+  });
   playerSections = null;
   currentSectionIndex = 0;
   if (!playerQuestions || playerQuestions.length === 0) {
@@ -2309,12 +2344,12 @@ function renderPlayerQuestion(i) {
     if (q.isMTA || q.answer === "N/A" || q.correct === "N/A") {
       correctLabel = "Marks to All (MTA)";
     } else if (q.type === "MSQ") {
-      const correctArr = Array.isArray(q.correct) ? q.correct : [q.correct];
-      correctLabel = correctArr.map(c => String.fromCharCode(65 + c)).join(", ");
+      const correctArr = Array.isArray(q.correct) ? q.correct : (q.correct !== undefined ? [q.correct] : []);
+      correctLabel = correctArr.length ? correctArr.map(c => String.fromCharCode(65 + c)).join(", ") : "N/A";
     } else if (q.type === "NAT") {
-      correctLabel = `${q.correct[0]} to ${q.correct[1] !== undefined ? q.correct[1] : q.correct[0]}`;
+      correctLabel = Array.isArray(q.correct) ? `${q.correct[0]} to ${q.correct[1] !== undefined ? q.correct[1] : q.correct[0]}` : "N/A";
     } else {
-      correctLabel = String.fromCharCode(65 + q.correct);
+      correctLabel = (typeof q.correct === "number" && !isNaN(q.correct)) ? String.fromCharCode(65 + q.correct) : "N/A";
     }
 
     document.getElementById("psbCorrectLabel").textContent = "Correct Answer: " + correctLabel;
