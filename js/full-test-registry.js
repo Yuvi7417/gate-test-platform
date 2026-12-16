@@ -18,3 +18,4 @@ registerTest({"series":"cs-gate-classes","name":"FST - Mock test-16","date":"Nov
 registerTest({"series":"cs-gate-classes","name":"FST - Mock test-17","date":"November 27, 2026","questionCount":65});
 registerTest({"series":"cs-gate-classes","name":"FST - Amit sir AIMT-1","date":"Dec 13, 2026","questionCount":65});
 registerTest({"series":"cs-gate-classes","name":"FST - Amit sir AIMT-2","date":"Dec 13, 2026","questionCount":65});
+registerTest({"series":"cs-gate-classes","name":"GO Classes CS 2027 Pre - AIMT 2","date":"Dec 15, 2026","questionCount":65});
