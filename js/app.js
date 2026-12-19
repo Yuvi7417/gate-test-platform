@@ -10562,6 +10562,10 @@ window.initCSEFullMocksSeries = function () {
     "FST - Amit sir AIMT-2",
     "FST - Amit sir AIMT-3",
   ];
+  const aimtSyllabusMap = {
+    "FST - Pre - All India Mock Test 1": "C, DS, Algo, CN, OS, EM, Apti",
+    "FST - Pre - All India Mock Test 2": "DM, TOC, CD, COA, DL, DBMS, Apti",
+  };
   aimtTargetNames.forEach((targetName) => {
     const t = reg.find(
       (r) =>
@@ -10571,7 +10575,8 @@ window.initCSEFullMocksSeries = function () {
         ((Array.isArray(r.questions) && r.questions.length > 0) || (r.questionCount && r.questionCount > 0))
     );
     if (t) {
-      addMock(t, "fm_aimt", orderIdx++);
+      const syl = aimtSyllabusMap[targetName];
+      addMock(syl ? { ...t, topicsCovered: syl, bracket: syl } : t, "fm_aimt", orderIdx++);
     }
   });
 
