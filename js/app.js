@@ -10547,6 +10547,7 @@ window.initCSEFullMocksSeries = function () {
       totalMarks: item.totalMarks || 100,
       topicsCovered: item.topicsCovered || "Complete GATE CSE Syllabus",
       questions: item.questions,
+      questionCount: item.questionCount,
       isFree: true,
     });
   }
