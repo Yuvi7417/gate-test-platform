@@ -110,3 +110,7 @@ registerTest({"series":"cs-gate-classes","name":"SWT - Engineering Mathematics-3
 registerTest({"series":"cs-gate-classes","name":"SWT - Operating System(Rapid Fire Test)","date":"oct 02, 2026","questionCount":60});
 registerTest({"series":"cs-gate-classes","name":"SWT - Compiler Design-2|Complete Compiler Design Syllabus","date":"oct 03, 2026","questionCount":30});
 registerTest({"series":"cs-gate-classes","name":"FST - Pre - All India Mock Test 1","date":"Dec 13, 2026","questionCount":63});
+registerTest({"series":"cs-gate-classes","name":"FST - Pre - All India Mock Test 2","date":"Dec 15, 2026","questionCount":65});
+registerTest({"series":"cs-gate-classes","name":"FST - Amit sir AIMT-1","date":"Dec 13, 2026","questionCount":65});
+registerTest({"series":"cs-gate-classes","name":"FST - Amit sir AIMT-2","date":"Dec 13, 2026","questionCount":65});
+registerTest({"series":"cs-gate-classes","name":"FST - Amit sir AIMT-3","date":"Dec 19, 2026","questionCount":65});

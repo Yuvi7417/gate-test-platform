@@ -628,7 +628,9 @@ app.get('/api/test/:courseId/:testId', authenticateToken, async (req, res) => {
     }
 
     const enrolled = Array.isArray(user.enrolledCourses) ? user.enrolledCourses : [];
+    const isFreeCourse = courseId === 'cse-full-mocks' || courseId === 'neet-ug-practice';
     const hasAccess =
+      isFreeCourse ||
       enrolled.includes(courseId) ||
       (testDoc.series && enrolled.includes(testDoc.series));
 

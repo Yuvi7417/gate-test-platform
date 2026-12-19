@@ -468,21 +468,20 @@ window.testSeries = [
     id: "cse-full-mocks",
     code: "CSE",
     examTag: "GATE 2027",
-    subjectTag: "Full Length Mocks",
-    title: "CSE Full Length Mock Test Series",
+    subjectTag: "AIMT Mocks",
+    title: "CSE AIMT Mock Test Series",
     f: "gate",
     lang: "English",
     objective: "Objective",
-    tests: 44,
+    tests: 5,
     startDate: "2026-03-01",
     endDate: "2027-02-15",
     session: "2026-2027",
-    desc: "All-in-One Computer Science (CSE) Full Length Mock Test Series combining Apex Classes FST & AIMT mocks, Basic/Mock/Advance Level FSTs, and GBG Full Length Mocks for complete 180-minute GATE exam simulation.",
+    desc: "All-in-One Computer Science (CSE) AIMT Mock Test Series with Pre-AIMT & Amit Sir AIMT Full Length Mocks for 180-minute GATE exam simulation.",
     features: [
-      "44 Full Length CSE Mock Tests",
+      "5 AIMT Full Length CSE Mock Tests",
       "180-Min Real GATE Exam Simulation",
-      "Apex Classes, AIMT & GBG Full Mocks",
-      "Basic, Mock & Advance Level FSTs",
+      "Pre-AIMT & Amit Sir AIMT Mocks",
       "Detailed Step-by-Step Solutions",
       "All-India Rank & Score Analysis",
     ],
@@ -495,10 +494,10 @@ window.testSeries = [
       },
     ],
     schedule: [],
-    oldPrice: "₹999",
-    price: "₹149",
-    basePrice: 149,
-    brandLabel: "APEX FULL MOCKS"
+    oldPrice: "",
+    price: "FREE",
+    basePrice: 0,
+    brandLabel: "APEX AIMT MOCKS"
   },
   {
     id: "weekly-cs-gate-2027",
@@ -2342,7 +2341,7 @@ window.togglePYQAccordion = function (cardEl) {
 };
 
 window.isEnrolledSeries = function (id) {
-  if (id === "neet-ug-practice") return true;
+  if (id === "neet-ug-practice" || id === "cse-full-mocks") return true;
   if (typeof enrolledIds !== "undefined" && Array.isArray(enrolledIds)) {
     return enrolledIds.includes(id);
   }
@@ -2394,7 +2393,7 @@ window.launchPYQTest = function (rawName, enrolled, seriesId = "cse-gate-2027") 
     currentDetailId = seriesId;
   }
   let isEnrolled = enrolled === true || (window.isEnrolledSeries && window.isEnrolledSeries(seriesId));
-  if (seriesId === "neet-ug-practice") isEnrolled = true;
+  if (seriesId === "neet-ug-practice" || seriesId === "cse-full-mocks") isEnrolled = true;
   if (!isEnrolled) {
     const isFree = (Array.isArray(window.PYQ_FREE_TESTS) && (window.PYQ_FREE_TESTS.includes(rawName) || window.PYQ_FREE_TESTS.some(x => rawName.includes(x))));
     if (isFree) isEnrolled = true;
@@ -10497,28 +10496,12 @@ try {
    ========================================================================== */
 window.CSE_FULL_MOCKS_SUBJECTS = [
   {
-    id: "fm_goclasses",
-    name: "Apex Classes & AIMT Full Mocks",
+    id: "fm_aimt",
+    name: "AIMT",
     iconType: "text",
     iconVal: "🎯",
     iconBg: "#eff6ff",
     iconColor: "#1d4ed8",
-  },
-  {
-    id: "fm_level",
-    name: "Basic, Mock & Advance Level FSTs",
-    iconType: "text",
-    iconVal: "⚡",
-    iconBg: "#fef3c7",
-    iconColor: "#d97706",
-  },
-  {
-    id: "fm_gbg",
-    name: "Wallah GBG Full Length Mocks",
-    iconType: "text",
-    iconVal: "🚀",
-    iconBg: "#ecfdf5",
-    iconColor: "#059669",
   },
 ];
 
@@ -10564,64 +10547,31 @@ window.initCSEFullMocksSeries = function () {
       totalMarks: item.totalMarks || 100,
       topicsCovered: item.topicsCovered || "Complete GATE CSE Syllabus",
       questions: item.questions,
+      isFree: true,
     });
   }
 
   let orderIdx = 1;
 
-  // 1. GO Classes & AIMT Full Mocks (cs-gate-classes)
-  reg.forEach((t) => {
-    if (
-      t.series === "cs-gate-classes" &&
-      t.name &&
-      /(FST|Full|Mock|AIMT)/i.test(t.name) &&
-      Array.isArray(t.questions) &&
-      t.questions.length > 0
-    ) {
-      addMock(t, "fm_goclasses", orderIdx++);
-    }
-  });
-
-  // 2. CSE Level-Wise Full Mocks (cse-gate-2026-pyq: Basic, Mock, Advance FSTs)
-  reg.forEach((t) => {
-    if (
-      t.series === "cse-gate-2026-pyq" &&
-      t.name &&
-      /(FST|Full|Mock|AIMT)/i.test(t.name) &&
-      Array.isArray(t.questions) &&
-      t.questions.length > 0
-    ) {
-      addMock(t, "fm_level", orderIdx++);
-    }
-  });
-
-  // 3. Wallah GBG Full Length Mocks (pw-cs-gate-2026: GBG 01 - GBG 12)
-  const gbgDefaults = (window.PYQ_PW_DEFAULT_TESTS || []).filter(
-    (t) => t.subject === "flt" || /^GBG\b/i.test(t.name || "")
-  );
-  gbgDefaults.forEach((def) => {
-    const gbgCodeMatch = (def.name || "").match(/^(GBG\s*\d+)/i);
-    const regMatch = reg.find((r) => {
-      if (r.series !== "pw-cs-gate-2026" || !r.name) return false;
-      if (r.name.toLowerCase().trim() === def.name.toLowerCase().trim()) return true;
-      if (gbgCodeMatch) {
-        const rCode = r.name.match(/^(GBG\s*\d+)/i);
-        if (rCode && rCode[1].replace(/\s+/g, " ").toUpperCase() === gbgCodeMatch[1].replace(/\s+/g, " ").toUpperCase()) {
-          return true;
-        }
-      }
-      return false;
-    });
-    addMock(
-      {
-        ...def,
-        ...(regMatch || {}),
-        name: def.name,
-        questions: (regMatch && regMatch.questions) || def.questions,
-      },
-      "fm_gbg",
-      orderIdx++
+  // AIMT tests from go-test-registry
+  const aimtTargetNames = [
+    "FST - Pre - All India Mock Test 1",
+    "FST - Pre - All India Mock Test 2",
+    "FST - Amit sir AIMT-1",
+    "FST - Amit sir AIMT-2",
+    "FST - Amit sir AIMT-3",
+  ];
+  aimtTargetNames.forEach((targetName) => {
+    const t = reg.find(
+      (r) =>
+        r &&
+        r.series === "cs-gate-classes" &&
+        r.name === targetName &&
+        ((Array.isArray(r.questions) && r.questions.length > 0) || (r.questionCount && r.questionCount > 0))
     );
+    if (t) {
+      addMock(t, "fm_aimt", orderIdx++);
+    }
   });
 
   window.CSE_FULL_MOCKS_TESTS = collected;
