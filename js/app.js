@@ -2415,20 +2415,22 @@ window.launchPYQTest = function (rawName, enrolled, seriesId = "cse-gate-2027") 
     return;
   }
 
-  // Ensure test is registered in testBackendIdMap
-  const safeId = (seriesId + "_" + rawName).toLowerCase().replace(/[^a-z0-9]/g, "_");
+  // Ensure test is registered in testBackendIdMap (do not overwrite existing mappings like cse-full-mocks -> cs_gate_classes_*)
   window.testBackendIdMap = window.testBackendIdMap || {};
-  window.testBackendIdMap[rawName] = safeId;
-  window.testBackendIdMap[seriesId + "|" + rawName] = safeId;
-  const matchName = rawName.replace(/^[A-Za-z\s]+-\s*/, "");
-  if (matchName) {
-    window.testBackendIdMap[matchName] = safeId;
-    window.testBackendIdMap[seriesId + "|" + matchName] = safeId;
-  }
-  const bracket = rawName.match(/\(([^)]+)\)/);
-  if (bracket) {
-    window.testBackendIdMap[bracket[1]] = safeId;
-    window.testBackendIdMap[seriesId + "|" + bracket[1]] = safeId;
+  if (!window.testBackendIdMap[seriesId + "|" + rawName]) {
+    const safeId = (seriesId + "_" + rawName).toLowerCase().replace(/[^a-z0-9]/g, "_");
+    if (!window.testBackendIdMap[rawName]) window.testBackendIdMap[rawName] = safeId;
+    window.testBackendIdMap[seriesId + "|" + rawName] = safeId;
+    const matchName = rawName.replace(/^[A-Za-z\s]+-\s*/, "");
+    if (matchName) {
+      if (!window.testBackendIdMap[matchName]) window.testBackendIdMap[matchName] = safeId;
+      if (!window.testBackendIdMap[seriesId + "|" + matchName]) window.testBackendIdMap[seriesId + "|" + matchName] = safeId;
+    }
+    const bracket = rawName.match(/\(([^)]+)\)/);
+    if (bracket) {
+      if (!window.testBackendIdMap[bracket[1]]) window.testBackendIdMap[bracket[1]] = safeId;
+      if (!window.testBackendIdMap[seriesId + "|" + bracket[1]]) window.testBackendIdMap[seriesId + "|" + bracket[1]] = safeId;
+    }
   }
 
   if (typeof openInstructions === "function") {
