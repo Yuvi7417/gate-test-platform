@@ -114,3 +114,4 @@ registerTest({"series":"cs-gate-classes","name":"FST - Pre - All India Mock Test
 registerTest({"series":"cs-gate-classes","name":"FST - Amit sir AIMT-1","date":"Dec 13, 2026","questionCount":65});
 registerTest({"series":"cs-gate-classes","name":"FST - Amit sir AIMT-2","date":"Dec 13, 2026","questionCount":65});
 registerTest({"series":"cs-gate-classes","name":"FST - Amit sir AIMT-3","date":"Dec 19, 2026","questionCount":65});
+registerTest({"series":"cs-gate-classes","name":"FST - Classes CS 2027 - AIMT 1","date":"Dec 20, 2026","questionCount":65});

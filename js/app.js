@@ -473,13 +473,13 @@ window.testSeries = [
     f: "gate",
     lang: "English",
     objective: "Objective",
-    tests: 5,
+    tests: 6,
     startDate: "2026-03-01",
     endDate: "2027-02-15",
     session: "2026-2027",
     desc: "All-in-One Computer Science (CSE) AIMT Mock Test Series with Pre-AIMT & Amit Sir AIMT Full Length Mocks for 180-minute GATE exam simulation.",
     features: [
-      "5 AIMT Full Length CSE Mock Tests",
+      "6 AIMT Full Length CSE Mock Tests",
       "180-Min Real GATE Exam Simulation",
       "Pre-AIMT & Amit Sir AIMT Mocks",
       "Detailed Step-by-Step Solutions",
@@ -10563,6 +10563,7 @@ window.initCSEFullMocksSeries = function () {
     "FST - Amit sir AIMT-1",
     "FST - Amit sir AIMT-2",
     "FST - Amit sir AIMT-3",
+    "FST - Classes CS 2027 - AIMT 1",
   ];
   const aimtSyllabusMap = {
     "FST - Pre - All India Mock Test 1": "C, DS, Algo, CN, OS, EM, Apti",
