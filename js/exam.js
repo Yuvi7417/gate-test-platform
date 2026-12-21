@@ -1653,10 +1653,31 @@ function proceedFromInstructions() {
   btn.disabled = true;
 
   const token = localStorage.getItem('apexcore_token');
-  fetch(`/api/test/${courseId}/${backendTestId}`, {
-    headers: { 'Authorization': 'Bearer ' + token }
-  })
-    .then(res => res.json())
+  const fetchTestWithFreeFallback = () =>
+    fetch(`/api/test/${courseId}/${backendTestId}`, {
+      headers: { 'Authorization': 'Bearer ' + token }
+    }).then(async (res) => {
+      const data = await res.json();
+      if (res.status === 403 && (courseId === 'cse-full-mocks' || courseId === 'neet-ug-practice')) {
+        const enrollRes = await fetch('/api/enroll-free', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Authorization': 'Bearer ' + token
+          },
+          body: JSON.stringify({ courseId })
+        });
+        if (enrollRes.ok) {
+          const retryRes = await fetch(`/api/test/${courseId}/${backendTestId}`, {
+            headers: { 'Authorization': 'Bearer ' + token }
+          });
+          return retryRes.json();
+        }
+      }
+      return data;
+    });
+
+  fetchTestWithFreeFallback()
     .then(data => {
       label.textContent = "I am ready to begin";
       btn.disabled = false;
