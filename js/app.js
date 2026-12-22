@@ -649,6 +649,78 @@ window.testSeries = [
     brandLabel: "APEX WALLAH"
   },
   {
+    id: "apex-zeal-2026",
+    code: "CSE",
+    learnTag: "ZEAL 2026",
+    examTag: "GATE 2026",
+    subjectTag: "Computer Science",
+    title: "Zeal CS GATE 2026 Test Series",
+    f: "gate",
+    lang: "English",
+    objective: "Objective",
+    tests: 78,
+    startDate: "2026-03-01",
+    endDate: "2027-02-15",
+    session: "2026-2027",
+    desc: "Complete Zeal GATE CSE 2026 Test Series featuring Topic-wise, Subject-wise, Round 1 & Round 2 Multi-Subject Tests, AIMTs, and Full-Length Mocks.",
+    features: [
+      "78 Tests: Topicwise, Subjectwise, Round 1 & 2, Mocks & AIMTs",
+      "Covers all 12 GATE CSE Subjects + Aptitude",
+      "Detailed Step-by-Step Solutions",
+      "180-Min Full Length GATE Exam Simulation",
+      "All-India Rank & Score Analysis",
+    ],
+    batches: [
+      {
+        name: "Batch 1",
+        start: "March 01, 2026",
+        time: "12:00 AM – 11:59 PM",
+        selected: true,
+      },
+    ],
+    schedule: [],
+    oldPrice: "₹500",
+    price: "₹129",
+    basePrice: 129,
+    brandLabel: "APEX ZEAL"
+  },
+  {
+    id: "apex-zeal-2025",
+    code: "CSE",
+    learnTag: "ZEAL 2025",
+    examTag: "GATE 2025",
+    subjectTag: "Computer Science",
+    title: "Zeal CS GATE 2025 Test Series",
+    f: "gate",
+    lang: "English",
+    objective: "Objective",
+    tests: 79,
+    startDate: "2026-03-01",
+    endDate: "2027-02-15",
+    session: "2026-2027",
+    desc: "Complete Zeal GATE CSE 2025 Test Series featuring Topic-wise, Subject-wise, Round 1 & Round 2 Multi-Subject Tests, and Full-Length Mocks.",
+    features: [
+      "79 Tests: Topicwise, Subjectwise, Round 1 & 2 & Full Mocks",
+      "Covers all 12 GATE CSE Subjects + Aptitude",
+      "Detailed Step-by-Step Solutions",
+      "180-Min Full Length GATE Exam Simulation",
+      "All-India Rank & Score Analysis",
+    ],
+    batches: [
+      {
+        name: "Batch 1",
+        start: "March 01, 2026",
+        time: "12:00 AM – 11:59 PM",
+        selected: true,
+      },
+    ],
+    schedule: [],
+    oldPrice: "₹500",
+    price: "₹129",
+    basePrice: 129,
+    brandLabel: "APEX ZEAL"
+  },
+  {
     id: "cse-gate-2026-pyq",
     code: "CSE",
     examTag: "GATE 2026",
@@ -1322,7 +1394,7 @@ function openDetail(id, pushHistory = true) {
     .join("");
 
   const dSchedule = document.getElementById("dSchedule");
-  if (id === "cse-gate-2027" || id === "cs-gate-pyq" || id === "ee-gate-pyq-2027" || id === "ee-gate-ace-2026" || id === "pw-cs-gate-2026" || id === "pw-cs-gate" || id === "neet-ug-practice" || id === "cse-dpp-2027" || id === "cse-full-mocks") {
+  if (id === "cse-gate-2027" || id === "cs-gate-pyq" || id === "ee-gate-pyq-2027" || id === "ee-gate-ace-2026" || id === "pw-cs-gate-2026" || id === "pw-cs-gate" || id === "neet-ug-practice" || id === "cse-dpp-2027" || id === "cse-full-mocks" || id === "apex-zeal-2026" || id === "apex-zeal-2025") {
     const enrolled = (window.isEnrolledSeries && window.isEnrolledSeries(id)) || false;
     if (dSchedule) {
       dSchedule.classList.add("pyq-full-width");
@@ -1557,7 +1629,7 @@ window.toggleBookmarkAnswer = function (cardIdx) {
   }
 
   if (isShown && window.MathJax && window.MathJax.typesetPromise) {
-    window.MathJax.typesetPromise([box]).catch(() => {});
+    window.MathJax.typesetPromise([box]).catch(() => { });
   }
 };
 
@@ -1748,7 +1820,7 @@ function renderBookmarks() {
   });
 
   if (window.MathJax && window.MathJax.typesetPromise) {
-    window.MathJax.typesetPromise([container]).catch(() => {});
+    window.MathJax.typesetPromise([container]).catch(() => { });
   }
   if (window.Prism && window.Prism.highlightAllUnder) {
     window.Prism.highlightAllUnder(container);
@@ -9346,8 +9418,8 @@ window.renderPYQAccordion = function (isEnrolled = true, statusFilter = "all", s
   const rawTargetSubjects = (seriesId === "cse-full-mocks")
     ? (window.CSE_FULL_MOCKS_SUBJECTS || [])
     : (seriesId === "neet-ug-practice")
-    ? (window.NEET_SUBJECTS || [])
-    : ((seriesId === "ee-gate-pyq-2027" || seriesId === "ee-gate-ace-2026") ? (window.PYQ_EE_SUBJECTS || []) : (window.PYQ_CS_SUBJECTS || []));
+      ? (window.NEET_SUBJECTS || [])
+      : ((seriesId === "ee-gate-pyq-2027" || seriesId === "ee-gate-ace-2026") ? (window.PYQ_EE_SUBJECTS || []) : (window.PYQ_CS_SUBJECTS || []));
   let targetSubjects = (seriesId === "cse-gate-2027" || seriesId === "neet-ug-practice" || seriesId === "cse-full-mocks")
     ? rawTargetSubjects
     : rawTargetSubjects.filter(s => s.id !== "isro" && s.id !== "gate_pyq");
