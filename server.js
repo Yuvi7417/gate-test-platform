@@ -137,6 +137,10 @@ if (serviceAccount) {
   console.warn("WARNING: Firebase Admin not initialized. Login will fail.");
 }
 
+// Lightweight health check endpoints for uptime/cron monitors (keeps Render awake)
+app.get('/api/health', (req, res) => res.status(200).send('OK'));
+app.get('/health', (req, res) => res.status(200).send('OK'));
+
 // Firebase Login API
 app.post('/api/firebase-login', async (req, res) => {
   const { idToken } = req.body;
