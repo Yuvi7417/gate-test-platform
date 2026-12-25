@@ -477,8 +477,8 @@ const descToCourseMap = {
   'ee-gate 2026 practice test series': 'ee-gate-pyq',
   'ee-gate 2027 practice test series': 'ee-gate-pyq-2027',
   'ce-gate 2026 practice test series': 'ce-gate-pyq',
-  'zeal cs gate 2026 test series': 'apex-zeal-2026',
-  'zeal cs gate 2025 test series': 'apex-zeal-2025'
+  'zeal cs gate 2026 test series': 'cs-gate-zeal-2026',
+  'zeal cs gate 2025 test series': 'cs-gate-zeal-2025'
 };
 
 function mapDescToCourseId(desc) {

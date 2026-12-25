@@ -649,7 +649,7 @@ window.testSeries = [
     brandLabel: "APEX WALLAH"
   },
   {
-    id: "apex-zeal-2026",
+    id: "cs-gate-zeal-2026",
     code: "CSE",
     learnTag: "ZEAL 2026",
     examTag: "GATE 2026",
@@ -685,7 +685,7 @@ window.testSeries = [
     brandLabel: "APEX ZEAL"
   },
   {
-    id: "apex-zeal-2025",
+    id: "cs-gate-zeal-2025",
     code: "CSE",
     learnTag: "ZEAL 2025",
     examTag: "GATE 2025",
@@ -1394,7 +1394,7 @@ function openDetail(id, pushHistory = true) {
     .join("");
 
   const dSchedule = document.getElementById("dSchedule");
-  if (id === "cse-gate-2027" || id === "cs-gate-pyq" || id === "ee-gate-pyq-2027" || id === "ee-gate-ace-2026" || id === "pw-cs-gate-2026" || id === "pw-cs-gate" || id === "neet-ug-practice" || id === "cse-dpp-2027" || id === "cse-full-mocks" || id === "apex-zeal-2026" || id === "apex-zeal-2025") {
+  if (id === "cse-gate-2027" || id === "cs-gate-pyq" || id === "ee-gate-pyq-2027" || id === "ee-gate-ace-2026" || id === "pw-cs-gate-2026" || id === "pw-cs-gate" || id === "neet-ug-practice" || id === "cse-dpp-2027" || id === "cse-full-mocks" || id === "cs-gate-zeal-2026" || id === "cs-gate-zeal-2025") {
     const enrolled = (window.isEnrolledSeries && window.isEnrolledSeries(id)) || false;
     if (dSchedule) {
       dSchedule.classList.add("pyq-full-width");
