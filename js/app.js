@@ -2344,17 +2344,26 @@ window.PYQ_CS_SUBJECTS = [
     regex: /(general aptitude|aptitude|\bga\b)/i
   },
   {
+    id: "rapid_fire",
+    name: "Rapid Fire SWT",
+    iconType: "text",
+    iconVal: "⚡",
+    iconBg: "#fef3c7",
+    iconColor: "#d97706",
+    regex: /(rapid\s*fire)/i
+  },
+  {
     id: "mst",
     name: "Mixed Subject Tests",
     iconType: "text",
     iconVal: "🔀",
     iconBg: "#fef3c7",
     iconColor: "#b45309",
-    regex: /(mixed subject|multiple subject|\bmst\b)/i
+    regex: /(mixed subject|multiple subject|\bmst\b|\bmixed\b)/i
   },
   {
     id: "flt",
-    name: "Full Length Mock Tests",
+    name: "Full Length Mock Tests (FST)",
     iconType: "text",
     iconVal: "🏆",
     iconBg: "#fce7f3",
