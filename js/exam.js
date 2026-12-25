@@ -1027,7 +1027,7 @@ function renderTestList(t, filter) {
   const grid = document.getElementById("testListGrid");
   const modFilter = document.querySelector(".module-filter");
   grid.className = "test-list-grid";
-  if (t.id === "cse-gate-2027" || t.id === "cs-gate-pyq" || t.id === "ee-gate-pyq-2027" || t.id === "ee-gate-ace-2026" || t.id === "pw-cs-gate-2026" || t.id === "pw-cs-gate" || t.id === "neet-ug-practice" || t.id === "cse-dpp-2027") {
+  if (t.id === "cse-gate-2027" || t.id === "cs-gate-pyq" || t.id === "ee-gate-pyq-2027" || t.id === "ee-gate-ace-2026" || t.id === "pw-cs-gate-2026" || t.id === "pw-cs-gate" || t.id === "neet-ug-practice" || t.id === "cse-dpp-2027" || t.id === "cse-full-mocks" || t.id === "apex-zeal-2026" || t.id === "apex-zeal-2025") {
     if (modFilter) modFilter.style.display = "none";
     if (window.renderPYQAccordion) {
       if (grid) {
