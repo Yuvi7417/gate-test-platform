@@ -1,0 +1,14 @@
+node_modules
+.git
+temp_chrome_profile
+scratch
+videos
+*.zip
+add.json
+biology-all.json
+chemistry-all.json
+physics-all.json
+js/*.src.js
+js/questions/*.src.js
+js/digital-logic-1-images*.json
+js/gate-result-dump.json

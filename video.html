@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Video Solution Player</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #0f172a;
+      color: #f8fafc;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 20px 16px;
+    }
+    .container {
+      width: 100%;
+      max-width: 1040px;
+    }
+    .header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+      padding: 14px 18px;
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 12px;
+    }
+    .title-group {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .badge {
+      background: #5a4bda;
+      color: #fff;
+      font-weight: 700;
+      font-size: 13px;
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+    .test-name {
+      font-size: 16px;
+      font-weight: 600;
+      color: #e2e8f0;
+    }
+    .back-btn {
+      background: #334155;
+      color: #f8fafc;
+      border: 1px solid #475569;
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background 0.15s ease;
+    }
+    .back-btn:hover { background: #475569; }
+    .player-wrap {
+      position: relative;
+      width: 100%;
+      padding-top: 56.25%;
+      background: #000;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid #334155;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+    }
+    .player-wrap iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .error-box {
+      padding: 48px 20px;
+      text-align: center;
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 12px;
+      color: #fca5a5;
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="title-group">
+        <span class="badge" id="qBadge">Video Solution</span>
+        <span class="test-name" id="testName">Test Solution</span>
+      </div>
+      <button class="back-btn" onclick="goBack()">← Back to Test</button>
+    </div>
+
+    <div id="playerArea"></div>
+  </div>
+
+  <script>
+    function extractYouTubeId(raw) {
+      if (!raw) return "";
+      const s = raw.trim();
+      if (/^[a-zA-Z0-9_-]{11}$/.test(s)) return s;
+      const m = s.match(/(?:v=|youtu\.be\/|embed\/)([a-zA-Z0-9_-]{11})/);
+      return m ? m[1] : "";
+    }
+
+    function goBack() {
+      if (window.opener && !window.opener.closed) {
+        window.close();
+      } else if (history.length > 1) {
+        history.back();
+      } else {
+        location.href = "index.html";
+      }
+    }
+
+    const params = new URLSearchParams(location.search);
+    const vid = extractYouTubeId(params.get("v"));
+    const q = params.get("q");
+    const test = params.get("test");
+
+    if (q) document.getElementById("qBadge").textContent = q + " Solution";
+    if (test) {
+      document.getElementById("testName").textContent = test;
+      document.title = (q ? q + " - " : "") + test + " | Video Solution";
+    }
+
+    const area = document.getElementById("playerArea");
+    if (vid) {
+      const src = `https://www.youtube.com/embed/${vid}?autoplay=1&rel=0&modestbranding=1`;
+      area.innerHTML = `<div class="player-wrap"><iframe src="${src}" title="Video Solution" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>`;
+    } else {
+      area.innerHTML = `<div class="error-box">Video ID not found or invalid. Please return to the test and try again.</div>`;
+    }
+  </script>
+</body>
+</html>

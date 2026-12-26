@@ -23,3 +23,4 @@ __pycache__/
 scratch/
 *recovery-codes*
 js/*.json
+videos/
