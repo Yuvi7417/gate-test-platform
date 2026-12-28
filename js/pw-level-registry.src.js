@@ -29299,3 +29299,2348 @@ if (typeof window !== "undefined") {
     window.testBackendIdMap["MST 07"] = _safeIdMst07;
     window.testBackendIdMap["Digital Electronics + Data Structures + General Aptitude"] = _safeIdMst07;
 }
+
+registerTest({
+    series: "pw-cs-gate",
+    name: "FLT 1 - Full Length Mock Test 1",
+    date: "December 12, 2026",
+    questions: [
+        {
+            marks: 1,
+            neg: 0.33,
+            type: "MCQ",
+            text: `<span style="display: inline;"><p>The department's attempt to tighten expense rules failed because the guidelines were so ______ that almost every clause could be read in two opposite ways.</p></span>`,
+            image: "",
+            options: [
+                `<p>stringent</p>`,
+                `<p>ambiguous</p>`,
+                `<p>lucid</p>`,
+                `<p>concise</p>`
+            ],
+            answer: "B",
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>A clause that can be read in two opposite ways is ambiguous. The other three words do not fit that meaning.</p></div>`
+        },
+        {
+            marks: 1,
+            neg: 0.33,
+            type: "MCQ",
+            text: `<span style="display: inline;"><p>The effect on sleep was one of the few results that ______ conclusive in the last trial.</p></span>`,
+            image: "",
+            options: [
+                `<p>were</p>`,
+                `<p>was</p>`,
+                `<p>is</p>`,
+                `<p>has been</p>`
+            ],
+            answer: "A",
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>In "one of the few results that&hellip;", the relative pronoun "that" refers to the plural "results", not to "one". So the verb is plural, and the past context gives "were".</p></div>`
+        },
+        {
+            marks: 1,
+            neg: 0.33,
+            type: "MCQ",
+            text: `<span style="display: inline;"><p>What replaces the question mark in the series 2, 5, 12, 27, 58,?</p></span>`,
+            image: "",
+            options: [
+                `<p>119</p>`,
+                `<p>116</p>`,
+                `<p>121</p>`,
+                `<p>123</p>`
+            ],
+            answer: "C",
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>The rule is <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi mathvariant="normal">a</mi><mrow><mi mathvariant="normal">n</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>=</mo><mn>2</mn><msub><mi mathvariant="normal">a</mi><mi mathvariant="normal">n</mi></msub><mo>+</mo><mi mathvariant="normal">n</mi></mrow></math>. Checking: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>&times;</mo><mn>2</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>5</mn></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>&times;</mo><mn>5</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>12</mn></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>&times;</mo><mn>12</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>27</mn></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>&times;</mo><mn>27</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>58</mn></mrow></math>. So the next term is <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>&times;</mo><mn>58</mn><mo>+</mo><mn>5</mn><mo>=</mo><mn>121</mn></mrow></math>.</p></div>`
+        },
+        {
+            marks: 1,
+            neg: 0,
+            type: "MSQ",
+            text: `<span style="display: inline;"><p>Given:</p>
+<ol>
+<li>Every approved report was reviewed.</li>
+<li>No flagged report was approved.</li>
+<li>Some reviewed reports were flagged.</li>
+</ol>
+<p>Which of the following conclusions must be true?</p></span>`,
+            image: "",
+            options: [
+                `<p>Some reviewed report was not approved.</p>`,
+                `<p>Some report that was not flagged was approved.</p>`,
+                `<p>Not every report was approved.</p>`,
+                `<p>Every approved report was unflagged.</p>`
+            ],
+            answer: ["A", "C", "D"],
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <ul>
+<li>By (3), some report is both reviewed and flagged. By (2), that report is not approved, so (A) and (C) follow.</li>
+<li>(2) says the same thing as (D).</li>
+<li>(B) is not forced, because it is consistent with the premises that no report was approved at all.</li>
+</ul></div>`
+        },
+        {
+            marks: 1,
+            neg: 0.33,
+            type: "MCQ",
+            text: `<span style="display: inline;"><p>Five friends P, Q, R, S, T sit in a row on chairs numbered 1 to 5 from left to right. S sits immediately to the left of T. P does not sit on either end chair. R sits on an end chair, and Q sits somewhere to the right of R. P and Q do not sit on adjacent chairs. Which two friends occupy chairs 2 and 4 (in that order)?</p></span>`,
+            image: "",
+            options: [
+                `<p>P and S</p>`,
+                `<p>S and Q</p>`,
+                `<p>P and T</p>`,
+                `<p>T and Q</p>`
+            ],
+            answer: "C",
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">R</mi></math> is on an end, and <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">Q</mi></math> is to its right, so <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">R</mi></math> is on chair <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math>.</p>
+<p>The <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mi mathvariant="normal">S</mi><mo>,</mo><mi mathvariant="normal">T</mi><mo>)</mo></mrow></math> pair can be at chairs <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>2</mn><mo>,</mo><mn>3</mn><mo>)</mo></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>3</mn><mo>,</mo><mn>4</mn><mo>)</mo></mrow></math> or <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>4</mn><mo>,</mo><mn>5</mn><mo>)</mo></mrow></math>. The four valid arrangements with <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">P</mi></math> not at an end are <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">R</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">S</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">T</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">P</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">Q</mi></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">R</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">P</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">S</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">T</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">Q</mi></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">R</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">P</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">Q</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">S</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">T</mi></mrow></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">R</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">Q</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">P</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">S</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">T</mi></mrow></math>.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">P</mi></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">Q</mi></math> are non-adjacent; this leaves only <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">R</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">P</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">S</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">T</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">Q</mi></mrow></math>.</p>
+<p>Chair <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> is <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">P</mi></math> and chair <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math> is <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">T</mi></math>.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0.66,
+            type: "MCQ",
+            text: `<span style="display: inline;"><p>A solid <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn><mo>&#160;</mo><mo>&#215;</mo><mo>&#160;</mo><mn>6</mn><mo>&#160;</mo><mo>&#215;</mo><mo>&#160;</mo><mn>6</mn></math> cube is painted red on all its faces and then cut into 216 unit cubes. How many unit cubes have at most one red face?</p></span>`,
+            image: "",
+            options: [
+                `<p>144</p>`,
+                `<p>160</p>`,
+                `<p>152</p>`,
+                `<p>128</p>`
+            ],
+            answer: "B",
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>Cubes with <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> painted faces are the <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn></math> corners. Cubes with <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> painted faces number <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12</mn><mo>&times;</mo><mn>4</mn><mo>=</mo><mn>48</mn></mrow></math>. So at most one painted face = <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>216</mn><mo>&minus;</mo><mn>8</mn><mo>&minus;</mo><mn>48</mn><mo>=</mo><mn>160</mn></mrow></math>. (Check: no paint is <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mn>4</mn><mn>3</mn></msup><mo>=</mo><mn>64</mn></mrow></math> and exactly one is <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6</mn><mo>&times;</mo><msup><mn>4</mn><mn>2</mn></msup><mo>=</mo><mn>96</mn></mrow></math>, and <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>64</mn><mo>+</mo><mn>96</mn><mo>=</mo><mn>160</mn></mrow></math>.)</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p style="text-align: justify;">Pipe <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">A</mi></math> fills an empty tank in <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>12</mn></math> hours and pipe <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">B</mi></math> fills it in <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20</mn></math> hours. A drain <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">C</mi></math> empties a full tank in <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>30</mn></math> hours. <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">A</mi></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">B</mi></math> are opened at <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>8</mn><mo>:</mo><mn>00</mn></mrow></math>. At <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>10</mn><mo>:</mo><mn>00</mn></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">C</mi></math> is also opened. How many hours after <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>8</mn><mo>:</mo><mn>00</mn></mrow></math> is the tank full? (Answer up to <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> decimal places.)</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: [9.33, 9.34],
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>In the first <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> hours, rate = <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn><mo>/</mo><mn>12</mn><mo>+</mo><mn>1</mn><mo>/</mo><mn>20</mn><mo>=</mo><mn>2</mn><mo>/</mo><mn>15</mn></mrow></math> per hour, so <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn><mo>/</mo><mn>15</mn></mrow></math> of the tank is filled. The remainder is <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>11</mn><mo>/</mo><mn>15</mn></mrow></math>. After <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">C</mi></math> opens, the net rate is <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>/</mo><mn>15</mn><mo>&minus;</mo><mn>1</mn><mo>/</mo><mn>30</mn><mo>=</mo><mn>1</mn><mo>/</mo><mn>10</mn></mrow></math> per hour, so it takes <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>11</mn><mo>/</mo><mn>15</mn><mo>)</mo><mo>&times;</mo><mn>10</mn><mo>=</mo><mn>22</mn><mo>/</mo><mn>3</mn><mo>&asymp;</mo><mn>7.33</mn></mrow></math> hours. Total = <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>+</mo><mn>7.33</mn><mo>=</mo><mn>9.33</mn></mrow></math> hours.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p>Revenue (<math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>₹</mo><mspace width="0.2em"></mspace><mi mathvariant="normal">crore</mi></mrow></math>) of three companies:</p>
+<table>
+<tbody>
+<tr>
+<th><math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">Year</mi></math></th>
+<th><math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">X</mi></math></th>
+<th><math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">Y</mi></math></th>
+<th><math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">Z</mi></math></th>
+</tr>
+<tr>
+<td><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2023</mn></math></td>
+<td><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>120</mn></math></td>
+<td><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>150</mn></math></td>
+<td><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>80</mn></math></td>
+</tr>
+<tr>
+<td><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2024</mn></math></td>
+<td><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>150</mn></math></td>
+<td><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>165</mn></math></td>
+<td><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>100</mn></math></td>
+</tr>
+<tr>
+<td><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2025</mn></math></td>
+<td><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>195</mn></math></td>
+<td><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>198</mn></math></td>
+<td><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>90</mn></math></td>
+</tr>
+</tbody>
+</table>
+<p>By what percentage does the combined revenue of the three companies in <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2025</mn></math> exceed their combined revenue in <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2023</mn></math>?</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 38,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2023</mn></math> total = <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>120</mn><mo>+</mo><mn>150</mn><mo>+</mo><mn>80</mn><mo>=</mo><mn>350</mn></mrow></math>. <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2025</mn></math> total = <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>195</mn><mo>+</mo><mn>198</mn><mo>+</mo><mn>90</mn><mo>=</mo><mn>483</mn></mrow></math>. The increase is <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>133</mn><mo>/</mo><mn>350</mn><mo>=</mo><mn>38</mn><mo>%</mo></mrow></math>.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0.66,
+            type: "MCQ",
+            text: `<span style="display: inline;"><p>A committee of 4 is to be formed from 6 men and 5 women with at least 2 women. A particular man M and a particular woman W refuse to serve together. In how many ways can the committee be formed?</p></span>`,
+            image: "",
+            options: [
+                `<p>175</p>`,
+                `<p>203</p>`,
+                `<p>215</p>`,
+                `<p>189</p>`
+            ],
+            answer: "D",
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>Committees with at least <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> women: <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">C</mi><mo>(</mo><mn>5</mn><mo>,</mo><mn>2</mn><mo>)</mo><mo>&middot;</mo><mi mathvariant="normal">C</mi><mo>(</mo><mn>6</mn><mo>,</mo><mn>2</mn><mo>)</mo><mo>+</mo><mi mathvariant="normal">C</mi><mo>(</mo><mn>5</mn><mo>,</mo><mn>3</mn><mo>)</mo><mo>&middot;</mo><mi mathvariant="normal">C</mi><mo>(</mo><mn>6</mn><mo>,</mo><mn>1</mn><mo>)</mo></math><math xmlns="http://www.w3.org/1998/Math/MathML"><mo>+</mo><mi mathvariant="normal">C</mi><mo>(</mo><mn>5</mn><mo>,</mo><mn>4</mn><mo>)</mo><mo>=</mo><mn>150</mn><mo>+</mo><mn>60</mn><mo>+</mo><mn>5</mn><mo>=</mo><mn>215</mn></math>.</p>
+<p>Committees containing both <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">M</mi></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">W</mi></math>: the other <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> members come from <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>9</mn></math> people (<math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math> men, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math> women), with at least <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math> more woman. That is <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">C</mi><mo>(</mo><mn>9</mn><mo>,</mo><mn>2</mn><mo>)</mo><mo>&minus;</mo><mi mathvariant="normal">C</mi><mo>(</mo><mn>5</mn><mo>,</mo><mn>2</mn><mo>)</mo><mo>=</mo><mn>36</mn><mo>&minus;</mo><mn>10</mn><mo>=</mo><mn>26</mn></mrow></math>.</p>
+<p>Answer = <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>215</mn><mo>&minus;</mo><mn>26</mn><mo>=</mo><mn>189</mn></mrow></math>.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p>The sum of the first n terms of an arithmetic progression is <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="normal">S</mi><mi mathvariant="normal">n</mi></msub><mo>=</mo><mn>3</mn><msup><mi mathvariant="normal">n</mi><mn>2</mn></msup><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>2</mn><mi mathvariant="normal">n</mi></math>. What is the sum of the 8th to the 12th terms (both inclusive)?</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 295,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi mathvariant="normal">S</mi><mn>12</mn></msub><mo>=</mo><mn>3</mn><mo>(</mo><mn>144</mn><mo>)</mo><mo>+</mo><mn>24</mn><mo>=</mo><mn>456</mn></mrow></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi mathvariant="normal">S</mi><mn>7</mn></msub><mo>=</mo><mn>3</mn><mo>(</mo><mn>49</mn><mo>)</mo><mo>+</mo><mn>14</mn><mo>=</mo><mn>161</mn></mrow></math>. The required sum = <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi mathvariant="normal">S</mi><mn>12</mn></msub><mo>&#8722;</mo><msub><mi mathvariant="normal">S</mi><mn>7</mn></msub><mo>=</mo><mn>295</mn></mrow></math>.</p></div>`
+        },
+        {
+            marks: 1,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p>How many strings of length 6 over the alphabet {a, b, c} contain each of the three letters at least once and have an even number of a's?</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 240,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>Since <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">a</mi></math> appears at least once, its count is even and <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&ge;</mo><mn>2</mn></math>, so it is <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> or <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math>.</p>
+<p>&bull; <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">a</mi><mo>=</mo><mn>2</mn></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mi mathvariant="normal">b</mi><mo>,</mo><mi mathvariant="normal">c</mi><mo>)</mo><mo>=</mo><mo>(</mo><mn>1</mn><mo>,</mo><mn>3</mn><mo>)</mo></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>2</mn><mo>,</mo><mn>2</mn><mo>)</mo></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>3</mn><mo>,</mo><mn>1</mn><mo>)</mo></math> gives <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn><mo>!</mo><mo>/</mo><mo>(</mo><mn>2</mn><mo>!</mo><mn>1</mn><mo>!</mo><mn>3</mn><mo>!</mo><mo>)</mo><mo>+</mo><mn>6</mn><mo>!</mo><mo>/</mo><mo>(</mo><mn>2</mn><mo>!</mo><mn>2</mn><mo>!</mo><mn>2</mn><mo>!</mo><mo>)</mo><mo>+</mo><mn>6</mn><mo>!</mo><mo>/</mo><mo>(</mo><mn>2</mn><mo>!</mo><mn>3</mn><mo>!</mo><mn>1</mn><mo>!</mo><mo>)</mo></math><math xmlns="http://www.w3.org/1998/Math/MathML"><mo>=</mo><mn>60</mn><mo>+</mo><mn>90</mn><mo>+</mo><mn>60</mn><mo>=</mo><mn>210</mn></math>.</p>
+<p>&bull; <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">a</mi><mo>=</mo><mn>4</mn></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mi mathvariant="normal">b</mi><mo>,</mo><mi mathvariant="normal">c</mi><mo>)</mo><mo>=</mo><mo>(</mo><mn>1</mn><mo>,</mo><mn>1</mn><mo>)</mo></math> gives <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn><mo>!</mo><mo>/</mo><mo>(</mo><mn>4</mn><mo>!</mo><mn>1</mn><mo>!</mo><mn>1</mn><mo>!</mo><mo>)</mo><mo>=</mo><mn>30</mn></math>.</p>
+<p>&bull; Total <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>=</mo><mn>240</mn></math>.</p></div>`
+        },
+        {
+            marks: 1,
+            neg: 0,
+            type: "MSQ",
+            text: `<span style="display: inline;"><p>Let <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">u</mi></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">v</mi><mo>&isin;</mo><msup><mi mathvariant="normal">ℝ</mi><mn>3</mn></msup></math> be non-zero vectors with <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi mathvariant="normal">v</mi><mi mathvariant="normal">T</mi></msup><mi mathvariant="normal">u</mi><mo>=</mo><mn>2</mn></math>, and let <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">A</mi><mo>=</mo><mi mathvariant="normal">I</mi><mo>+</mo><mi mathvariant="normal">u</mi><msup><mi mathvariant="normal">v</mi><mi mathvariant="normal">T</mi></msup></math>. Which of the following statements is/are TRUE?</p></span>`,
+            image: "",
+            options: [
+                `<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>det</mi><mo>(</mo><mi mathvariant="normal">A</mi><mo>)</mo><mo>=</mo><mn>3</mn></math></p>`,
+                `<p><math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi mathvariant="normal">A</mi><mrow><mo>&minus;</mo><mn>1</mn></mrow></msup><mo>=</mo><mi mathvariant="normal">I</mi><mo>&minus;</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mi mathvariant="normal">u</mi><msup><mi mathvariant="normal">v</mi><mi mathvariant="normal">T</mi></msup></math></p>`,
+                `<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mi mathvariant="normal">A</mi><mo>&minus;</mo><mi mathvariant="normal">I</mi><mo>)</mo><mo>(</mo><mi mathvariant="normal">A</mi><mo>&minus;</mo><mn>3</mn><mi mathvariant="normal">I</mi><mo>)</mo><mo>=</mo><mn>0</mn></math></p>`,
+                `<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">A</mi></math> has a repeated eigenvalue, so <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">A</mi></math> is not diagonalizable</p>`
+            ],
+            answer: ["A", "C"],
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">A</mi><mi mathvariant="normal">u</mi><mo>=</mo><mo>(</mo><mn>1</mn><mo>+</mo><msup><mi mathvariant="normal">v</mi><mi mathvariant="normal">T</mi></msup><mi mathvariant="normal">u</mi><mo>)</mo><mi mathvariant="normal">u</mi><mo>=</mo><mn>3</mn><mi mathvariant="normal">u</mi></math>, and <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>rank</mi><mo>(</mo><mi mathvariant="normal">A</mi><mo>&minus;</mo><mi mathvariant="normal">I</mi><mo>)</mo><mo>=</mo><mn>1</mn></math>, so the eigenvalue <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math> has geometric multiplicity <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math>. The eigenvalues are <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math>, so <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>det</mi><mo>=</mo><mn>3</mn></math> and (A) is true.</p>
+<p>&bull; <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mi mathvariant="normal">A</mi><mo>&minus;</mo><mi mathvariant="normal">I</mi><mo>)</mo><mo>(</mo><mi mathvariant="normal">A</mi><mo>&minus;</mo><mn>3</mn><mi mathvariant="normal">I</mi><mo>)</mo><mo>=</mo><mi mathvariant="normal">u</mi><msup><mi mathvariant="normal">v</mi><mi mathvariant="normal">T</mi></msup><mo>(</mo><mi mathvariant="normal">u</mi><msup><mi mathvariant="normal">v</mi><mi mathvariant="normal">T</mi></msup><mo>&minus;</mo><mn>2</mn><mi mathvariant="normal">I</mi><mo>)</mo></math><math xmlns="http://www.w3.org/1998/Math/MathML"><mo>=</mo><mo>(</mo><msup><mi mathvariant="normal">v</mi><mi mathvariant="normal">T</mi></msup><mi mathvariant="normal">u</mi><mo>)</mo><msup><mi>uv</mi><mi mathvariant="normal">T</mi></msup><mo>&minus;</mo><mn>2</mn><msup><mi>uv</mi><mi mathvariant="normal">T</mi></msup><mo>=</mo><mn>0</mn></math>, so (C) is true. The minimal polynomial has distinct roots, so, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">A</mi></math> is diagonalizable and (D) is false.</p>
+<p>&bull; <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mi mathvariant="normal">I</mi><mo>+</mo><mi mathvariant="normal">u</mi><msup><mi mathvariant="normal">v</mi><mi mathvariant="normal">T</mi></msup><mo>)</mo><mo>(</mo><mi mathvariant="normal">I</mi><mo>&minus;</mo><mi mathvariant="normal">c</mi><mo>&sdot;</mo><mi mathvariant="normal">u</mi><msup><mi mathvariant="normal">v</mi><mi mathvariant="normal">T</mi></msup><mo>)</mo><mo>=</mo><mi mathvariant="normal">I</mi><mo>+</mo><mo>(</mo><mn>1</mn><mo>&minus;</mo><mn>3</mn><mi mathvariant="normal">c</mi><mo>)</mo><mi mathvariant="normal">u</mi><msup><mi mathvariant="normal">v</mi><mi mathvariant="normal">T</mi></msup></math>, so <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">c</mi><mo>=</mo><mn>1</mn><mo>/</mo><mn>3</mn></math> and (B) is false.</p></div>`
+        },
+        {
+            marks: 1,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p>A processor has a base <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">CPI</mi></math> of <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1.2</mn></math>, which already assumes all <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">L</mi><mn>1</mn></math> accesses hit. On average, there are <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1.3</mn></math> memory references per instruction (instruction fetch plus data). The <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">L</mi><mn>1</mn></math> miss rate is <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn><mo>%</mo></math> per reference. An <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">L</mi><mn>1</mn></math> miss costs an additional <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn></math> cycles to access <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">L</mi><mn>2</mn></math>. The <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">L</mi><mn>2</mn></math> local miss rate is <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>25</mn><mo>%</mo></math>, and an <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">L</mi><mn>2</mn></math> miss costs an additional <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>80</mn></math> cycles to access main memory. Find the effective <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">CPI</mi></math>. (Answer up to <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> decimal places.)</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 3.02,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <ul>
+<li>Penalty per L1 miss = <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn><mo>+</mo><mn>0</mn><mo>.</mo><mn>25</mn><mo>&times;</mo><mn>80</mn><mo>=</mo><mn>28</mn></math> cycles.</li>
+<li>Stall per instruction = <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mo>.</mo><mn>3</mn><mo>&nbsp;</mo><mo>&times;</mo><mo>&nbsp;</mo><mn>0</mn><mo>.</mo><mn>05</mn><mo>&nbsp;</mo><mo>&times;</mo><mo>&nbsp;</mo><mn>28</mn><mo>=</mo><mn>1</mn><mo>.</mo><mn>82</mn></math>.</li>
+<li>CPI = <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mo>.</mo><mn>2</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>1</mn><mo>.</mo><mn>82</mn><mo>=</mo><mn>3</mn><mo>.</mo><mn>02</mn></math>.</li>
+</ul></div>`
+        },
+        {
+            marks: 1,
+            neg: 0.33,
+            type: "MCQ",
+            text: `<span style="display: inline;"><p style="text-align: justify;">A weighted undirected graph on vertices {A, B, C, D, E} has these edges: AB, BC, CA with weight 1 each; DA, DB, DC with weight 2 each; ED and EC with weight 3 each. How many distinct minimum spanning trees does it have?</p></span>`,
+            image: "",
+            options: [
+                `<p>12</p>`,
+                `<p>16</p>`,
+                `<p>18</p>`,
+                `<p>24</p>`
+            ],
+            answer: "C",
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>Apply Kruskal's algorithm weight class by weight class.</p>
+<ul>
+<li>Weight 1: choose any 2 of the 3 triangle edges, giving 3 ways.</li>
+<li>Weight 2: D joins the component through exactly one of 3 edges, giving 3 ways.</li>
+<li>Weight 3: E joins through ED or EC, giving 2 ways.</li>
+<li>Total = <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn><mo>&times;</mo><mn>3</mn><mo>&times;</mo><mn>2</mn><mo>=</mo><mn>18</mn><mo>.</mo></math></li>
+</ul></div>`
+        },
+        {
+            marks: 1,
+            neg: 0.33,
+            type: "MCQ",
+            text: `<span style="display: inline;"><p>for (i = 1; i &lt;= n; i *= 2)<br />&nbsp;&nbsp;for (j = 1; j &lt;= i; j++)<br />&nbsp;&nbsp;&nbsp;&nbsp;for (k = 1; k &lt;= n; k += j)<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;count++;</p>
+<p>The running time of this code is:</p></span>`,
+            image: "",
+            options: [
+                `<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">&Theta;</mi><mo>(</mo><mi mathvariant="normal">n</mi><mi>log</mi><mi mathvariant="normal">n</mi><mo>)</mo></math></p>`,
+                `<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">&Theta;</mi><mo>(</mo><mi mathvariant="normal">n</mi><msup><mi>log</mi><mn>2</mn></msup><mi mathvariant="normal">n</mi><mo>)</mo></math></p>`,
+                `<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">&Theta;</mi><mo>(</mo><mi mathvariant="normal">n</mi><msup><mi>log</mi><mn>3</mn></msup><mi mathvariant="normal">n</mi><mo>)</mo></math></p>`,
+                `<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">&Theta;</mi><mo>(</mo><msup><mi mathvariant="normal">n</mi><mn>2</mn></msup><mo>)</mo></math></p>`
+            ],
+            answer: "B",
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>The inner loop runs <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>[</mo><mi mathvariant="normal">n</mi><mo>/</mo><mi mathvariant="normal">j</mi><mo>]</mo></math> times. For a fixed <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">i</mi></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><msubsup><mo>&sum;</mo><mrow><mi mathvariant="normal">j</mi><mo>=</mo><mn>1</mn></mrow><mi mathvariant="normal">i</mi></msubsup><mi mathvariant="normal">n</mi><mo>/</mo><mi mathvariant="normal">j</mi><mo>&asymp;</mo><mi mathvariant="normal">n</mi><mi>ln</mi><mi mathvariant="normal">i</mi></math>. With <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">i</mi><mo>=</mo><msup><mn>2</mn><mi mathvariant="normal">t</mi></msup></math> for <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">t</mi><mo>=</mo><mn>0</mn><mo>..</mo><mi>log</mi><mi mathvariant="normal">n</mi></math>, this gives <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&sum;</mo><mi mathvariant="normal">n</mi><mo>&sdot;</mo><mi mathvariant="normal">t</mi><mo>&sdot;</mo><mi>ln</mi><mn>2</mn><mo>=</mo><mi mathvariant="normal">&Theta;</mi><mo>(</mo><mi mathvariant="normal">n</mi><msup><mi>log</mi><mn>2</mn></msup><mi mathvariant="normal">n</mi><mo>)</mo></math>.</p></div>`
+        },
+        {
+            marks: 1,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p>Three threads share an integer x, initially 0. Each thread executes x = x + 1 four times in a loop, with no synchronisation. Each x = x + 1 compiles to LOAD R, x; ADD R, 1; STORE x, R, where R is private to the thread. What is the minimum possible final value of x?</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 2,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>Lower bound: consider the thread that makes the very last store. It has already completed at least <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> earlier iterations, so its final <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">LOAD</mi></math> happens after at least one store has made <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">x</mi><mo>&#8805;</mo><mn>1</mn></mrow></math>. It therefore stores a value <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>&#8805;</mo><mn>2</mn></mrow></math>.</p>
+<p>Achievability: <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">T1</mi></math> loads <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0</mn></math>. <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">T2</mi></math> completes all <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math> iterations, and <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">T3</mi></math> completes <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math>, so <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">x</mi><mo>=</mo><mn>7</mn></mrow></math>. <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">T1</mi></math> stores <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math>. <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">T3</mi></math> loads <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math> for its last iteration. <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">T1</mi></math> finishes its remaining <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> iterations, so <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">x</mi><mo>=</mo><mn>4</mn></mrow></math>. <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">T3</mi></math> stores <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math>.</p>
+<p>Minimum = <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math>.</p></div>`
+        },
+        {
+            marks: 1,
+            neg: 0.33,
+            type: "MCQ",
+            text: `<span style="display: inline;"><p>A process has 3 initially empty frames and the reference string 4 1 2 4 3 1 5 2 4 3 1 5 4. Let L and F be the number of page faults under LRU and FIFO, respectively. What is L &minus; F?</p></span>`,
+            image: "",
+            options: [
+                `<p>5</p>`,
+                `<p>3</p>`,
+                `<p>4</p>`,
+                `<p>6</p>`
+            ],
+            answer: "A",
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>FIFO faults at positions <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>7</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>9</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>11</mn></math>, so <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">F</mi><mo>=</mo><mn>7</mn></mrow></math>.</p>
+<p>LRU: only the <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math>th reference (<math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math>) hits, because the cyclic pattern keeps evicting the page needed next. So <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">L</mi><mo>=</mo><mn>12</mn></mrow></math>.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">L</mi><mo>&minus;</mo><mi mathvariant="normal">F</mi><mo>=</mo><mn>5</mn></mrow></math>.</p></div>`
+        },
+        {
+            marks: 1,
+            neg: 0,
+            type: "MSQ",
+            text: `<span style="display: inline;"><p>Which of the following languages is/are NOT context-free?</p></span>`,
+            image: "",
+            options: [
+                `<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>{</mo><msup><mi mathvariant="normal">a</mi><mi mathvariant="normal">i</mi></msup><msup><mi mathvariant="normal">b</mi><mi mathvariant="normal">j</mi></msup><msup><mi mathvariant="normal">c</mi><mi mathvariant="normal">i</mi></msup><msup><mi mathvariant="normal">d</mi><mi mathvariant="normal">j</mi></msup><mo>|</mo><mi mathvariant="normal">i</mi><mo>,</mo><mi mathvariant="normal">j</mi><mo>&ge;</mo><mn>1</mn><mo>}</mo></mrow></math></p>`,
+                `<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>{</mo><mi mathvariant="normal">x</mi><mo>#</mo><mi mathvariant="normal">y</mi><mo>|</mo><mi mathvariant="normal">x</mi><mo>,</mo><mi mathvariant="normal">y</mi><mo>&isin;</mo><msup><mrow><mo>{</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo>}</mo></mrow><mo>*</mo></msup><mo>,</mo><mi mathvariant="normal">x</mi><mo>&ne;</mo><mi mathvariant="normal">y</mi><mo>}</mo></mrow></math></p>`,
+                `<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>{</mo><msup><mi mathvariant="normal">a</mi><mi mathvariant="normal">n</mi></msup><msup><mi mathvariant="normal">b</mi><mrow><mo>(</mo><msup><mi mathvariant="normal">n</mi><mn>2</mn></msup><mo>)</mo></mrow></msup><mo>|</mo><mi mathvariant="normal">n</mi><mo>&ge;</mo><mn>1</mn><mo>}</mo></mrow></math></p>`,
+                `<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>{</mo><msup><mi mathvariant="normal">a</mi><mi mathvariant="normal">i</mi></msup><msup><mi mathvariant="normal">b</mi><mi mathvariant="normal">j</mi></msup><msup><mi mathvariant="normal">c</mi><mi mathvariant="normal">k</mi></msup><mo>|</mo><mi mathvariant="normal">i</mi><mo>&ne;</mo><mi mathvariant="normal">j</mi><mtext> or </mtext><mi mathvariant="normal">j</mi><mo>&ne;</mo><mi mathvariant="normal">k</mi><mo>}</mo></mrow></math></p>`
+            ],
+            answer: ["A", "C"],
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>(A) is not a <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">CFL</mi></math>. The pairs <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mi mathvariant="normal">a</mi><mo>,</mo><mi mathvariant="normal">c</mi><mo>)</mo></mrow></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mi mathvariant="normal">b</mi><mo>,</mo><mi mathvariant="normal">d</mi><mo>)</mo></mrow></math> cross, and pumping <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">z</mi><mo>=</mo><msup><mi mathvariant="normal">a</mi><mi mathvariant="normal">p</mi></msup><msup><mi mathvariant="normal">b</mi><mi mathvariant="normal">p</mi></msup><msup><mi mathvariant="normal">c</mi><mi mathvariant="normal">p</mi></msup><msup><mi mathvariant="normal">d</mi><mi mathvariant="normal">p</mi></msup></mrow></math> fails.</p>
+<p>(C) is not a <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">CFL</mi></math>. Take <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">z</mi><mo>=</mo><msup><mi mathvariant="normal">a</mi><mi mathvariant="normal">p</mi></msup><msup><mi mathvariant="normal">b</mi><mrow><mo>(</mo><msup><mi mathvariant="normal">p</mi><mn>2</mn></msup><mo>)</mo></mrow></msup></mrow></math>. Pumping only <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">a</mi></math>'s or only <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">b</mi></math>'s breaks <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">b</mi><mo>=</mo><msup><mi mathvariant="normal">a</mi><mn>2</mn></msup></mrow></math>. If the pumped parts straddle the <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">a</mi><mo>/</mo><mi mathvariant="normal">b</mi></mrow></math> boundary, then <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mi mathvariant="normal">p</mi><mi mathvariant="normal">s</mi><mo>+</mo><msup><mi mathvariant="normal">s</mi><mn>2</mn></msup><mo>&gt;</mo><mi mathvariant="normal">t</mi></mrow></math> for any <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">t</mi><mo>&le;</mo><mi mathvariant="normal">p</mi></mrow></math>, so the counts still don't match.</p>
+<p>(B) is <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">CFL</mi></math>. Either <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>|</mo><mi mathvariant="normal">x</mi><mo>|</mo><mo>&ne;</mo><mo>|</mo><mi mathvariant="normal">y</mi><mo>|</mo></mrow></math>, or the strings differ at some position, and a <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">PDA</mi></math> can guess that position.</p>
+<p>(D) is a union of two <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">CFL</mi></math>s (<math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>{</mo><mi mathvariant="normal">i</mi><mo>&ne;</mo><mi mathvariant="normal">j</mi><mo>}</mo></mrow></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>{</mo><mi mathvariant="normal">j</mi><mo>&ne;</mo><mi mathvariant="normal">k</mi><mo>}</mo></mrow></math>), so it is <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">CFL</mi></math>.</p></div>`
+        },
+        {
+            marks: 1,
+            neg: 0.33,
+            type: "MCQ",
+            text: `<span style="display: inline;"><p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">R</mi><mo>(</mo><mi mathvariant="normal">A</mi><mo>,</mo><mi mathvariant="normal">B</mi><mo>,</mo><mi mathvariant="normal">C</mi><mo>,</mo><mi mathvariant="normal">D</mi><mo>,</mo><mi mathvariant="normal">E</mi><mo>)</mo></mrow></math> has the FDs: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">A</mi><mi mathvariant="normal">B</mi><mo>&rarr;</mo><mi mathvariant="normal">C</mi></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">C</mi><mo>&rarr;</mo><mi mathvariant="normal">D</mi></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">D</mi><mo>&rarr;</mo><mi mathvariant="normal">E</mi></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">E</mi><mo>&rarr;</mo><mi mathvariant="normal">A</mi></mrow></math>. Which option correctly gives the number of candidate keys and the highest normal form of <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">R</mi></math>?</p></span>`,
+            image: "",
+            options: [
+                `<p>3 keys; BCNF</p>`,
+                `<p>4 keys; 2NF but not 3NF</p>`,
+                `<p>4 keys; 3NF but not BCNF</p>`,
+                `<p>1 key; 3NF but not BCNF</p>`
+            ],
+            answer: "C",
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>B never appears on the right-hand side, so B is in every key. AB, BC, BD and BE each have closure equal to all attributes, so there are 4 candidate keys. Every attribute is prime, so R is in 3NF. <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">C</mi><mo>&rarr;</mo><mi mathvariant="normal">D</mi></math> has a non-superkey determinant, so R is not in BCNF.</p></div>`
+        },
+        {
+            marks: 1,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p>Consider labelled trees on the vertex set {1, 2, 3, 4, 5, 6}. How many such trees have vertex 1 with degree exactly 3?</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 150,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>In the Pr&uuml;fer sequence (length <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math>), vertex <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">v</mi></math> appears <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">deg</mi><mo>(</mo><mi mathvariant="normal">v</mi><mo>)</mo><mo>&minus;</mo><mn>1</mn></mrow></math> times. So <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math> appears exactly twice: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">C</mi><mo>(</mo><mn>4</mn><mo>,</mo><mn>2</mn><mo>)</mo><mo>=</mo><mn>6</mn></mrow></math> position choices. The other <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> positions take any of the <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math> other labels: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mn>5</mn><mn>2</mn></msup><mo>=</mo><mn>25</mn></mrow></math>, Total = <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6</mn><mo>&times;</mo><mn>25</mn><mo>=</mo><mn>150</mn></mrow></math>.</p></div>`
+        },
+        {
+            marks: 1,
+            neg: 0.33,
+            type: "MCQ",
+            text: `<span style="display: inline;"><p>How many Boolean functions f(x, y, z) are both self-dual and monotone (non-decreasing in every variable)?</p></span>`,
+            image: "",
+            options: [
+                `<p>3</p>`,
+                `<p>5</p>`,
+                `<p>4</p>`,
+                `<p>6</p>`
+            ],
+            answer: "C",
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>Self-duality means <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">f</mi><mo>(</mo><mover><mi mathvariant="normal">x</mi><mo>&macr;</mo></mover><mo>)</mo><mo>=</mo><mo>&not;</mo><mi mathvariant="normal">f</mi><mo>(</mo><mi mathvariant="normal">x</mi><mo>)</mo></mrow></math>, so each complementary pair of inputs has exactly one <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math>. Monotonicity forces <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">f</mi><mo>(</mo><mn>000</mn><mo>)</mo><mo>=</mo><mn>0</mn></mrow></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">f</mi><mo>(</mo><mn>111</mn><mo>)</mo><mo>=</mo><mn>1</mn></mrow></math>. That leaves <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> pairs: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mo>{</mo><mi mathvariant="normal">x</mi><mo>}</mo><mo>,</mo><mo>{</mo><mi mathvariant="normal">y</mi><mo>,</mo><mi mathvariant="normal">z</mi><mo>}</mo><mo>)</mo></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mo>{</mo><mi mathvariant="normal">y</mi><mo>}</mo><mo>,</mo><mo>{</mo><mi mathvariant="normal">x</mi><mo>,</mo><mi mathvariant="normal">z</mi><mo>}</mo><mo>)</mo></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mo>{</mo><mi mathvariant="normal">z</mi><mo>}</mo><mo>,</mo><mo>{</mo><mi mathvariant="normal">x</mi><mo>,</mo><mi mathvariant="normal">y</mi><mo>}</mo><mo>)</mo></mrow></math>.</p>
+<p>No singleton is <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math>: all pairs are <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math>, which gives <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">majority</mi><mo>(</mo><mi mathvariant="normal">x</mi><mo>,</mo><mi mathvariant="normal">y</mi><mo>,</mo><mi mathvariant="normal">z</mi><mo>)</mo></mrow></math>. <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math> function.</p>
+<p>Exactly one singleton, say <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>{</mo><mi mathvariant="normal">x</mi><mo>}</mo></mrow></math>, is <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math>: this gives the dictator function <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">f</mi><mo>=</mo><mi mathvariant="normal">x</mi></mrow></math>. <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> functions.</p>
+<p>Two singletons <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>{</mo><mi mathvariant="normal">x</mi><mo>}</mo></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>{</mo><mi mathvariant="normal">y</mi><mo>}</mo></mrow></math> both <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math>: monotonicity gives <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">f</mi><mo>(</mo><mo>{</mo><mi mathvariant="normal">x</mi><mo>,</mo><mi mathvariant="normal">z</mi><mo>}</mo><mo>)</mo><mo>=</mo><mn>1</mn></mrow></math>, but self-duality with <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">f</mi><mo>(</mo><mo>{</mo><mi mathvariant="normal">y</mi><mo>}</mo><mo>)</mo><mo>=</mo><mn>1</mn></mrow></math> gives <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">f</mi><mo>(</mo><mo>{</mo><mi mathvariant="normal">x</mi><mo>,</mo><mi mathvariant="normal">z</mi><mo>}</mo><mo>)</mo><mo>=</mo><mn>0</mn></mrow></math>. Contradiction.</p>
+<p>Total = <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>4</mn></mrow></math>.</p></div>`
+        },
+        {
+            marks: 1,
+            neg: 0.33,
+            type: "MCQ",
+            text: `<span style="display: inline;"><p style="text-align: justify;">Keys <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>50</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>30</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>70</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>40</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>60</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>80</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>35</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>45</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>65</mn></math> are inserted in this order into an empty <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">BST</mi></math>. Then <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>30</mn></math> is deleted using its in-order successor, and then <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>50</mn></math> is deleted using its in-order predecessor. What is the post-order traversal of the resulting tree?</p></span>`,
+            image: "",
+            options: [
+                `<p>20 45 40 35 65 80 70 60</p>`,
+                `<p>35 40 20 65 60 80 70 45</p>`,
+                `<p>20 40 35 65 60 80 70 45</p>`,
+                `<p>20 40 35 60 65 80 70 45</p>`
+            ],
+            answer: "C",
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>Initial tree: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>50</mn><mo>(</mo><mn>30</mn><mo>(</mo><mn>20</mn><mo>,</mo><mn>40</mn><mo>(</mo><mn>35</mn><mo>,</mo><mn>45</mn><mo>)</mo><mo>)</mo><mo>,</mo></math><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>70</mn><mo>(</mo><mn>60</mn><mo>(</mo><mo>&minus;</mo><mo>,</mo><mn>65</mn><mo>)</mo><mo>,</mo><mn>80</mn><mo>)</mo><mo>)</mo></math>.</p>
+<p>Delete <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>30</mn></math>: successor is <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>35</mn></math>, so <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>35</mn></math> replaces <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>30</mn></math>, and its old leaf is removed. Tree: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>50</mn><mo>(</mo><mn>35</mn><mo>(</mo><mn>20</mn><mo>,</mo><mn>40</mn><mo>(</mo><mo>&minus;</mo><mo>,</mo><mn>45</mn><mo>)</mo><mo>)</mo><mo>,</mo><mn>70</mn><mo>(</mo><mo>...</mo><mo>)</mo><mo>)</mo></mrow></math></p>
+<p>Delete <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>50</mn></math>: predecessor is the max of the left subtree, which is <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>45</mn></math>. <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>45</mn></math> replaces <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>50</mn></math>, and its leaf is removed.</p>
+<p>Final tree: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>45</mn><mo>(</mo><mn>35</mn><mo>(</mo><mn>20</mn><mo>,</mo><mn>40</mn><mo>)</mo><mo>,</mo><mn>70</mn><mo>(</mo><mn>60</mn><mo>(</mo><mo>&minus;</mo><mo>,</mo><mn>65</mn><mo>)</mo><mo>,</mo><mn>80</mn><mo>)</mo><mo>)</mo></mrow></math>.</p>
+<p>Post-order: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>20</mn><mspace width="0.2em"></mspace><mn>40</mn><mspace width="0.2em"></mspace><mn>35</mn><mspace width="0.2em"></mspace><mn>65</mn><mspace width="0.2em"></mspace><mn>60</mn><mspace width="0.2em"></mspace><mn>80</mn><mspace width="0.2em"></mspace><mn>70</mn><mspace width="0.2em"></mspace><mn>45</mn></mrow></math>.</p></div>`
+        },
+        {
+            marks: 1,
+            neg: 0.33,
+            type: "MCQ",
+            text: `<span style="display: inline;"><p>Solve <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">T</mi><mo>(</mo><mi mathvariant="normal">n</mi><mo>)</mo><mo>=</mo><mn>2</mn><mi mathvariant="normal">T</mi><mo>(</mo><mi mathvariant="normal">n</mi><mo>/</mo><mn>2</mn><mo>)</mo><mo>+</mo><mi mathvariant="normal">n</mi><mo>/</mo><msub><mi mathvariant="normal">log</mi><mn>2</mn></msub><mi mathvariant="normal">n</mi></mrow></math>, with <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">T</mi><mo>(</mo><mn>1</mn><mo>)</mo><mo>=</mo><mn>1</mn></mrow></math>.</p></span>`,
+            image: "",
+            options: [
+                `<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">&Theta;</mi><mo>(</mo><mi mathvariant="normal">n</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">log</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">n</mi><mo>)</mo></mrow></math></p>`,
+                `<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">&Theta;</mi><mo>(</mo><mi mathvariant="normal">n</mi><mo>)</mo></mrow></math></p>`,
+                `<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">&Theta;</mi><mo>(</mo><mi mathvariant="normal">n</mi><mspace width="0.2em"></mspace><msup><mi mathvariant="normal">log</mi><mn>2</mn></msup><mspace width="0.2em"></mspace><mi mathvariant="normal">n</mi><mo>)</mo></mrow></math></p>`,
+                `<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">&Theta;</mi><mo>(</mo><mi mathvariant="normal">n</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">log</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">log</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">n</mi><mo>)</mo></mrow></math></p>`
+            ],
+            answer: "D",
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>The Master Theorem does not apply. In the recursion tree, level <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">i</mi></math> has <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>2</mn><mi mathvariant="normal">i</mi></msup></math> nodes, each costing <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mi mathvariant="normal">n</mi><mo>/</mo><msup><mn>2</mn><mi mathvariant="normal">i</mi></msup><mo>)</mo><mo>/</mo><mo>(</mo><mi mathvariant="normal">log</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">n</mi><mo>&minus;</mo><mi mathvariant="normal">i</mi><mo>)</mo></mrow></math>, so the level cost is <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">n</mi><mo>/</mo><mo>(</mo><mi mathvariant="normal">log</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">n</mi><mo>&minus;</mo><mi mathvariant="normal">i</mi><mo>)</mo></mrow></math>.</p>
+<p>Summing over <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">i</mi></math> gives <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">n</mi><mo>&middot;</mo><mo>(</mo><mn>1</mn><mo>+</mo><mn>1</mn><mo>/</mo><mn>2</mn><mo>+</mo><mo>...</mo><mo>+</mo><mn>1</mn><mo>/</mo><mi>log</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">n</mi><mo>)</mo></math><math xmlns="http://www.w3.org/1998/Math/MathML"><mo>=</mo><mi mathvariant="normal">n</mi><mo>&middot;</mo><mi mathvariant="normal">H</mi><mo>(</mo><mi>log</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">n</mi><mo>)</mo><mo>=</mo><mi mathvariant="normal">&Theta;</mi><mo>(</mo><mi mathvariant="normal">n</mi><mspace width="0.2em"></mspace><mi>log</mi><mspace width="0.2em"></mspace><mi>log</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">n</mi><mo>)</mo></math>.</p></div>`
+        },
+        {
+            marks: 1,
+            neg: 0.33,
+            type: "MCQ",
+            text: `<span style="display: inline;"><p>How many distinct longest increasing subsequences (by index positions) does the sequence 3, 1, 4, 2, 5, 7, 6, 8 have?</p></span>`,
+            image: "",
+            options: [
+                `<p>6</p>`,
+                `<p>5</p>`,
+                `<p>4</p>`,
+                `<p>8</p>`
+            ],
+            answer: "A",
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>Let <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mi mathvariant="normal">length</mi><mo>,</mo><mi mathvariant="normal">count</mi><mo>)</mo></mrow></math> of the <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">LIS</mi></math> ending at each element be:</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mo>:</mo><mo>(</mo><mn>1</mn><mo>,</mo><mn>1</mn><mo>)</mo></mrow></math></p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn><mo>:</mo><mo>(</mo><mn>1</mn><mo>,</mo><mn>1</mn><mo>)</mo></mrow></math></p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn><mo>:</mo><mo>(</mo><mn>2</mn><mo>,</mo><mn>2</mn><mo>)</mo></mrow></math>, from <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math></p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>:</mo><mo>(</mo><mn>2</mn><mo>,</mo><mn>1</mn><mo>)</mo></mrow></math>, from <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math></p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mo>:</mo><mo>(</mo><mn>3</mn><mo>,</mo><mn>3</mn><mo>)</mo></mrow></math>, from <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math> (<math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> ways) and <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> (<math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math> way)</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>7</mn><mo>:</mo><mo>(</mo><mn>4</mn><mo>,</mo><mn>3</mn><mo>)</mo></mrow></math></p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6</mn><mo>:</mo><mo>(</mo><mn>4</mn><mo>,</mo><mn>3</mn><mo>)</mo></mrow></math></p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>8</mn><mo>:</mo><mo>(</mo><mn>5</mn><mo>,</mo><mn>6</mn><mo>)</mo></mrow></math>, from <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>7</mn></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn></math></p>
+<p>The <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">LIS</mi></math> length is <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math>, and its count is <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn></math>.</p></div>`
+        },
+        {
+            marks: 1,
+            neg: 0,
+            type: "MSQ",
+            text: `<span style="display: inline;"><p>#Q. Which of the following problems is/are decidable?</p></span>`,
+            image: "",
+            options: [
+                `<p>Given a <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">CFG</mi></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">G</mi></math> over <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">&#931;</mi></math>, is <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">L</mi><mo>(</mo><mi mathvariant="normal">G</mi><mo>)</mo><mo>=</mo><msup><mi mathvariant="normal">&#931;</mi><mo>*</mo></msup></mrow></math>?</p>`,
+                `<p>Given a <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">CFG</mi></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">G</mi></math> and a <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">DFA</mi></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">M</mi></math>, is <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">L</mi><mo>(</mo><mi mathvariant="normal">G</mi><mo>)</mo><mo>&sube;</mo><mi mathvariant="normal">L</mi><mo>(</mo><mi mathvariant="normal">M</mi><mo>)</mo></mrow></math>?</p>`,
+                `<p>Given two <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">CFG</mi></math>s <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="normal">G</mi><mn>1</mn></msub></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="normal">G</mi><mn>2</mn></msub></math>, is <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">L</mi><mo>(</mo><msub><mi mathvariant="normal">G</mi><mn>1</mn></msub><mo>)</mo><mo>&cap;</mo><mi mathvariant="normal">L</mi><mo>(</mo><msub><mi mathvariant="normal">G</mi><mn>2</mn></msub><mo>)</mo><mo>=</mo><mi mathvariant="normal">&empty;</mi></mrow></math>?</p>`,
+                `<p>Given a <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">CFG</mi></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">G</mi></math>, is <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">L</mi><mo>(</mo><mi mathvariant="normal">G</mi><mo>)</mo></mrow></math> infinite?</p>`
+            ],
+            answer: ["B", "D"],
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>(B) <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">L</mi><mo>(</mo><mi mathvariant="normal">G</mi><mo>)</mo><mo>&cap;</mo><mi mathvariant="normal">complement</mi><mo>(</mo><mi mathvariant="normal">L</mi><mo>(</mo><mi mathvariant="normal">M</mi><mo>)</mo><mo>)</mo></mrow></math> is context-free because <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">CFL</mi></math>s are closed under intersection with regular languages. Its emptiness is decidable.</p>
+<p>(D) Decidability of <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">CFG</mi></math> infinitude: Convert the grammar to Chomsky Normal Form and use the standard infinitude test based on reachable productive cycles. A reachable productive cycle permits arbitrarily long derivations; if no such cycle exists, the language is finite. This property is decidable.</p>
+<p>(A) <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">CFG</mi></math> universality is undecidable.</p>
+<p>(C) Intersection-emptiness of <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">CFL</mi></math>s is undecidable (via <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">PCP</mi></math>).</p></div>`
+        },
+        {
+            marks: 1,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p>Processes with (arrival, burst): <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">P</mi><mn>1</mn><mo>(</mo><mn>0</mn><mo>,</mo><mn>8</mn><mo>)</mo></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">P</mi><mn>2</mn><mo>(</mo><mn>1</mn><mo>,</mo><mn>4</mn><mo>)</mo></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">P</mi><mn>3</mn><mo>(</mo><mn>2</mn><mo>,</mo><mn>2</mn><mo>)</mo></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">P</mi><mn>4</mn><mo>(</mo><mn>3</mn><mo>,</mo><mn>1</mn><mo>)</mo></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">P</mi><mn>5</mn><mo>(</mo><mn>5</mn><mo>,</mo><mn>3</mn><mo>)</mo></mrow></math>. The scheduler is <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">SRTF</mi></math>. Ties are broken in favour of the currently running process, then the earlier arrival. What is the average waiting time? (Answer up to <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> decimal places.)</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 3.4,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>Gantt chart:</p>
+<p>Time Process</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>0</mn><mo>&mdash;</mo><mn>1</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">P</mi><mn>1</mn></mrow></math></p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn><mo>&mdash;</mo><mn>2</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">P</mi><mn>2</mn></mrow></math></p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>&mdash;</mo><mn>4</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">P</mi><mn>3</mn></mrow></math></p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn><mo>&mdash;</mo><mn>5</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">P</mi><mn>4</mn></mrow></math></p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mo>&mdash;</mo><mn>8</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">P</mi><mn>2</mn></mrow></math></p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>8</mn><mo>&mdash;</mo><mn>11</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">P</mi><mn>5</mn></mrow></math></p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>11</mn><mo>&mdash;</mo><mn>18</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">P</mi><mn>1</mn></mrow></math></p>
+<p>At <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">t</mi><mo>=</mo><mn>3</mn></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">P</mi><mn>3</mn></mrow></math> (rem <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math>) ties with <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">P</mi><mn>4</mn></mrow></math> (<math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math>), and the running process wins. At <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">t</mi><mo>=</mo><mn>5</mn></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">P</mi><mn>2</mn></mrow></math> (rem <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math>) ties with <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">P</mi><mn>5</mn></mrow></math> (<math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math>), and the earlier arrival wins.</p>
+<p>Completion times: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">P</mi><mn>1</mn><mspace width="0.2em"></mspace><mn>18</mn></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">P</mi><mn>2</mn><mspace width="0.2em"></mspace><mn>8</mn></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">P</mi><mn>3</mn><mspace width="0.2em"></mspace><mn>4</mn></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">P</mi><mn>4</mn><mspace width="0.2em"></mspace><mn>5</mn></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">P</mi><mn>5</mn><mspace width="0.2em"></mspace><mn>11</mn></mrow></math>.</p>
+<p>Waiting times: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">P</mi><mn>1</mn><mo>=</mo><mn>18</mn><mo>&minus;</mo><mn>0</mn><mo>&minus;</mo><mn>8</mn><mo>=</mo><mn>10</mn></mrow></math>; <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">P</mi><mn>2</mn><mo>=</mo><mn>8</mn><mo>&minus;</mo><mn>1</mn><mo>&minus;</mo><mn>4</mn><mo>=</mo><mn>3</mn></mrow></math>; <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">P</mi><mn>3</mn><mo>=</mo><mn>0</mn></mrow></math>; <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">P</mi><mn>4</mn><mo>=</mo><mn>5</mn><mo>&minus;</mo><mn>3</mn><mo>&minus;</mo><mn>1</mn><mo>=</mo><mn>1</mn></mrow></math>; <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">P</mi><mn>5</mn><mo>=</mo><mn>11</mn><mo>&minus;</mo><mn>5</mn><mo>&minus;</mo><mn>3</mn><mo>=</mo><mn>3</mn></mrow></math>.</p>
+<p>Sum = <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>17</mn></math>, so average = <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>17</mn><mo>/</mo><mn>5</mn><mo>=</mo><mn>3.40</mn></mrow></math>.</p></div>`
+        },
+        {
+            marks: 1,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p>A system has a <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>32</mn></math>-bit virtual address, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">KB</mi></mrow></math> pages and <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math>-byte page table entries, with two-level paging where each page table fits exactly in one page. A process uses exactly three regions:</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>[</mo><mn>0</mn><mo>,</mo><mn>6</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">MB</mi><mo>)</mo></mrow></math></p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>[</mo><mn>1</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">GB</mi><mo>,</mo><mn>1</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">GB</mi><mo>+</mo><mn>3</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">MB</mi><mo>)</mo></mrow></math></p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>[</mo><mn>4</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">GB</mi><mo>&minus;</mo><mn>5</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">MB</mi><mo>,</mo><mn>4</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">GB</mi><mo>)</mo></mrow></math></p>
+<p>Page tables are allocated only when needed. What is the total memory (in <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">KB</mi></math>) used by the page tables?</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 24,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>Each table has <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1024</mn></math> entries (<math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10</mn></math> bits), so a second-level table maps <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">MB</mi></mrow></math>.</p>
+<p>Region <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math> spans two <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">MB</mi></mrow></math>-aligned chunks: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> tables.</p>
+<p>Region <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> starts <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">MB</mi></mrow></math>-aligned (<math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">GB</mi><mo>=</mo><mn>256</mn><mo>&times;</mo><mn>4</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">MB</mi></mrow></math>) and fits in one chunk: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math> table.</p>
+<p>Region <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> covers the last <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">MB</mi></mrow></math> of chunk <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1022</mn></math> and all of chunk <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1023</mn></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> tables.</p>
+<p>Second-level tables = <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math>, plus <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math> top-level table = <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6</mn><mtext> pages</mtext><mo>&times;</mo><mn>4</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">KB</mi><mo>=</mo><mn>24</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">KB</mi></mrow></math>.</p></div>`
+        },
+        {
+            marks: 1,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p>Table <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">R</mi><mo>(</mo><mi mathvariant="normal">A</mi><mo>,</mo><mi mathvariant="normal">B</mi><mo>)</mo></mrow></math> has these rows: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo>)</mo></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>1</mn><mo>,</mo><mi mathvariant="normal">NULL</mi><mo>)</mo></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>2</mn><mo>,</mo><mi mathvariant="normal">NULL</mi><mo>)</mo></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mi mathvariant="normal">NULL</mi><mo>,</mo><mn>2</mn><mo>)</mo></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>3</mn><mo>,</mo><mn>3</mn><mo>)</mo></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>3</mn><mo>,</mo><mn>3</mn><mo>)</mo></mrow></math>. Let the results of the following queries be:</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">Q</mi><mn>1</mn><mo>=</mo><mi mathvariant="normal">SELECT</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">COUNT</mi><mo>(</mo><mo>*</mo><mo>)</mo><mspace width="0.2em"></mspace><mi mathvariant="normal">FROM</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">R</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">WHERE</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">B</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">NOT</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">IN</mi><mspace width="0.2em"></mspace><mo>(</mo><mi mathvariant="normal">SELECT</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">A</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">FROM</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">R</mi><mo>)</mo><mo>;</mo></mrow></math></p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">Q</mi><mn>2</mn><mo>=</mo><mi mathvariant="normal">SELECT</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">COUNT</mi><mo>(</mo><mo>*</mo><mo>)</mo><mspace width="0.2em"></mspace><mi mathvariant="normal">FROM</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">R</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">r</mi><mn>1</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">WHERE</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">NOT</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">EXISTS</mi><mspace width="0.2em"></mspace><mo>(</mo><mi mathvariant="normal">SELECT</mi><mspace width="0.2em"></mspace><mo>*</mo><mspace width="0.2em"></mspace><mi mathvariant="normal">FROM</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">R</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">r</mi><mn>2</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">WHERE</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">r</mi><mn>2</mn><mo>.</mo><mi mathvariant="normal">A</mi><mo>=</mo><mi mathvariant="normal">r</mi><mn>1</mn><mo>.</mo><mi mathvariant="normal">B</mi><mo>)</mo><mo>;</mo></mrow></math></p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">Q</mi><mn>3</mn><mo>=</mo><mi mathvariant="normal">SELECT</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">COUNT</mi><mo>(</mo><mi mathvariant="normal">DISTINCT</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">A</mi><mo>)</mo><mspace width="0.2em"></mspace><mi mathvariant="normal">FROM</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">R</mi><mo>;</mo></mrow></math></p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">Q</mi><mn>4</mn><mo>=</mo><mi mathvariant="normal">SELECT</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">COUNT</mi><mo>(</mo><mo>*</mo><mo>)</mo><mspace width="0.2em"></mspace><mi mathvariant="normal">FROM</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">R</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">r</mi><mn>1</mn><mo>,</mo><mi mathvariant="normal">R</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">r</mi><mn>2</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">WHERE</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">r</mi><mn>1</mn><mo>.</mo><mi mathvariant="normal">A</mi><mo>=</mo><mi mathvariant="normal">r</mi><mn>2</mn><mo>.</mo><mi mathvariant="normal">A</mi><mo>;</mo></mrow></math></p>
+<p>What is <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">Q</mi><mn>1</mn><mo>+</mo><mi mathvariant="normal">Q</mi><mn>2</mn><mo>+</mo><mi mathvariant="normal">Q</mi><mn>3</mn><mo>+</mo><mi mathvariant="normal">Q</mi><mn>4</mn></mrow></math>?</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 14,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">Q</mi><mn>1</mn></mrow></math>: the subquery set <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>{</mo><mn>1</mn><mo>,</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo>,</mo><mi mathvariant="normal">NULL</mi><mo>,</mo><mn>3</mn><mo>,</mo><mn>3</mn><mo>}</mo></mrow></math> contains <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">NULL</mi></math>. For <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">B</mi><mo>=</mo><mn>2</mn></mrow></math> or <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math>, the <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">NOT</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">IN</mi></mrow></math> is false, and for <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">B</mi><mo>=</mo><mi mathvariant="normal">NULL</mi></mrow></math> it is unknown. No row passes, so <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">Q</mi><mn>1</mn><mo>=</mo><mn>0</mn></mrow></math>.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">Q</mi><mn>2</mn></mrow></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">A</mi><mo>=</mo><mi mathvariant="normal">B</mi></mrow></math> is never true when <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">B</mi></math> is <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">NULL</mi></math>, so <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">NOT</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">EXISTS</mi></mrow></math> is true only for the <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> rows with <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">B</mi><mo>=</mo><mi mathvariant="normal">NULL</mi></mrow></math>. Rows with <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">B</mi><mo>=</mo><mn>2</mn></mrow></math> or <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> find a match. <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">Q</mi><mn>2</mn><mo>=</mo><mn>2</mn></mrow></math>.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">Q</mi><mn>3</mn></mrow></math>: distinct non-<math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">NULL</mi></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">A</mi></math> values are <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math>, so <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">Q</mi><mn>3</mn><mo>=</mo><mn>3</mn></mrow></math>.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">Q</mi><mn>4</mn></mrow></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">A</mi><mo>=</mo><mn>1</mn></mrow></math> gives <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>&#215;</mo><mn>2</mn><mo>=</mo><mn>4</mn></mrow></math> pairs, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">A</mi><mo>=</mo><mn>2</mn></mrow></math> gives <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">A</mi><mo>=</mo><mn>3</mn></mrow></math> gives <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>&#215;</mo><mn>2</mn><mo>=</mo><mn>4</mn></mrow></math>, and <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">NULL</mi></math> joins nothing. <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">Q</mi><mn>4</mn><mo>=</mo><mn>9</mn></mrow></math>.</p>
+<p>Sum = <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>0</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>9</mn><mo>=</mo><mn>14</mn></mrow></math>.</p></div>`
+        },
+        {
+            marks: 1,
+            neg: 0.33,
+            type: "MCQ",
+            text: `<span style="display: inline;"><p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">R</mi><mo>(</mo><mi mathvariant="normal">A</mi><mo>,</mo><mi mathvariant="normal">B</mi><mo>,</mo><mi mathvariant="normal">C</mi><mo>,</mo><mi mathvariant="normal">D</mi><mo>,</mo><mi mathvariant="normal">E</mi><mo>,</mo><mi mathvariant="normal">F</mi><mo>)</mo></mrow></math> has <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">FD</mi></math>s: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">A</mi><mi mathvariant="normal">B</mi><mo>&#8594;</mo><mi mathvariant="normal">C</mi></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">C</mi><mo>&#8594;</mo><mi mathvariant="normal">D</mi></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">D</mi><mo>&#8594;</mo><mi mathvariant="normal">A</mi></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">B</mi><mi mathvariant="normal">E</mi><mo>&#8594;</mo><mi mathvariant="normal">F</mi></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">F</mi><mo>&#8594;</mo><mi mathvariant="normal">B</mi></mrow></math>. How many candidate keys does <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">R</mi></math> have?</p></span>`,
+            image: "",
+            options: [
+                `<p>4</p>`,
+                `<p>8</p>`,
+                `<p>6</p>`,
+                `<p>9</p>`
+            ],
+            answer: "C",
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">E</mi></math> never appears on the right-hand side, so <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">E</mi></math> is in every key. <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">B</mi></math> can only be derived from <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">F</mi></math> (<math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">F</mi><mo>&rarr;</mo><mi mathvariant="normal">B</mi></mrow></math>), and <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">F</mi></math> only from <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">B</mi><mi mathvariant="normal">E</mi></mrow></math>. So every key contains <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">B</mi></math> or <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">F</mi></math>. <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">A</mi></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">C</mi></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">D</mi></math> form the cycle <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">A</mi><mi mathvariant="normal">B</mi><mo>&rarr;</mo><mi mathvariant="normal">C</mi><mo>&rarr;</mo><mi mathvariant="normal">D</mi><mo>&rarr;</mo><mi mathvariant="normal">A</mi></mrow></math>, which cannot be entered without one of them in the key.</p>
+<p>Keys are <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">E</mi></math> plus one of <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>{</mo><mi mathvariant="normal">B</mi><mo>,</mo><mi mathvariant="normal">F</mi><mo>}</mo></mrow></math> plus one of <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>{</mo><mi mathvariant="normal">A</mi><mo>,</mo><mi mathvariant="normal">C</mi><mo>,</mo><mi mathvariant="normal">D</mi><mo>}</mo></mrow></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>{</mo><mi mathvariant="normal">A</mi><mo>,</mo><mi mathvariant="normal">B</mi><mo>,</mo><mi mathvariant="normal">E</mi><mo>}</mo></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>{</mo><mi mathvariant="normal">B</mi><mo>,</mo><mi mathvariant="normal">C</mi><mo>,</mo><mi mathvariant="normal">E</mi><mo>}</mo></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>{</mo><mi mathvariant="normal">B</mi><mo>,</mo><mi mathvariant="normal">D</mi><mo>,</mo><mi mathvariant="normal">E</mi><mo>}</mo></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>{</mo><mi mathvariant="normal">A</mi><mo>,</mo><mi mathvariant="normal">E</mi><mo>,</mo><mi mathvariant="normal">F</mi><mo>}</mo></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>{</mo><mi mathvariant="normal">C</mi><mo>,</mo><mi mathvariant="normal">E</mi><mo>,</mo><mi mathvariant="normal">F</mi><mo>}</mo></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>{</mo><mi mathvariant="normal">D</mi><mo>,</mo><mi mathvariant="normal">E</mi><mo>,</mo><mi mathvariant="normal">F</mi><mo>}</mo></mrow></math>. Each is minimal. Total = <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>&times;</mo><mn>3</mn><mo>=</mo><mn>6</mn></mrow></math>.</p></div>`
+        },
+        {
+            marks: 1,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p>A wheel graph has a hub vertex joined to every vertex of a 5-cycle (6 vertices in total). How many proper vertex colourings are there using at most 5 colours, where all 5 colours are available to every vertex?</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 1200,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>The hub has <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math> choices. The rim is a <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="normal">C</mi><mn>5</mn></msub></math> that must avoid the hub's colour, so it uses the remaining <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math> colours. <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">P</mi><mo>(</mo><msub><mi mathvariant="normal">C</mi><mn>5</mn></msub><mo>,</mo><mi mathvariant="normal">k</mi><mo>)</mo><mo>=</mo><msup><mrow><mo>(</mo><mi mathvariant="normal">k</mi><mo>&#8722;</mo><mn>1</mn><mo>)</mo></mrow><mn>5</mn></msup><mo>+</mo><msup><mrow><mo>(</mo><mo>&#8722;</mo><mn>1</mn><mo>)</mo></mrow><mn>5</mn></msup><mo>(</mo><mi mathvariant="normal">k</mi><mo>&#8722;</mo><mn>1</mn><mo>)</mo></mrow></math>, which at <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">k</mi><mo>=</mo><mn>4</mn></mrow></math> gives <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mn>3</mn><mn>5</mn></msup><mo>&#8722;</mo><mn>3</mn><mo>=</mo><mn>240</mn></mrow></math>. Total = <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mo>&#215;</mo><mn>240</mn><mo>=</mo><mn>1200</mn></mrow></math>.</p></div>`
+        },
+        {
+            marks: 1,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p>A fair six-faced die is rolled repeatedly. What is the expected number of rolls until the pattern 4, 5, 4 appears as three consecutive rolls (overlaps allowed)?</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 222,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>Use states <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0</mn></math>, "4", "45". Let <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="normal">E</mi><mn>0</mn></msub></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="normal">E</mi><mn>1</mn></msub></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="normal">E</mi><mn>2</mn></msub></math> be the expected remaining rolls from each.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi mathvariant="normal">E</mi><mn>0</mn></msub><mo>=</mo><mn>1</mn><mo>+</mo><mo>(</mo><mn>1</mn><mo>/</mo><mn>6</mn><mo>)</mo><msub><mi mathvariant="normal">E</mi><mn>1</mn></msub><mo>+</mo><mo>(</mo><mn>5</mn><mo>/</mo><mn>6</mn><mo>)</mo><msub><mi mathvariant="normal">E</mi><mn>0</mn></msub></mrow></math>, so <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi mathvariant="normal">E</mi><mn>1</mn></msub><mo>=</mo><msub><mi mathvariant="normal">E</mi><mn>0</mn></msub><mo>&#8722;</mo><mn>6</mn></mrow></math>.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi mathvariant="normal">E</mi><mn>2</mn></msub><mo>=</mo><mn>1</mn><mo>+</mo><mo>(</mo><mn>5</mn><mo>/</mo><mn>6</mn><mo>)</mo><msub><mi mathvariant="normal">E</mi><mn>0</mn></msub></mrow></math>, because only a <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math> completes the pattern and every other roll resets to state <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0</mn></math>.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi mathvariant="normal">E</mi><mn>1</mn></msub><mo>=</mo><mn>1</mn><mo>+</mo><mo>(</mo><mn>1</mn><mo>/</mo><mn>6</mn><mo>)</mo><msub><mi mathvariant="normal">E</mi><mn>1</mn></msub><mo>+</mo><mo>(</mo><mn>1</mn><mo>/</mo><mn>6</mn><mo>)</mo><msub><mi mathvariant="normal">E</mi><mn>2</mn></msub><mo>+</mo><mo>(</mo><mn>4</mn><mo>/</mo><mn>6</mn><mo>)</mo><msub><mi mathvariant="normal">E</mi><mn>0</mn></msub></mrow></math>.</p>
+<p>Substituting gives <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>30</mn><msub><mi mathvariant="normal">E</mi><mn>0</mn></msub><mo>&#8722;</mo><mn>180</mn><mo>=</mo><mn>42</mn><mo>+</mo><mn>29</mn><msub><mi mathvariant="normal">E</mi><mn>0</mn></msub></mrow></math>, so <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi mathvariant="normal">E</mi><mn>0</mn></msub><mo>=</mo><mn>222</mn></mrow></math>.</p>
+<p>Check: the borders of <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>454</mn></math> are "4" and "454", so <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">E</mi><mo>=</mo><msup><mn>6</mn><mn>3</mn></msup><mo>+</mo><msup><mn>6</mn><mn>1</mn></msup><mo>=</mo><mn>222</mn></mrow></math>.</p></div>`
+        },
+        {
+            marks: 1,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p>A virtually indexed, physically tagged L1 cache is 128 KB, 4-way set associative, with 64-byte lines. The page size is 8 KB. What is the maximum number of different cache sets in which a single physical memory block can reside because of synonyms?</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 4,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>Sets = <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>128</mn><mi mathvariant="normal">K</mi><mo>/</mo><mo>(</mo><mn>4</mn><mo>&#215;</mo><mn>64</mn><mo>)</mo><mo>=</mo><mn>512</mn></mrow></math>, so the index is <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>9</mn></math> bits and the offset is <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn></math> bits. That makes <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>15</mn></math> bits of index plus offset, but the page offset is only <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>13</mn></math> bits. The top <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>15</mn><mo>&#8722;</mo><mn>13</mn><mo>=</mo><mn>2</mn></mrow></math> bits come from the virtual page number and can differ between synonyms, so the block can sit in <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mn>2</mn><mn>2</mn></msup><mo>=</mo><mn>4</mn></mrow></math> sets.</p></div>`
+        },
+        {
+            marks: 1,
+            neg: 0.33,
+            type: "MCQ",
+            text: `<span style="display: inline;"><p>Keys 30, 10, 20, 40, 50, 35, 5, 25, 22 are inserted in this order into an empty AVL tree. Count every single rotation as 1 and each double rotation as 2. What is the total number of rotations, and what is the pre-order traversal of the final tree?</p></span>`,
+            image: "",
+            options: [
+                `<p>8 rotations; 30 10 5 22 20 25 40 35 50</p>`,
+                `<p>8 rotations; 30 10 5 20 25 22 40 35 50</p>`,
+                `<p>5 rotations; 30 10 5 22 20 25 40 35 50</p>`,
+                `<p>6 rotations; 30 10 5 22 20 25 40 35 50</p>`
+            ],
+            answer: "A",
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>Insert <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20</mn></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">LR</mi></math> at <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>30</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> rotations. The tree is <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>20</mn><mo>(</mo><mn>10</mn><mo>,</mo><mn>30</mn><mo>)</mo></mrow></math>.</p>
+<p>Insert <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>50</mn></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">RR</mi></math> at <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>30</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math> rotation. The tree is <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>20</mn><mo>(</mo><mn>10</mn><mo>,</mo><mn>40</mn><mo>(</mo><mn>30</mn><mo>,</mo><mn>50</mn><mo>)</mo><mo>)</mo></mrow></math>.</p>
+<p>Insert <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>35</mn></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">RL</mi></math> at <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> rotations. The tree is <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>30</mn><mo>(</mo><mn>20</mn><mo>(</mo><mn>10</mn><mo>,</mo><mo>&mdash;</mo><mo>)</mo><mo>,</mo><mn>40</mn><mo>(</mo><mn>35</mn><mo>,</mo><mn>50</mn><mo>)</mo><mo>)</mo></mrow></math>.</p>
+<p>Insert <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">LL</mi></math> at <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math> rotation. The tree is <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>30</mn><mo>(</mo><mn>10</mn><mo>(</mo><mn>5</mn><mo>,</mo><mn>20</mn><mo>)</mo><mo>,</mo><mn>40</mn><mo>(</mo><mn>35</mn><mo>,</mo><mn>50</mn><mo>)</mo><mo>)</mo></mrow></math>.</p>
+<p>Insert <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>25</mn></math>: no imbalance.</p>
+<p>Insert <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>22</mn></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">RL</mi></math> at <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> rotations.</p>
+<p>Total = <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>+</mo><mn>1</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>1</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>8</mn></mrow></math>.</p>
+<p>The final tree is <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>30</mn><mo>(</mo><mn>10</mn><mo>(</mo><mn>5</mn><mo>,</mo><mn>22</mn><mo>(</mo><mn>20</mn><mo>,</mo><mn>25</mn><mo>)</mo><mo>)</mo><mo>,</mo><mn>40</mn><mo>(</mo><mn>35</mn><mo>,</mo><mn>50</mn><mo>)</mo><mo>)</mo></mrow></math>, with pre-order <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>30</mn><mspace width="0.2em"></mspace><mn>10</mn><mspace width="0.2em"></mspace><mn>5</mn><mspace width="0.2em"></mspace><mn>22</mn><mspace width="0.2em"></mspace><mn>20</mn><mspace width="0.2em"></mspace><mn>25</mn><mspace width="0.2em"></mspace><mn>40</mn><mspace width="0.2em"></mspace><mn>35</mn><mspace width="0.2em"></mspace><mn>50</mn></mrow></math>.</p>
+<p>Counting a double rotation as <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math> gives <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math>, which is the trap in option <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">C</mi></math>.</p></div>`
+        },
+        {
+            marks: 1,
+            neg: 0.33,
+            type: "MCQ",
+            text: `<span style="display: inline;"><p>Matrices A₁ to A₅ have dimensions <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10</mn><mo>&times;</mo><mn>20</mn><mo>,</mo><mo>&nbsp;</mo><mn>20</mn><mo>&times;</mo><mn>5</mn><mo>,</mo><mo>&nbsp;</mo><mn>5</mn><mo>&times;</mo><mn>15</mn><mo>,</mo></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>15</mn><mo>&times;</mo><mn>30</mn><mo>,</mo><mo>&nbsp;</mo><mn>30</mn><mo>&times;</mo><mn>10</mn></math>. What is the minimum number of scalar multiplications needed to compute <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="normal">A</mi><mn>1</mn></msub><msub><mi mathvariant="normal">A</mi><mn>2</mn></msub><msub><mi mathvariant="normal">A</mi><mn>3</mn></msub><msub><mi mathvariant="normal">A</mi><mn>4</mn></msub><msub><mi mathvariant="normal">A</mi><mn>5</mn></msub></math>?</p></span>`,
+            image: "",
+            options: [
+                `<p>4750</p>`,
+                `<p>6250</p>`,
+                `<p>6750</p>`,
+                `<p>5250</p>`
+            ],
+            answer: "D",
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>With <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">p</mi><mo>=</mo><mo>[</mo><mn>10</mn><mo>,</mo><mn>20</mn><mo>,</mo><mn>5</mn><mo>,</mo><mn>15</mn><mo>,</mo><mn>30</mn><mo>,</mo><mn>10</mn><mo>]</mo></mrow></math>, the <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">DP</mi></math> values <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">m</mi><mo>[</mo><mi mathvariant="normal">i</mi><mo>,</mo><mi mathvariant="normal">j</mi><mo>]</mo></mrow></math> are:</p>
+<p>Length <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">m</mi><mo>[</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo>]</mo><mo>=</mo><mn>1000</mn></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">m</mi><mo>[</mo><mn>2</mn><mo>,</mo><mn>3</mn><mo>]</mo><mo>=</mo><mn>1500</mn></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">m</mi><mo>[</mo><mn>3</mn><mo>,</mo><mn>4</mn><mo>]</mo><mo>=</mo><mn>2250</mn></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">m</mi><mo>[</mo><mn>4</mn><mo>,</mo><mn>5</mn><mo>]</mo><mo>=</mo><mn>4500</mn></mrow></math>.</p>
+<p>Length <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">m</mi><mo>[</mo><mn>1</mn><mo>,</mo><mn>3</mn><mo>]</mo><mo>=</mo><mn>1750</mn></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">m</mi><mo>[</mo><mn>2</mn><mo>,</mo><mn>4</mn><mo>]</mo><mo>=</mo><mn>5250</mn></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">m</mi><mo>[</mo><mn>3</mn><mo>,</mo><mn>5</mn><mo>]</mo><mo>=</mo><mn>3750</mn></mrow></math>.</p>
+<p>Length <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">m</mi><mo>[</mo><mn>1</mn><mo>,</mo><mn>4</mn><mo>]</mo><mo>=</mo><mn>4750</mn></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">m</mi><mo>[</mo><mn>2</mn><mo>,</mo><mn>5</mn><mo>]</mo><mo>=</mo><mn>4750</mn></mrow></math>.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">m</mi><mo>[</mo><mn>1</mn><mo>,</mo><mn>5</mn><mo>]</mo></mrow></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">k</mi><mo>=</mo><mn>1</mn></mrow></math> gives <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6750</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">k</mi><mo>=</mo><mn>2</mn></mrow></math> gives <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1000</mn><mo>+</mo><mn>3750</mn><mo>+</mo><mn>500</mn><mo>=</mo><mn>5250</mn></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">k</mi><mo>=</mo><mn>3</mn></mrow></math> gives <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>7750</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">k</mi><mo>=</mo><mn>4</mn></mrow></math> gives <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>7750</mn></math>. The minimum is <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5250</mn></math>.</p>
+<p>The optimal parenthesization is <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><msub><mi mathvariant="normal">A</mi><mn>1</mn></msub><msub><mi mathvariant="normal">A</mi><mn>2</mn></msub><mo>)</mo><mo>(</mo><mo>(</mo><msub><mi mathvariant="normal">A</mi><mn>3</mn></msub><msub><mi mathvariant="normal">A</mi><mn>4</mn></msub><mo>)</mo><msub><mi mathvariant="normal">A</mi><mn>5</mn></msub><mo>)</mo></mrow></math>.</p></div>`
+        },
+        {
+            marks: 1,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p>An open-addressing hash table has size <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>11</mn></math> with double hashing: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">h</mi><mo>(</mo><mi mathvariant="normal">k</mi><mo>,</mo><mi mathvariant="normal">i</mi><mo>)</mo><mo>=</mo><mo>(</mo><mi mathvariant="normal">k</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">mod</mi><mspace width="0.2em"></mspace><mn>11</mn><mo>+</mo><mi mathvariant="normal">i</mi><mo>&middot;</mo><mo>(</mo><mn>1</mn><mo>+</mo><mi mathvariant="normal">k</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">mod</mi><mspace width="0.2em"></mspace><mn>5</mn><mo>)</mo><mo>)</mo><mspace width="0.2em"></mspace><mi mathvariant="normal">mod</mi><mspace width="0.2em"></mspace><mn>11</mn></mrow></math>. Keys <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>24</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>35</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>13</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>46</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>57</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>68</mn></math> are inserted in this order. What is the total number of probes made during all insertions? Count every slot examined, including the final empty slot.</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 15,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>Every key hashes to slot <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> first.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>24</mn></math>: slot <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> is empty, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math> probe.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>35</mn></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi mathvariant="normal">h</mi><mn>2</mn></msub><mo>=</mo><mn>1</mn></mrow></math>, probes <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> then <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math>. That is <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> probes, placed at <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math>.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>13</mn></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi mathvariant="normal">h</mi><mn>2</mn></msub><mo>=</mo><mn>4</mn></mrow></math>, probes <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> then <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn></math>. That is <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> probes, placed at <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn></math>.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>46</mn></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi mathvariant="normal">h</mi><mn>2</mn></msub><mo>=</mo><mn>2</mn></mrow></math>, probes <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> then <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math>. That is <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> probes, placed at <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math>.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>57</mn></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi mathvariant="normal">h</mi><mn>2</mn></msub><mo>=</mo><mn>3</mn></mrow></math>, probes <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> then <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math>. That is <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> probes, placed at <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math>.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi mathvariant="normal">h</mi><mn>2</mn></msub><mo>=</mo><mn>3</mn></mrow></math>, probes <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math> (taken), <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn></math>. That is <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> probes, placed at <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn></math>.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>68</mn></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi mathvariant="normal">h</mi><mn>2</mn></msub><mo>=</mo><mn>4</mn></mrow></math>, probes <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn></math> (taken), <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10</mn></math>. That is <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> probes, placed at <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10</mn></math>.</p>
+<p>Total = <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>15</mn></mrow></math>.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p>Consider the grammar:</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">S</mi><mo>&#8594;</mo><mi mathvariant="normal">A</mi><mi mathvariant="normal">B</mi><mo>|</mo><mi mathvariant="normal">C</mi><mi mathvariant="normal">S</mi></mrow></math></p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">A</mi><mo>&#8594;</mo><mi mathvariant="normal">a</mi><mi mathvariant="normal">A</mi><mo>|</mo><mi mathvariant="normal">&#949;</mi></mrow></math></p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">B</mi><mo>&#8594;</mo><mi mathvariant="normal">b</mi><mi mathvariant="normal">B</mi><mo>|</mo><mi mathvariant="normal">&#949;</mi></mrow></math></p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">C</mi><mo>&#8594;</mo><mi mathvariant="normal">c</mi><mo>|</mo><mi mathvariant="normal">A</mi><mi mathvariant="normal">d</mi></mrow></math></p>
+<p>Construct the LL(<math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math>) parsing table. Count each production placed in a cell as one entry, so a cell holding two productions contributes <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math>. What is the total number of entries in the table?</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 15,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">FIRST</mi><mo>(</mo><mi mathvariant="normal">A</mi><mo>)</mo><mo>=</mo><mo>{</mo><mi mathvariant="normal">a</mi><mo>,</mo><mi mathvariant="normal">&#949;</mi><mo>}</mo></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">FIRST</mi><mo>(</mo><mi mathvariant="normal">B</mi><mo>)</mo><mo>=</mo><mo>{</mo><mi mathvariant="normal">b</mi><mo>,</mo><mi mathvariant="normal">&#949;</mi><mo>}</mo></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">FIRST</mi><mo>(</mo><mi mathvariant="normal">C</mi><mo>)</mo><mo>=</mo><mo>{</mo><mi mathvariant="normal">a</mi><mo>,</mo><mi mathvariant="normal">c</mi><mo>,</mo><mi mathvariant="normal">d</mi><mo>}</mo></mrow></math>. <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">FOLLOW</mi><mo>(</mo><mi mathvariant="normal">S</mi><mo>)</mo><mo>=</mo><mo>{</mo><mi mathvariant="normal">$</mi><mo>}</mo></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">FOLLOW</mi><mo>(</mo><mi mathvariant="normal">A</mi><mo>)</mo><mo>=</mo><mo>{</mo><mi mathvariant="normal">b</mi><mo>,</mo><mi mathvariant="normal">d</mi><mo>,</mo><mi mathvariant="normal">$</mi><mo>}</mo></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">FOLLOW</mi><mo>(</mo><mi mathvariant="normal">B</mi><mo>)</mo><mo>=</mo><mo>{</mo><mi mathvariant="normal">$</mi><mo>}</mo></mrow></math>.</p>
+<table>
+<thead>
+<tr>
+<th>Production</th>
+<th>Predict set</th>
+<th>Entries</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">S</mi><mo>&#8594;</mo><mi mathvariant="normal">A</mi><mi mathvariant="normal">B</mi></mrow></math></td>
+<td><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>{</mo><mi mathvariant="normal">a</mi><mo>,</mo><mi mathvariant="normal">b</mi><mo>,</mo><mi mathvariant="normal">$</mi><mo>}</mo></mrow></math></td>
+<td><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math></td>
+</tr>
+<tr>
+<td><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">S</mi><mo>&#8594;</mo><mi mathvariant="normal">C</mi><mi mathvariant="normal">S</mi></mrow></math></td>
+<td><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>{</mo><mi mathvariant="normal">a</mi><mo>,</mo><mi mathvariant="normal">c</mi><mo>,</mo><mi mathvariant="normal">d</mi><mo>}</mo></mrow></math></td>
+<td><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math></td>
+</tr>
+<tr>
+<td><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">A</mi><mo>&#8594;</mo><mi mathvariant="normal">a</mi><mi mathvariant="normal">A</mi></mrow></math></td>
+<td><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>{</mo><mi mathvariant="normal">a</mi><mo>}</mo></mrow></math></td>
+<td><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math></td>
+</tr>
+<tr>
+<td><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">A</mi><mo>&#8594;</mo><mi mathvariant="normal">&#949;</mi></mrow></math></td>
+<td><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>{</mo><mi mathvariant="normal">b</mi><mo>,</mo><mi mathvariant="normal">d</mi><mo>,</mo><mi mathvariant="normal">$</mi><mo>}</mo></mrow></math></td>
+<td><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math></td>
+</tr>
+<tr>
+<td><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">B</mi><mo>&#8594;</mo><mi mathvariant="normal">b</mi><mi mathvariant="normal">B</mi></mrow></math></td>
+<td><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>{</mo><mi mathvariant="normal">b</mi><mo>}</mo></mrow></math></td>
+<td><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math></td>
+</tr>
+<tr>
+<td><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">B</mi><mo>&#8594;</mo><mi mathvariant="normal">&#949;</mi></mrow></math></td>
+<td><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>{</mo><mi mathvariant="normal">$</mi><mo>}</mo></mrow></math></td>
+<td><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math></td>
+</tr>
+<tr>
+<td><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">C</mi><mo>&#8594;</mo><mi mathvariant="normal">c</mi></mrow></math></td>
+<td><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>{</mo><mi mathvariant="normal">c</mi><mo>}</mo></mrow></math></td>
+<td><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math></td>
+</tr>
+<tr>
+<td><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">C</mi><mo>&#8594;</mo><mi mathvariant="normal">A</mi><mi mathvariant="normal">d</mi></mrow></math></td>
+<td><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>{</mo><mi mathvariant="normal">a</mi><mo>,</mo><mi mathvariant="normal">d</mi><mo>}</mo></mrow></math></td>
+<td><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math></td>
+</tr>
+</tbody>
+</table>
+<p>Total = <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>15</mn></math>. The cell <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">M</mi><mo>[</mo><mi mathvariant="normal">S</mi><mo>,</mo><mi mathvariant="normal">a</mi><mo>]</mo></mrow></math> holds two productions, so the grammar is not LL(<math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math>).</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p>A system has 12 units of a single resource type and 4 processes P0 to P3. Current allocation is (2, 1, 3, 2), and the remaining need is (3, 7, 1, 4). How many distinct safe sequences exist?</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 14,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>Available = <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12</mn><mo>&minus;</mo><mn>8</mn><mo>=</mo><mn>4</mn></mrow></math>.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">P</mi><mn>0</mn></mrow></math> (need <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math>), <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">P</mi><mn>2</mn></mrow></math> (need <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math>), and <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">P</mi><mn>3</mn></mrow></math> (need <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math>) can always run, since available <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>&ge;</mo><mn>4</mn></mrow></math> at every step.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">P</mi><mn>1</mn></mrow></math> needs <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>7</mn></math>, so the processes before it must have released at least <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> units. Alloc of <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">P</mi><mn>0</mn><mo>=</mo><mn>2</mn></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">P</mi><mn>2</mn><mo>=</mo><mn>3</mn></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">P</mi><mn>3</mn><mo>=</mo><mn>2</mn></mrow></math>.</p>
+<p>Bad orders: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">P</mi><mn>1</mn></mrow></math> first gives <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mo>!</mo><mo>=</mo><mn>6</mn></mrow></math>. <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">P</mi><mn>1</mn></mrow></math> second after <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">P</mi><mn>0</mn></mrow></math> or <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">P</mi><mn>3</mn></mrow></math> gives <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>&times;</mo><mn>2</mn><mo>=</mo><mn>4</mn></mrow></math>. So there are <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10</mn></math> bad orders.</p>
+<p>Safe sequences = <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>24</mn><mo>&minus;</mo><mn>10</mn><mo>=</mo><mn>14</mn></mrow></math>.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p>A bag has <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> red and <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> blue balls. Balls are drawn one by one without replacement until the first red ball appears. Let <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">X</mi></math> be the number of draws; find <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>Var</mi><mo>(</mo><mi mathvariant="normal">X</mi><mo>)</mo></math>. (Answer up to <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> decimal places.)</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 0.45,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>&bull;&nbsp; <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">P</mi><mo>(</mo><mi mathvariant="normal">X</mi><mo>=</mo><mn>1</mn><mo>)</mo><mo>=</mo><mn>3</mn><mo>/</mo><mn>5</mn></math>.</p>
+<p>&bull;&nbsp; <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">P</mi><mo>(</mo><mi mathvariant="normal">X</mi><mo>=</mo><mn>2</mn><mo>)</mo><mo>=</mo><mo>(</mo><mn>2</mn><mo>/</mo><mn>5</mn><mo>)</mo><mo>(</mo><mn>3</mn><mo>/</mo><mn>4</mn><mo>)</mo><mo>=</mo><mn>3</mn><mo>/</mo><mn>10</mn></math>.</p>
+<p>&bull;&nbsp; <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">P</mi><mo>(</mo><mi mathvariant="normal">X</mi><mo>=</mo><mn>3</mn><mo>)</mo><mo>=</mo><mo>(</mo><mn>2</mn><mo>/</mo><mn>5</mn><mo>)</mo><mo>(</mo><mn>1</mn><mo>/</mo><mn>4</mn><mo>)</mo><mo>(</mo><mn>1</mn><mo>)</mo><mo>=</mo><mn>1</mn><mo>/</mo><mn>10</mn></math>.</p>
+<p>&bull;&nbsp; <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">E</mi><mo>[</mo><mi mathvariant="normal">X</mi><mo>]</mo><mo>=</mo><mn>0.6</mn><mo>+</mo><mn>0.6</mn><mo>+</mo><mn>0.3</mn><mo>=</mo><mn>1.5</mn></math>.</p>
+<p>&bull;&nbsp; <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">E</mi><mo>[</mo><msup><mi mathvariant="normal">X</mi><mn>2</mn></msup><mo>]</mo><mo>=</mo><mn>0.6</mn><mo>+</mo><mn>1.2</mn><mo>+</mo><mn>0.9</mn><mo>=</mo><mn>2.7</mn></math>.</p>
+<p>&bull;&nbsp; <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>Var</mi><mo>=</mo><mn>2.7</mn><mo>&minus;</mo><mn>2.25</mn><mo>=</mo><mn>0.45</mn></math>.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p>Numbers are stored in 6-bit 2's complement. How many ordered pairs (a, b) of representable numbers produce an overflow when a + b is computed in 6-bit 2's complement arithmetic?</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 1024,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>The range is <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&minus;</mo><mn>32</mn></math> to <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>31</mn></math>.</p>
+<p>&bull;&nbsp; Positive overflow needs <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">a</mi><mo>+</mo><mi mathvariant="normal">b</mi><mo>=</mo><mi mathvariant="normal">s</mi></math> for <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">s</mi></math> from <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>32</mn></math> to <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>62</mn></math>, which gives <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>63</mn><mo>&minus;</mo><mi mathvariant="normal">s</mi><mo>)</mo></math> pairs. Sum <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>=</mo><mn>31</mn><mo>+</mo><mn>30</mn><mo>+</mo><mo>⋯</mo><mo>+</mo><mn>1</mn><mo>=</mo><mn>496</mn></math>.</p>
+<p>&bull;&nbsp; Negative overflow needs <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">a</mi><mo>+</mo><mi mathvariant="normal">b</mi><mo>=</mo><mi mathvariant="normal">s</mi></math> for <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">s</mi></math> from <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&minus;</mo><mn>64</mn></math> to <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&minus;</mo><mn>33</mn></math>, which gives <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mi mathvariant="normal">s</mi><mo>+</mo><mn>65</mn><mo>)</mo></math> pairs. Sum <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>=</mo><mn>1</mn><mo>+</mo><mn>2</mn><mo>+</mo><mo>⋯</mo><mo>+</mo><mn>32</mn><mo>=</mo><mn>528</mn></math>.</p>
+<p>&bull;&nbsp; Total <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>=</mo><mn>496</mn><mo>+</mo><mn>528</mn><mo>=</mo><mn>1024</mn></math>.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0.66,
+            type: "MCQ",
+            text: `<span style="display: inline;"><p>A <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math>-bit Johnson (twisted-ring) counter shifts right, with <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="normal">Q</mi><mn>0</mn></msub><mo>&larr;</mo><mo>&not;</mo><msub><mi mathvariant="normal">Q</mi><mn>4</mn></msub></math>. Considering all <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>32</mn></math> possible states (not only the intended sequence), how many distinct cycles does the state diagram contain?</p></span>`,
+            image: "",
+            options: [
+                `<p>4</p>`,
+                `<p>3</p>`,
+                `<p>5</p>`,
+                `<p>6</p>`
+            ],
+            answer: "A",
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>Let <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">f</mi></math> be one clock step. Five steps complement every bit, so <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi mathvariant="normal">f</mi><mn>5</mn></msup><mo>=</mo><mtext>complement</mtext></math>, which has no fixed point. So <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi mathvariant="normal">f</mi><mn>5</mn></msup><mo>(</mo><mi mathvariant="normal">x</mi><mo>)</mo><mo>&ne;</mo><mi mathvariant="normal">x</mi></math> for every <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">x</mi></math>, and orbit sizes must divide <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10</mn></math> but not <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math> or <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math>. Hence only sizes <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10</mn></math> are possible.</p>
+<p>&bull; A size-<math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> orbit needs <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi mathvariant="normal">f</mi><mn>2</mn></msup><mo>(</mo><mi mathvariant="normal">x</mi><mo>)</mo><mo>=</mo><mi mathvariant="normal">x</mi></math>, which forces <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">x</mi><mo>=</mo><mo>(</mo><mi mathvariant="normal">a</mi><mo>,</mo><mo>&not;</mo><mi mathvariant="normal">a</mi><mo>,</mo><mi mathvariant="normal">a</mi><mo>,</mo><mo>&not;</mo><mi mathvariant="normal">a</mi><mo>,</mo><mi mathvariant="normal">a</mi><mo>)</mo></math>. That gives exactly one orbit <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>{</mo><mn>01010</mn><mo>,</mo><mn>10101</mn><mo>}</mo></math>.</p>
+<p>&bull; The remaining <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>30</mn></math> states form <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> orbits of length <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10</mn></math>, one of which is the valid cycle.</p>
+<p>&bull; Total <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>=</mo><mn>3</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>4</mn></math> cycles.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0.66,
+            type: "MCQ",
+            text: `<span style="display: inline;"><p style="text-align: justify;">A byte-addressable machine has a 40-bit physical address. Its cache is 512 KB, 8-way set associative, with 64-byte blocks and a write-back policy. Each line stores a tag, 1 valid bit and 1 dirty bit. Each set also keeps exact (true) LRU state using the minimum number of bits needed to encode all possible recency orderings of the set. What is the total number of bits needed for tag, valid, dirty and LRU storage?</p></span>`,
+            image: "",
+            options: [
+                `<p>212992</p>`,
+                `<p>229376</p>`,
+                `<p>237568</p>`,
+                `<p>221184</p>`
+            ],
+            answer: "B",
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>&bull;&nbsp; <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>Sets</mi><mo>=</mo><mn>512</mn><mi mathvariant="normal">K</mi><mo>/</mo><mo>(</mo><mn>64</mn><mo>&times;</mo><mn>8</mn><mo>)</mo><mo>=</mo><mn>1024</mn></math>, so the index is <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10</mn></math> bits and the offset is <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn></math> bits.</p>
+<p>&bull;&nbsp; <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>Tag</mi><mo>=</mo><mn>40</mn><mo>&minus;</mo><mn>16</mn><mo>=</mo><mn>24</mn></math> bits.</p>
+<p>&bull;&nbsp; Per line <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>=</mo><mn>24</mn><mo>+</mo><mn>1</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>26</mn></math> bits, so total <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>=</mo><mn>26</mn><mo>&times;</mo><mn>8192</mn><mo>=</mo><mn>212992</mn></math>.</p>
+<p>&bull;&nbsp; <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>LRU</mi></math> per set <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>=</mo><mo>&lceil;</mo><msub><mi>log</mi><mn>2</mn></msub><mn>8</mn><mo>!</mo><mo>&rceil;</mo><mo>=</mo><mo>&lceil;</mo><msub><mi>log</mi><mn>2</mn></msub><mn>40320</mn><mo>&rceil;</mo><mo>=</mo><mn>16</mn></math> bits, so total <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>=</mo><mn>1024</mn><mo>&times;</mo><mn>16</mn><mo>=</mo><mn>16384</mn></math>.</p>
+<p>&bull;&nbsp; Total <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>=</mo><mn>212992</mn><mo>+</mo><mn>16384</mn><mo>=</mo><mn>229376</mn></math>.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0.66,
+            type: "MCQ",
+            text: `<span style="display: inline;"><p>int f(int n, int *p) {<br />&nbsp;&nbsp;if (n &lt;= 1) { *p += 1; return 1; }<br />&nbsp;&nbsp;int a = f(n - 1, p);<br />&nbsp;&nbsp;*p += a;<br />&nbsp;&nbsp;int b = f(n - 2, p);<br />&nbsp;&nbsp;return a + b + (*p &amp; 1);<br />}<br />int main() {<br />&nbsp; &nbsp;int c = 0;<br />&nbsp; &nbsp;int r = f(4, &amp;c);<br />&nbsp; &nbsp;printf("%d %d", r, c);<br />}</p>
+<p>What is the output?</p></span>`,
+            image: "",
+            options: [
+                `<p>8 15</p>`,
+                `<p>9 14</p>`,
+                `<p>11 15</p>`,
+                `<p>9 15</p>`
+            ],
+            answer: "D",
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>&bull;&nbsp; <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">f</mi><mo>(</mo><mn>2</mn><mo>)</mo><mo>=</mo><mi mathvariant="normal">f</mi><mo>(</mo><mn>1</mn><mo>)</mo></math> [<math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">c</mi><mo>=</mo><mn>1</mn></math>], <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">c</mi><mo>+</mo><mo>=</mo><mn>1</mn><mo>&rarr;</mo><mn>2</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">f</mi><mo>(</mo><mn>0</mn><mo>)</mo></math> [<math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">c</mi><mo>=</mo><mn>3</mn></math>], returns <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mo>+</mo><mn>1</mn><mo>+</mo><mo>(</mo><mn>3</mn><mo>&amp;</mo><mn>1</mn><mo>)</mo><mo>=</mo><mn>3</mn></math>.</p>
+<p>&bull;&nbsp; &nbsp;<math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">f</mi><mo>(</mo><mn>3</mn><mo>)</mo></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">a</mi><mo>=</mo><mn>3</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">c</mi><mo>=</mo><mn>6</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">f</mi><mo>(</mo><mn>1</mn><mo>)</mo></math> gives <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">c</mi><mo>=</mo><mn>7</mn></math>, returns <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn><mo>+</mo><mn>1</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>5</mn></math>.</p>
+<p>&bull;&nbsp; &nbsp;<math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">f</mi><mo>(</mo><mn>4</mn><mo>)</mo></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">a</mi><mo>=</mo><mn>5</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">c</mi><mo>=</mo><mn>12</mn></math>, then <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">f</mi><mo>(</mo><mn>2</mn><mo>)</mo></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">f</mi><mo>(</mo><mn>1</mn><mo>)</mo></math> gives <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">c</mi><mo>=</mo><mn>13</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">c</mi><mo>+</mo><mo>=</mo><mn>1</mn><mo>&rarr;</mo><mn>14</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">f</mi><mo>(</mo><mn>0</mn><mo>)</mo></math> gives <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">c</mi><mo>=</mo><mn>15</mn></math>, returns <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mo>+</mo><mn>1</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>3</mn></math>.</p>
+<p>&bull;&nbsp; &nbsp;<math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">f</mi><mo>(</mo><mn>4</mn><mo>)</mo></math> returns <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn><mo>+</mo><mn>3</mn><mo>+</mo><mo>(</mo><mn>15</mn><mo>&amp;</mo><mn>1</mn><mo>)</mo><mo>=</mo><mn>9</mn></math>, with <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">c</mi><mo>=</mo><mn>15</mn></math>.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0,
+            type: "MSQ",
+            text: `<span style="display: inline;"><p>Consider a max-heap of 15 distinct keys stored in an array with indices 1 to 15, so it is a perfect binary tree. Which of the following is/are TRUE?</p></span>`,
+            image: "",
+            options: [
+                `<p>The 4th largest key can be at index 15.</p>`,
+                `<p>The smallest key can be at index 7.</p>`,
+                `<p>The 2nd largest key is at index 2 or 3.</p>`,
+                `<p>The 3rd largest key cannot be at index 8.</p>`
+            ],
+            answer: ["A", "C", "D"],
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <ul>
+<li>A node at depth d has d ancestors, all larger than it, so its rank is at least <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">d</mi><mo>+</mo><mn>1</mn></math>.</li>
+<li>Index 15 has depth 3, so rank 4 is possible, with ancestors 1, 3, 7 holding the top three. (A) is true.</li>
+<li>Index 7 has children, which must be smaller, so it cannot hold the minimum. (B) is false.</li>
+<li>The 2nd largest must be a child of the root. (C) is true.</li>
+<li>Index 8 has depth 3, so its rank is at least 4. (D) is true.</li>
+</ul></div>`
+        },
+        {
+            marks: 2,
+            neg: 0,
+            type: "MSQ",
+            text: `<span style="display: inline;"><p>Which of the following languages over their respective alphabets is/are context-free but NOT regular?</p></span>`,
+            image: "",
+            options: [
+                `<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>{</mo><mi mathvariant="normal">x</mi><mo>&isin;</mo><msup><mrow><mo>{</mo><mi mathvariant="normal">a</mi><mo>,</mo><mi mathvariant="normal">b</mi><mo>}</mo></mrow><mo>*</mo></msup><mo>|</mo><mi mathvariant="normal">x</mi><mo>&ne;</mo><mi mathvariant="normal">w</mi><mi mathvariant="normal">w</mi><mtext> for every </mtext><mi mathvariant="normal">w</mi><mo>&isin;</mo><msup><mrow><mo>{</mo><mi mathvariant="normal">a</mi><mo>,</mo><mi mathvariant="normal">b</mi><mo>}</mo></mrow><mo>*</mo></msup><mo>}</mo></mrow></math></p>`,
+                `<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>{</mo><msup><mi mathvariant="normal">a</mi><mi mathvariant="normal">i</mi></msup><msup><mi mathvariant="normal">b</mi><mi mathvariant="normal">j</mi></msup><msup><mi mathvariant="normal">c</mi><mi mathvariant="normal">k</mi></msup><mo>|</mo><mi mathvariant="normal">i</mi><mo>&lt;</mo><mi mathvariant="normal">j</mi><mo>&lt;</mo><mi mathvariant="normal">k</mi><mo>}</mo></mrow></math></p>`,
+                `<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>{</mo><msup><mi mathvariant="normal">a</mi><mi mathvariant="normal">i</mi></msup><msup><mi mathvariant="normal">b</mi><mi mathvariant="normal">j</mi></msup><mo>|</mo><mi mathvariant="normal">i</mi><mo>&middot;</mo><mi mathvariant="normal">j</mi><mtext> is even</mtext><mo>}</mo></mrow></math></p>`,
+                `<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>{</mo><msup><mi mathvariant="normal">a</mi><mi mathvariant="normal">i</mi></msup><msup><mi mathvariant="normal">b</mi><mi mathvariant="normal">j</mi></msup><mo>|</mo><mi mathvariant="normal">i</mi><mo>&ne;</mo><mi mathvariant="normal">j</mi><mo>}</mo></mrow></math></p>`
+            ],
+            answer: ["A", "D"],
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>(A)&nbsp; is the complement of <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>{</mo><mi mathvariant="normal">w</mi><mi mathvariant="normal">w</mi><mo>}</mo></mrow></math>. It is a known CFL: odd-length strings, or even-length strings with a mismatch at positions <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">i</mi></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">i</mi><mo>+</mo><mi mathvariant="normal">n</mi><mo>/</mo><mn>2</mn></mrow></math>, which a PDA can guess. It is non-regular, since otherwise <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>{</mo><mi mathvariant="normal">w</mi><mi mathvariant="normal">w</mi><mo>}</mo></mrow></math> would be regular.</p>
+<p>(B) is not context-free.</p>
+<p>(C) is <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mrow><mo>(</mo><mi mathvariant="normal">a</mi><mi mathvariant="normal">a</mi><mo>)</mo></mrow><mo>*</mo></msup><msup><mi mathvariant="normal">b</mi><mo>*</mo></msup><mo>&cup;</mo><msup><mi mathvariant="normal">a</mi><mo>*</mo></msup><msup><mrow><mo>(</mo><mi mathvariant="normal">b</mi><mi mathvariant="normal">b</mi><mo>)</mo></mrow><mo>*</mo></msup></mrow></math>, which is regular. The condition <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">i</mi><mo>&middot;</mo><mi mathvariant="normal">j</mi></mrow></math> is even holds whenever <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">i</mi></math> or <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">j</mi></math> is even.</p>
+<p>(D) is a CFL and non-regular.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p style="text-align: justify;">Let L be the set of binary strings, read MSB first with leading zeros allowed, whose numeric value is divisible by 6. The empty string has value 0 and is in L. What is the number of states in the minimal complete DFA for L?</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 4,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p><strong>Solution:</strong> The states are remainders <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0</mn></math> to <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math>, with transitions <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">r</mi><mo>&rarr;</mo><mo>(</mo><mn>2</mn><mi mathvariant="normal">r</mi><mo>+</mo><mi mathvariant="normal">b</mi><mo>)</mo><mi mathvariant="normal">mod</mi><mn>6</mn></mrow></math>. Only <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0</mn></math> is accepting.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math> both go to <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>{</mo><mn>2</mn><mo>,</mo><mn>3</mn><mo>}</mo></mrow></math>, so <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn><mo>&equiv;</mo><mn>4</mn></mrow></math>.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math> both go to <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>{</mo><mn>4</mn><mo>,</mo><mn>5</mn><mo>}</mo></mrow></math>, so <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>&equiv;</mo><mn>5</mn></mrow></math>.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0</mn></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> differ by acceptance, and the other classes differ in successor classes.</p>
+<p>The minimal DFA has <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math> states: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>{</mo><mn>0</mn><mo>}</mo></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>{</mo><mn>3</mn><mo>}</mo></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>{</mo><mn>1</mn><mo>,</mo><mn>4</mn><mo>}</mo></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>{</mo><mn>2</mn><mo>,</mo><mn>5</mn><mo>}</mo></mrow></math>.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p>Consider the schedule <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">S</mi></math>:</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">r</mi><mn>1</mn><mo>(</mo><mi mathvariant="normal">X</mi><mo>)</mo><mo>,</mo><mi mathvariant="normal">w</mi><mn>3</mn><mo>(</mo><mi mathvariant="normal">Y</mi><mo>)</mo><mo>,</mo><mi mathvariant="normal">r</mi><mn>2</mn><mo>(</mo><mi mathvariant="normal">X</mi><mo>)</mo><mo>,</mo><mi mathvariant="normal">w</mi><mn>1</mn><mo>(</mo><mi mathvariant="normal">Z</mi><mo>)</mo><mo>,</mo><mi mathvariant="normal">r</mi><mn>4</mn><mo>(</mo><mi mathvariant="normal">Y</mi><mo>)</mo><mo>,</mo><mi mathvariant="normal">w</mi><mn>2</mn><mo>(</mo><mi mathvariant="normal">X</mi><mo>)</mo><mo>,</mo><mi mathvariant="normal">r</mi><mn>4</mn><mo>(</mo><mi mathvariant="normal">Z</mi><mo>)</mo></mrow></math></p>
+<p>How many distinct serial schedules are conflict-equivalent to <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">S</mi></math>?</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 5,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>Conflict edges:</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">r</mi><mn>1</mn><mo>(</mo><mi mathvariant="normal">X</mi><mo>)</mo></mrow></math> before <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">w</mi><mn>2</mn><mo>(</mo><mi mathvariant="normal">X</mi><mo>)</mo></mrow></math> gives <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">T</mi><mn>1</mn><mo>&#8594;</mo><mi mathvariant="normal">T</mi><mn>2</mn></mrow></math> (<math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">r</mi><mn>2</mn><mo>(</mo><mi mathvariant="normal">X</mi><mo>)</mo></mrow></math> vs <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">r</mi><mn>1</mn><mo>(</mo><mi mathvariant="normal">X</mi><mo>)</mo></mrow></math> is read&ndash;read, so no edge).</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">w</mi><mn>3</mn><mo>(</mo><mi mathvariant="normal">Y</mi><mo>)</mo></mrow></math> before <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">r</mi><mn>4</mn><mo>(</mo><mi mathvariant="normal">Y</mi><mo>)</mo></mrow></math> gives <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">T</mi><mn>3</mn><mo>&#8594;</mo><mi mathvariant="normal">T</mi><mn>4</mn></mrow></math>.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">w</mi><mn>1</mn><mo>(</mo><mi mathvariant="normal">Z</mi><mo>)</mo></mrow></math> before <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">r</mi><mn>4</mn><mo>(</mo><mi mathvariant="normal">Z</mi><mo>)</mo></mrow></math> gives <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">T</mi><mn>1</mn><mo>&#8594;</mo><mi mathvariant="normal">T</mi><mn>4</mn></mrow></math>.</p>
+<p>The precedence graph is acyclic, so <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">S</mi></math> is conflict-serializable. Count topological orders with constraints <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">T</mi><mn>1</mn><mo>&#60;</mo><mi mathvariant="normal">T</mi><mn>2</mn></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">T</mi><mn>1</mn><mo>&#60;</mo><mi mathvariant="normal">T</mi><mn>4</mn></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">T</mi><mn>3</mn><mo>&#60;</mo><mi mathvariant="normal">T</mi><mn>4</mn></mrow></math>:</p>
+<p>Orders of <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>{</mo><mn>1</mn><mo>,</mo><mn>3</mn><mo>,</mo><mn>4</mn><mo>}</mo></mrow></math> are <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>1</mn><mo>,</mo><mn>3</mn><mo>,</mo><mn>4</mn><mo>)</mo></mrow></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>3</mn><mo>,</mo><mn>1</mn><mo>,</mo><mn>4</mn><mo>)</mo></mrow></math>.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">T</mi><mn>2</mn></mrow></math> goes anywhere after <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">T</mi><mn>1</mn></mrow></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> positions for <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>1</mn><mo>,</mo><mn>3</mn><mo>,</mo><mn>4</mn><mo>)</mo></mrow></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> positions for <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mn>3</mn><mo>,</mo><mn>1</mn><mo>,</mo><mn>4</mn><mo>)</mo></mrow></math>.</p>
+<p>Total = <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>5</mn></mrow></math>.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0.66,
+            type: "MCQ",
+            text: `<span style="display: inline;"><p style="text-align: justify;">An organisation owns 200.10.64.0/18. Subnets needing 3000, 1500, 700 and 250 usable hosts are allocated largest-first, sequentially from the start of the block, with the smallest CIDR block that fits each. How many addresses are in the largest single CIDR block still free?</p></span>`,
+            image: "",
+            options: [
+                `<p>8960</p>`,
+                `<p>8192</p>`,
+                `<p>4096</p>`,
+                `<p>768</p>`
+            ],
+            answer: "B",
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>Block sizes: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3002</mn><mo>&rarr;</mo><mn>4096</mn></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1502</mn><mo>&rarr;</mo><mn>2048</mn></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>702</mn><mo>&rarr;</mo><mn>1024</mn></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>252</mn><mo>&rarr;</mo><mn>256</mn></mrow></math>. Total used = <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>7424</mn><mtext> of </mtext><mn>16384</mn></mrow></math>.</p>
+<p>Free space starts at offset <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>7424</mn></math> and runs to the end. Aligned free blocks: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>256</mn></math> at <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>7424</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>512</mn></math> at <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>7680</mn></math>, then <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8192</mn></math> at offset <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8192</mn></math>.</p>
+<p>Total free is <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8960</mn></math> (the trap in option <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">A</mi></math>), but the largest CIDR block is <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8192</mn></math> (a <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>/</mo><mn>19</mn></mrow></math>).</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p style="text-align: justify;">A link has a data rate of 2 Mbps and a one-way propagation delay of 25 ms. Frames are 1000 bytes, the ACK transmission time is negligible, and there are no errors. A Selective Repeat protocol must achieve 100% link utilisation. What is the minimum number of bits needed in the sequence number field?</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 5,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>Transmission time = <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>8000</mn><mo>/</mo><mn>2</mn><mo>&#215;</mo><msup><mn>10</mn><mn>6</mn></msup><mo>=</mo><mn>4</mn></mrow></math> ms.</p>
+<p>Window <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>&#8805;</mo><mo>(</mo><mn>4</mn><mo>+</mo><mn>50</mn><mo>)</mo><mo>/</mo><mn>4</mn><mo>=</mo><mn>13.5</mn></mrow></math>, so <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">w</mi><mo>=</mo><mn>14</mn></mrow></math>.</p>
+<p>Selective Repeat needs <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mi mathvariant="normal">w</mi><mo>=</mo><mn>28</mn></mrow></math> sequence numbers, so <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mn>2</mn><mi mathvariant="normal">k</mi></msup><mo>&#8805;</mo><mn>28</mn></mrow></math> gives <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">k</mi><mo>=</mo><mn>5</mn></mrow></math>.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0,
+            type: "MSQ",
+            text: `<span style="display: inline;"><p>Let <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">A</mi><mo>=</mo><mo>[</mo><mo>[</mo><mn>4</mn><mo>,</mo><mn>1</mn><mo>,</mo><mn>1</mn><mo>]</mo><mo>,</mo><mo>[</mo><mn>1</mn><mo>,</mo><mn>4</mn><mo>,</mo><mn>1</mn><mo>]</mo><mo>,</mo><mo>[</mo><mn>1</mn><mo>,</mo><mn>1</mn><mo>,</mo><mn>4</mn><mo>]</mo><mo>]</mo></mrow></math>. Which of the following is/are TRUE?</p></span>`,
+            image: "",
+            options: [
+                `<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">tr</mi><mo>(</mo><msup><mi mathvariant="normal">A</mi><mrow><mo>&minus;</mo><mn>1</mn></mrow></msup><mo>)</mo><mo>=</mo><mn>5</mn><mo>/</mo><mn>6</mn></mrow></math></p>`,
+                `<p>The largest eigenvalue of <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi mathvariant="normal">A</mi><mrow><mo>&minus;</mo><mn>1</mn></mrow></msup></math> is <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn><mo>/</mo><mn>6</mn></mrow></math></p>`,
+                `<p>The eigenspace of <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">A</mi></math> for <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">&#955;</mi><mo>=</mo><mn>3</mn></mrow></math> is one-dimensional</p>`,
+                `<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">det</mi><mo>(</mo><mi mathvariant="normal">adj</mi><mo>(</mo><mi mathvariant="normal">A</mi><mo>)</mo><mo>)</mo><mo>=</mo><mn>2916</mn></mrow></math></p>`
+            ],
+            answer: ["A", "D"],
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">A</mi><mo>=</mo><mn>3</mn><mi mathvariant="normal">I</mi><mo>+</mo><mi mathvariant="normal">J</mi></mrow></math>, where <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">J</mi></math> is the all-ones matrix with eigenvalues <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0</mn></math>. So the eigenvalues of <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">A</mi></math> are <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">det</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">A</mi><mo>=</mo><mn>54</mn></mrow></math>.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">tr</mi><mo>(</mo><msup><mi mathvariant="normal">A</mi><mrow><mo>&minus;</mo><mn>1</mn></mrow></msup><mo>)</mo><mo>=</mo><mn>1</mn><mo>/</mo><mn>6</mn><mo>+</mo><mn>1</mn><mo>/</mo><mn>3</mn><mo>+</mo><mn>1</mn><mo>/</mo><mn>3</mn><mo>=</mo><mn>5</mn><mo>/</mo><mn>6</mn></mrow></math>, so (A) is true.</p>
+<p>The eigenvalues of <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi mathvariant="normal">A</mi><mrow><mo>&minus;</mo><mn>1</mn></mrow></msup></math> are <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn><mo>/</mo><mn>6</mn></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn><mo>/</mo><mn>3</mn></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn><mo>/</mo><mn>3</mn></mrow></math>, so the largest is <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn><mo>/</mo><mn>3</mn></mrow></math> and (B) is false.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">rank</mi><mo>(</mo><mi mathvariant="normal">A</mi><mo>&minus;</mo><mn>3</mn><mi mathvariant="normal">I</mi><mo>)</mo><mo>=</mo><mi mathvariant="normal">rank</mi><mo>(</mo><mi mathvariant="normal">J</mi><mo>)</mo><mo>=</mo><mn>1</mn></mrow></math>, so the eigenspace has dimension <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> and (C) is false.</p>
+<p>For a <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mo>&times;</mo><mn>3</mn></mrow></math> matrix, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">det</mi><mo>(</mo><mi mathvariant="normal">adj</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">A</mi><mo>)</mo><mo>=</mo><msup><mrow><mo>(</mo><mi mathvariant="normal">det</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">A</mi><mo>)</mo></mrow><mn>2</mn></msup><mo>=</mo><msup><mn>54</mn><mn>2</mn></msup><mo>=</mo><mn>2916</mn></mrow></math>, so (D) is true.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">X</mi></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">Y</mi></math> are independent exponential random variables with rates <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math>, respectively. Find <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">E</mi><mo>[</mo><mi mathvariant="normal">max</mi><mo>(</mo><mi mathvariant="normal">X</mi><mo>,</mo><mi mathvariant="normal">Y</mi><mo>)</mo><mo>]</mo></mrow></math>. (Answer up to <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> decimal places.)</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: [1.16, 1.17],
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">max</mi><mo>=</mo><mi mathvariant="normal">X</mi><mo>+</mo><mi mathvariant="normal">Y</mi><mo>&minus;</mo><mi mathvariant="normal">min</mi></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">min</mi><mo>(</mo><mi mathvariant="normal">X</mi><mo>,</mo><mi mathvariant="normal">Y</mi><mo>)</mo><mo>~</mo><mi mathvariant="normal">Exp</mi><mo>(</mo><mn>3</mn><mo>)</mo></mrow></math>, so <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">E</mi><mo>[</mo><mi mathvariant="normal">min</mi><mo>]</mo><mo>=</mo><mn>1</mn><mo>/</mo><mn>3</mn></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">E</mi><mo>[</mo><mi mathvariant="normal">max</mi><mo>]</mo><mo>=</mo><mn>1</mn><mo>+</mo><mn>1</mn><mo>/</mo><mn>2</mn><mo>&minus;</mo><mn>1</mn><mo>/</mo><mn>3</mn><mo>=</mo><mn>7</mn><mo>/</mo><mn>6</mn><mo>&asymp;</mo><mn>1.17</mn></mrow></math>.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">f</mi><mo>(</mo><mi mathvariant="normal">A</mi><mo>,</mo><mi mathvariant="normal">B</mi><mo>,</mo><mi mathvariant="normal">C</mi><mo>,</mo><mi mathvariant="normal">D</mi><mo>)</mo></math><math xmlns="http://www.w3.org/1998/Math/MathML"><mo>=</mo><mo>&#8721;</mo><mi mathvariant="normal">m</mi><mo>(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo>,</mo><mn>5</mn><mo>,</mo><mn>6</mn><mo>,</mo><mn>7</mn><mo>,</mo><mn>8</mn><mo>,</mo><mn>9</mn><mo>,</mo><mn>10</mn><mo>,</mo><mn>14</mn><mo>)</mo></math>. What is the minimum number of product terms in a two-level AND-OR realisation of <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">f</mi></math> that is free of static-<math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math> hazards (single input change)?</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 6,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>The prime implicants are <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi mathvariant="normal">B</mi><mo>&#8242;</mo></msup><msup><mi mathvariant="normal">C</mi><mo>&#8242;</mo></msup></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi mathvariant="normal">B</mi><mo>&#8242;</mo></msup><msup><mi mathvariant="normal">D</mi><mo>&#8242;</mo></msup></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">C</mi><msup><mi mathvariant="normal">D</mi><mo>&#8242;</mo></msup></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi mathvariant="normal">A</mi><mo>&#8242;</mo></msup><mi mathvariant="normal">B</mi><mi mathvariant="normal">D</mi></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi mathvariant="normal">A</mi><mo>&#8242;</mo></msup><mi mathvariant="normal">B</mi><mi mathvariant="normal">C</mi></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi mathvariant="normal">A</mi><mo>&#8242;</mo></msup><msup><mi mathvariant="normal">C</mi><mo>&#8242;</mo></msup><mi mathvariant="normal">D</mi></mrow></math>. A static-<math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math>-hazard-free SOP needs every pair of adjacent <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math>-cells covered by a single common term. Pairs that have exactly one covering PI:</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>0</mn><mo>&#8212;</mo><mn>1</mn><mo>&#8594;</mo><msup><mi mathvariant="normal">B</mi><mo>&#8242;</mo></msup><msup><mi mathvariant="normal">C</mi><mo>&#8242;</mo></msup></mrow></math></p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>0</mn><mo>&#8212;</mo><mn>2</mn><mo>&#8594;</mo><msup><mi mathvariant="normal">B</mi><mo>&#8242;</mo></msup><msup><mi mathvariant="normal">D</mi><mo>&#8242;</mo></msup></mrow></math></p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>&#8212;</mo><mn>6</mn><mo>&#8594;</mo><mi mathvariant="normal">C</mi><msup><mi mathvariant="normal">D</mi><mo>&#8242;</mo></msup></mrow></math></p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn><mo>&#8212;</mo><mn>5</mn><mo>&#8594;</mo><msup><mi mathvariant="normal">A</mi><mo>&#8242;</mo></msup><msup><mi mathvariant="normal">C</mi><mo>&#8242;</mo></msup><mi mathvariant="normal">D</mi></mrow></math></p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mo>&#8212;</mo><mn>7</mn><mo>&#8594;</mo><msup><mi mathvariant="normal">A</mi><mo>&#8242;</mo></msup><mi mathvariant="normal">B</mi><mi mathvariant="normal">D</mi></mrow></math></p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6</mn><mo>&#8212;</mo><mn>7</mn><mo>&#8594;</mo><msup><mi mathvariant="normal">A</mi><mo>&#8242;</mo></msup><mi mathvariant="normal">B</mi><mi mathvariant="normal">C</mi></mrow></math></p>
+<p>So all <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn></math> PIs are mandatory. Answer = <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn></math> (The ordinary minimum SOP, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi mathvariant="normal">B</mi><mo>&#8242;</mo></msup><msup><mi mathvariant="normal">C</mi><mo>&#8242;</mo></msup><mo>+</mo><mi mathvariant="normal">C</mi><msup><mi mathvariant="normal">D</mi><mo>&#8242;</mo></msup><mo>+</mo><msup><mi mathvariant="normal">A</mi><mo>&#8242;</mo></msup><mi mathvariant="normal">B</mi><mi mathvariant="normal">D</mi></mrow></math>, has only <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> terms, but it is not static-<math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math>-hazard-free. Therefore, the hazard-free implementation requires all <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn></math> prime implicants).</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p>A <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math>-stage pipeline (<math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">IF</mi></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">ID</mi></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">EX</mi></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">MEM</mi></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">WB</mi></math>) has full forwarding (<math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">EX</mi><mo>/</mo><mi mathvariant="normal">MEM</mi></mrow></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">MEM</mi><mo>/</mo><mi mathvariant="normal">WB</mi></mrow></math> to <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">EX</mi></math>). A load followed by a dependent instruction (including a branch) needs <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math> stall. Branches are resolved at the end of <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">EX</mi></math>; predict not taken, and the register file can be written and read in the same cycle. The branch below is taken to <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">L</mi></math>, skipping <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">I</mi><mn>5</mn></mrow></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">I</mi><mn>6</mn></mrow></math>.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">I</mi><mn>1</mn><mo>:</mo><mi mathvariant="normal">LW</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">R</mi><mn>1</mn><mo>,</mo><mn>0</mn><mo>(</mo><mi mathvariant="normal">R</mi><mn>2</mn><mo>)</mo></mrow></math></p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">I</mi><mn>2</mn><mo>:</mo><mi mathvariant="normal">ADD</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">R</mi><mn>3</mn><mo>,</mo><mi mathvariant="normal">R</mi><mn>1</mn><mo>,</mo><mi mathvariant="normal">R</mi><mn>4</mn></mrow></math></p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">I</mi><mn>3</mn><mo>:</mo><mi mathvariant="normal">LW</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">R</mi><mn>5</mn><mo>,</mo><mn>0</mn><mo>(</mo><mi mathvariant="normal">R</mi><mn>3</mn><mo>)</mo></mrow></math></p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">I</mi><mn>4</mn><mo>:</mo><mi mathvariant="normal">BEQ</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">R</mi><mn>5</mn><mo>,</mo><mi mathvariant="normal">R</mi><mn>0</mn><mo>,</mo><mi mathvariant="normal">L</mi></mrow></math></p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">I</mi><mn>5</mn><mo>:</mo><mi mathvariant="normal">SUB</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">R</mi><mn>7</mn><mo>,</mo><mi mathvariant="normal">R</mi><mn>1</mn><mo>,</mo><mi mathvariant="normal">R</mi><mn>2</mn></mrow></math></p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">I</mi><mn>6</mn><mo>:</mo><mi mathvariant="normal">AND</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">R</mi><mn>8</mn><mo>,</mo><mi mathvariant="normal">R</mi><mn>1</mn><mo>,</mo><mi mathvariant="normal">R</mi><mn>2</mn></mrow></math></p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">L</mi><mo>:</mo><mi mathvariant="normal">I</mi><mn>7</mn><mo>:</mo><mi mathvariant="normal">ADD</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">R</mi><mn>6</mn><mo>,</mo><mi mathvariant="normal">R</mi><mn>5</mn><mo>,</mo><mi mathvariant="normal">R</mi><mn>5</mn></mrow></math></p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">I</mi><mn>8</mn><mo>:</mo><mi mathvariant="normal">SW</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">R</mi><mn>6</mn><mo>,</mo><mn>0</mn><mo>(</mo><mi mathvariant="normal">R</mi><mn>3</mn><mo>)</mo></mrow></math></p>
+<p>How many cycles pass until <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">I</mi><mn>8</mn></mrow></math> completes <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">WB</mi></math>?</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 14,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">I</mi><mn>1</mn><mo>:</mo><mi mathvariant="normal">IF</mi><mn>1</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">ID</mi><mn>2</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">EX</mi><mn>3</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">MEM</mi><mn>4</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">WB</mi><mn>5</mn></mrow></math>.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">I</mi><mn>2</mn></mrow></math> stalls one cycle for <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">R</mi><mn>1</mn></mrow></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">IF</mi><mn>2</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">ID</mi><mn>3</mn><mo>&#8212;</mo><mn>4</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">EX</mi><mn>5</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">MEM</mi><mn>6</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">WB</mi><mn>7</mn></mrow></math>.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">I</mi><mn>3</mn></mrow></math> gets <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">R</mi><mn>3</mn></mrow></math> by <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">ALU</mi></math> forwarding, so no stall: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">IF</mi><mn>3</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">ID</mi><mn>5</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">EX</mi><mn>6</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">MEM</mi><mn>7</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">WB</mi><mn>8</mn></mrow></math>.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">I</mi><mn>4</mn></mrow></math> stalls one cycle for the loaded <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">R</mi><mn>5</mn></mrow></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">IF</mi><mn>5</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">ID</mi><mn>6</mn><mo>&#8212;</mo><mn>7</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">EX</mi><mn>8</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">MEM</mi><mn>9</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">WB</mi><mn>10</mn></mrow></math>.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">I</mi><mn>5</mn></mrow></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">I</mi><mn>6</mn></mrow></math> are fetched and flushed.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">I</mi><mn>7</mn></mrow></math> is fetched in cycle <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>9</mn></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">IF</mi><mn>9</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">ID</mi><mn>10</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">EX</mi><mn>11</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">MEM</mi><mn>12</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">WB</mi><mn>13</mn></mrow></math>.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">I</mi><mn>8</mn><mo>:</mo><mi mathvariant="normal">IF</mi><mn>10</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">ID</mi><mn>11</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">EX</mi><mn>12</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">MEM</mi><mn>13</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">WB</mi><mn>14</mn></mrow></math>.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0,
+            type: "MSQ",
+            text: `<span style="display: inline;"><p>In IEEE <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>754</mn></math> single precision, let <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">a</mi><mo>=</mo><mn>1.0</mn></mrow></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">b</mi><mo>=</mo><msup><mn>2</mn><mrow><mo>&minus;</mo><mn>24</mn></mrow></msup></mrow></math>. Which of the following is/are TRUE?</p></span>`,
+            image: "",
+            options: [
+                `<p>Under round-to-nearest-even, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mi mathvariant="normal">a</mi><mo>+</mo><mi mathvariant="normal">b</mi><mo>)</mo><mo>+</mo><mi mathvariant="normal">b</mi><mo>=</mo><mn>1</mn></mrow></math></p>`,
+                `<p>Under round-to-nearest-even, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mi mathvariant="normal">a</mi><mo>+</mo><mi mathvariant="normal">b</mi><mo>)</mo><mo>+</mo><mi mathvariant="normal">b</mi><mo>=</mo><mi mathvariant="normal">a</mi><mo>+</mo><mo>(</mo><mi mathvariant="normal">b</mi><mo>+</mo><mi mathvariant="normal">b</mi><mo>)</mo></mrow></math></p>`,
+                `<p>Under round-to-nearest-even, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">a</mi><mo>+</mo><mo>(</mo><mi mathvariant="normal">b</mi><mo>+</mo><mi mathvariant="normal">b</mi><mo>)</mo><mo>=</mo><mn>1</mn><mo>+</mo><msup><mn>2</mn><mrow><mo>&minus;</mo><mn>23</mn></mrow></msup></mrow></math></p>`,
+                `<p>Under round toward <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>+</mo><mi mathvariant="normal">&infin;</mi></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mi mathvariant="normal">a</mi><mo>+</mo><mi mathvariant="normal">b</mi><mo>)</mo><mo>+</mo><mi mathvariant="normal">b</mi><mo>=</mo><mn>1</mn><mo>+</mo><msup><mn>2</mn><mrow><mo>&minus;</mo><mn>23</mn></mrow></msup></mrow></math></p>`
+            ],
+            answer: ["A", "C"],
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>The spacing of floats in <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>[</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo>)</mo></mrow></math> is <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>2</mn><mrow><mo>&minus;</mo><mn>23</mn></mrow></msup></math>.</p>
+<p>RNE: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">a</mi><mo>+</mo><mi mathvariant="normal">b</mi></mrow></math> is <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">exact</mi><mi mathvariant="normal">ly</mi></mrow></math> a tie between <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn><mo>+</mo><msup><mn>2</mn><mrow><mo>&minus;</mo><mn>23</mn></mrow></msup></mrow></math>, and ties-to-even picks <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math>. Adding <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">b</mi></math> again gives <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math>.</p>
+<p>So (A) is true.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">b</mi><mo>+</mo><mi mathvariant="normal">b</mi><mo>=</mo><msup><mn>2</mn><mrow><mo>&minus;</mo><mn>23</mn></mrow></msup></mrow></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">exact</mi><mi mathvariant="normal">ly</mi></mrow></math>, and <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">a</mi><mo>+</mo><msup><mn>2</mn><mrow><mo>&minus;</mo><mn>23</mn></mrow></msup><mo>=</mo><mn>1</mn><mo>+</mo><msup><mn>2</mn><mrow><mo>&minus;</mo><mn>23</mn></mrow></msup></mrow></math> is representable. So (C) is true, and (B) is false because <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn><mo>&ne;</mo><mn>1</mn><mo>+</mo><msup><mn>2</mn><mrow><mo>&minus;</mo><mn>23</mn></mrow></msup></mrow></math>.</p>
+<p>Round up: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">a</mi><mo>+</mo><mi mathvariant="normal">b</mi><mo>&rarr;</mo><mn>1</mn><mo>+</mo><msup><mn>2</mn><mrow><mo>&minus;</mo><mn>23</mn></mrow></msup></mrow></math>. Adding <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">b</mi></math> gives <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn><mo>+</mo><mn>1.5</mn><mo>&middot;</mo><msup><mn>2</mn><mrow><mo>&minus;</mo><mn>23</mn></mrow></msup></mrow></math>, which rounds up to <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn><mo>+</mo><msup><mn>2</mn><mrow><mo>&minus;</mo><mn>22</mn></mrow></msup></mrow></math>, not <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn><mo>+</mo><msup><mn>2</mn><mrow><mo>&minus;</mo><mn>23</mn></mrow></msup></mrow></math>. So (D) is false.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0.66,
+            type: "MCQ",
+            text: `<span style="display: inline;"><p>int g(int n) {</p>
+<p>&nbsp; &nbsp;static int s = 0;</p>
+<p>&nbsp; &nbsp;int r;</p>
+<p>&nbsp; &nbsp;if (n == 0) return s;</p>
+<p>&nbsp; &nbsp;s += n;</p>
+<p>&nbsp; &nbsp;r = g(n - 1);</p>
+<p>&nbsp; &nbsp;return r + s;</p>
+<p>}</p>
+<p>int main() {</p>
+<p>&nbsp; &nbsp; int x = g(3);</p>
+<p>&nbsp; &nbsp; int y = g(2);</p>
+<p>&nbsp; &nbsp; printf("%d %d", x, y);</p>
+<p>}</p>
+<p>What is the output?</p></span>`,
+            image: "",
+            options: [
+                `<p>24 26</p>`,
+                `<p>24 27</p>`,
+                `<p>18 21</p>`,
+                `<p>24 24</p>`
+            ],
+            answer: "B",
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">s</mi></math> is shared across all calls and persists.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">g</mi><mo>(</mo><mn>3</mn><mo>)</mo></mrow></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">s</mi></math> becomes <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn></math>. <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">g</mi><mo>(</mo><mn>0</mn><mo>)</mo></mrow></math> returns <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn></math>. <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">g</mi><mo>(</mo><mn>1</mn><mo>)</mo></mrow></math> returns <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6</mn><mo>+</mo><mn>6</mn><mo>=</mo><mn>12</mn></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">g</mi><mo>(</mo><mn>2</mn><mo>)</mo></mrow></math> returns <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12</mn><mo>+</mo><mn>6</mn><mo>=</mo><mn>18</mn></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">g</mi><mo>(</mo><mn>3</mn><mo>)</mo></mrow></math> returns <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>18</mn><mo>+</mo><mn>6</mn><mo>=</mo><mn>24</mn></mrow></math>. Now <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">s</mi><mo>=</mo><mn>6</mn></mrow></math>.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">g</mi><mo>(</mo><mn>2</mn><mo>)</mo></mrow></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">s</mi></math> becomes <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>9</mn></math>. <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">g</mi><mo>(</mo><mn>0</mn><mo>)</mo></mrow></math> returns <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>9</mn></math>. <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">g</mi><mo>(</mo><mn>1</mn><mo>)</mo></mrow></math> returns <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>9</mn><mo>+</mo><mn>9</mn><mo>=</mo><mn>18</mn></mrow></math>. <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">g</mi><mo>(</mo><mn>2</mn><mo>)</mo></mrow></math> returns <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>18</mn><mo>+</mo><mn>9</mn><mo>=</mo><mn>27</mn></mrow></math>.</p>
+<p>Output: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>24</mn><mspace width="0.2em"></mspace><mn>27</mn></mrow></math>.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p>Let <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">L</mi><mo>=</mo><mo>{</mo><mi mathvariant="normal">w</mi><mo>&#8712;</mo><msup><mrow><mo>{</mo><mi mathvariant="normal">a</mi><mo>,</mo><mi mathvariant="normal">b</mi><mo>}</mo></mrow><mo>*</mo></msup><mo>|</mo><mi mathvariant="normal">w</mi><mo>&#160;</mo><mtext>contains &#34;ab&#34; as a substring and has an even number of a's</mtext><mo>}</mo></math>. How many states does the minimal complete <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">DFA</mi></math> for <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">L</mi></math> have?</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 5,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>Strings with no "ab" so far have the form <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi mathvariant="normal">b</mi><mo>*</mo></msup><msup><mi mathvariant="normal">a</mi><mi mathvariant="normal">k</mi></msup></mrow></math>. The reachable classes are:</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">q</mi><mn>0</mn><mo>=</mo><msup><mi mathvariant="normal">b</mi><mo>*</mo></msup></mrow></math> (even a's, last symbol not a)</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">q</mi><mn>1</mn><mi mathvariant="normal">e</mi><mo>=</mo><msup><mi mathvariant="normal">b</mi><mo>*</mo></msup><msup><mi mathvariant="normal">a</mi><mi mathvariant="normal">k</mi></msup></mrow></math> with <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">k</mi><mo>&ge;</mo><mn>1</mn></mrow></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">k</mi></math> even</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">q</mi><mn>1</mn><mi mathvariant="normal">o</mi><mo>=</mo><msup><mi mathvariant="normal">b</mi><mo>*</mo></msup><msup><mi mathvariant="normal">a</mi><mi mathvariant="normal">k</mi></msup></mrow></math> with <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">k</mi><mo>&ge;</mo><mn>1</mn></mrow></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">k</mi></math> odd</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">q</mi><mn>2</mn><mi mathvariant="normal">e</mi><mo>=</mo><mtext>"ab" seen, even a's (accepting)</mtext></mrow></math></p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">q</mi><mn>2</mn><mi mathvariant="normal">o</mi><mo>=</mo><mtext>"ab" seen, odd a's</mtext></mrow></math></p>
+<p>Distinguishing suffixes:</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">q</mi><mn>0</mn></mrow></math> vs <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">q</mi><mn>1</mn><mi mathvariant="normal">e</mi></mrow></math>: suffix "b".</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">q</mi><mn>1</mn><mi mathvariant="normal">e</mi></mrow></math> vs <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">q</mi><mn>1</mn><mi mathvariant="normal">o</mi></mrow></math>: suffix "b".</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">q</mi><mn>1</mn><mi mathvariant="normal">o</mi></mrow></math> vs <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">q</mi><mn>0</mn></mrow></math>: suffix "ab".</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">q</mi><mn>2</mn><mi mathvariant="normal">o</mi></mrow></math> vs <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">q</mi><mn>1</mn><mi mathvariant="normal">o</mi></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">q</mi><mn>1</mn><mi mathvariant="normal">e</mi></mrow></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">q</mi><mn>0</mn></mrow></math>: suffix "a".</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">q</mi><mn>2</mn><mi mathvariant="normal">e</mi></mrow></math> is the only accepting state.</p>
+<p>All <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math> are pairwise distinguishable. Answer = <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math>.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0.66,
+            type: "MCQ",
+            text: `<span style="display: inline;"><p>Consider the grammar <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">S</mi><mo>&#8594;</mo><mi mathvariant="normal">a</mi><mi mathvariant="normal">A</mi><mi mathvariant="normal">d</mi><mo>|</mo><mi mathvariant="normal">b</mi><mi mathvariant="normal">B</mi><mi mathvariant="normal">d</mi><mo>|</mo><mi mathvariant="normal">a</mi><mi mathvariant="normal">B</mi><mi mathvariant="normal">e</mi><mo>|</mo><mi mathvariant="normal">b</mi><mi mathvariant="normal">A</mi><mi mathvariant="normal">e</mi><mo>,</mo><mi mathvariant="normal">A</mi><mo>&#8594;</mo><mi mathvariant="normal">c</mi><mo>,</mo><mi mathvariant="normal">B</mi><mo>&#8594;</mo><mi mathvariant="normal">c</mi></mrow></math>. How many states does the canonical <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">LR</mi><mo>(</mo><mn>1</mn><mo>)</mo></mrow></math> automaton (including the augmented production <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi mathvariant="normal">S</mi><mo>&#8242;</mo></msup><mo>&#8594;</mo><mi mathvariant="normal">S</mi></mrow></math>) have?</p></span>`,
+            image: "",
+            options: [
+                `<p>12</p>`,
+                `<p>13</p>`,
+                `<p>15</p>`,
+                `<p>14</p>`
+            ],
+            answer: "D",
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>States: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">I</mi><mn>0</mn></mrow></math>, goto on <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">S</mi></math> (<math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math>), goto on <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">a</mi></math> (<math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math>), goto on <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">b</mi></math> (<math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math>), then from the <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">a</mi></math>-state: goto on <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">A</mi></math>, goto on <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">B</mi></math> and goto on <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">c</mi></math> (<math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> states). The same from the <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">b</mi></math>-state gives <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> more. Finally, the four completed items <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">S</mi><mo>&rarr;</mo><mi mathvariant="normal">a</mi><mi mathvariant="normal">A</mi><mi mathvariant="normal">d</mi><mo>.</mo></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">S</mi><mo>&rarr;</mo><mi mathvariant="normal">a</mi><mi mathvariant="normal">B</mi><mi mathvariant="normal">e</mi><mo>.</mo></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">S</mi><mo>&rarr;</mo><mi mathvariant="normal">b</mi><mi mathvariant="normal">B</mi><mi mathvariant="normal">d</mi><mo>.</mo></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">S</mi><mo>&rarr;</mo><mi mathvariant="normal">b</mi><mi mathvariant="normal">A</mi><mi mathvariant="normal">e</mi><mo>.</mo></mrow></math> give <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math> states. Total = <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn><mo>+</mo><mn>1</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>14</mn></mrow></math>.</p>
+<p>The two "c" states have the same <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">LR</mi><mo>(</mo><mn>0</mn><mo>)</mo></mrow></math> core, so <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">LR</mi><mo>(</mo><mn>0</mn><mo>)</mo></mrow></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">LALR</mi><mo>(</mo><mn>1</mn><mo>)</mo></mrow></math> have <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>13</mn></math> states (option <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">B</mi></math> is the trap). Merging them gives a reduce-reduce conflict, so the grammar is <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">LR</mi><mo>(</mo><mn>1</mn><mo>)</mo></mrow></math> but not <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">LALR</mi><mo>(</mo><mn>1</mn><mo>)</mo></mrow></math>.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0.66,
+            type: "MCQ",
+            text: `<span style="display: inline;"><p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn><mo>:</mo><mi mathvariant="normal">a</mi><mo>=</mo><mn>1</mn></mrow></math></p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>:</mo><mi mathvariant="normal">b</mi><mo>=</mo><mn>2</mn></mrow></math></p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mo>:</mo><mi mathvariant="normal">c</mi><mo>=</mo><mi mathvariant="normal">a</mi><mo>+</mo><mi mathvariant="normal">b</mi></mrow></math></p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn><mo>:</mo><mi mathvariant="normal">d</mi><mo>=</mo><mi mathvariant="normal">c</mi><mo>*</mo><mn>2</mn></mrow></math></p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mo>:</mo><mi mathvariant="normal">e</mi><mo>=</mo><mi mathvariant="normal">a</mi><mo>+</mo><mi mathvariant="normal">d</mi></mrow></math></p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6</mn><mo>:</mo><mi mathvariant="normal">f</mi><mo>=</mo><mi mathvariant="normal">b</mi><mo>+</mo><mi mathvariant="normal">e</mi></mrow></math></p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>7</mn><mo>:</mo><mi mathvariant="normal">g</mi><mo>=</mo><mi mathvariant="normal">c</mi><mo>+</mo><mi mathvariant="normal">f</mi></mrow></math></p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>8</mn><mo>:</mo><mi mathvariant="normal">return</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">g</mi></mrow></math></p>
+<p>All variables are temporaries, and a destination may reuse a register whose source operand dies at that same instruction. What is the minimum number of registers needed without spilling?</p></span>`,
+            image: "",
+            options: [
+                `<p>3</p>`,
+                `<p>4</p>`,
+                `<p>5</p>`,
+                `<p>6</p>`
+            ],
+            answer: "B",
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>Live sets after each instruction:</p>
+<p>After <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>{</mo><mi mathvariant="normal">a</mi><mo>,</mo><mi mathvariant="normal">b</mi><mo>,</mo><mi mathvariant="normal">c</mi><mo>}</mo></mrow></math></p>
+<p>After <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>{</mo><mi mathvariant="normal">a</mi><mo>,</mo><mi mathvariant="normal">b</mi><mo>,</mo><mi mathvariant="normal">c</mi><mo>,</mo><mi mathvariant="normal">d</mi><mo>}</mo></mrow></math></p>
+<p>After <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>{</mo><mi mathvariant="normal">b</mi><mo>,</mo><mi mathvariant="normal">c</mi><mo>,</mo><mi mathvariant="normal">e</mi><mo>}</mo></mrow></math></p>
+<p>After <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>{</mo><mi mathvariant="normal">c</mi><mo>,</mo><mi mathvariant="normal">f</mi><mo>}</mo></mrow></math></p>
+<p>The maximum is <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math>, at the point after instruction <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math>. <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">a</mi></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">b</mi></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">c</mi></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">d</mi></math> form a clique in the interference graph. <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">e</mi></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">f</mi></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">g</mi></math> can reuse freed registers. So the answer is <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math>.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p>An IP datagram with a 20-byte header and 5000 bytes of data travels over a link with MTU 1500 and then over a link with MTU 540. Fragments from the first link are fragmented again at the second link. What is the value of the fragment offset field of the last fragment (MF = 0) received at the destination?</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 620,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>Link <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math>: max data = <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1480</mn><mtext> bytes</mtext></mrow></math> (a multiple of <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn></math>). Fragments carry <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1480</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1480</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1480</mn></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>560</mn><mtext> bytes</mtext></mrow></math>, at offsets <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>185</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>370</mn></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>555</mn></math>.</p>
+<p>Link <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math>: max data = <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>540</mn><mo>&minus;</mo><mn>20</mn><mo>=</mo><mn>520</mn><mtext> bytes</mtext></mrow></math> (a multiple of <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn></math>, = <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>65</mn><mtext> units</mtext></mrow></math>).</p>
+<p>The last fragment (<math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>560</mn><mtext> bytes</mtext></mrow></math> at offset <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>555</mn></math>) splits into <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>520</mn><mtext> bytes</mtext></mrow></math> at offset <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>555</mn></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>40</mn><mtext> bytes</mtext></mrow></math> at offset <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>555</mn><mo>+</mo><mn>65</mn><mo>=</mo><mn>620</mn></mrow></math>, with <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">MF</mi><mo>=</mo><mn>0</mn></mrow></math>.</p>
+<p>Answer = <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>620</mn></math>.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0.66,
+            type: "MCQ",
+            text: `<span style="display: inline;"><p>A <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math>-bit register <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi mathvariant="normal">Q</mi><mn>3</mn></msub><msub><mi mathvariant="normal">Q</mi><mn>2</mn></msub><msub><mi mathvariant="normal">Q</mi><mn>1</mn></msub><msub><mi mathvariant="normal">Q</mi><mn>0</mn></msub></mrow></math> is initially <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0110</mn></math>. On every clock: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi mathvariant="normal">Q</mi><mn>3</mn></msub><mo>&larr;</mo><msub><mi mathvariant="normal">Q</mi><mn>2</mn></msub></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi mathvariant="normal">Q</mi><mn>2</mn></msub><mo>&larr;</mo><msub><mi mathvariant="normal">Q</mi><mn>1</mn></msub></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi mathvariant="normal">Q</mi><mn>1</mn></msub><mo>&larr;</mo><msub><mi mathvariant="normal">Q</mi><mn>0</mn></msub></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi mathvariant="normal">Q</mi><mn>0</mn></msub><mo>&larr;</mo><msub><mi mathvariant="normal">Q</mi><mn>3</mn></msub><mo>&oplus;</mo><msub><mi mathvariant="normal">Q</mi><mn>2</mn></msub></mrow></math>. What is the state after <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2027</mn></math> clock pulses?</p></span>`,
+            image: "",
+            options: [
+                `<p>1101</p>`,
+                `<p>0101</p>`,
+                `<p>1010</p>`,
+                `<p>0110</p>`
+            ],
+            answer: "C",
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>Starting from <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0001</mn></math>, the sequence is <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0001</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0010</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0100</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1001</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0011</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0110</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1101</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1010</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0101</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1011</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0111</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1111</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1110</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1100</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1000</mn></math>, and then back to <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0001</mn></math>. That is <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>15</mn></math> distinct states, so the period is <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>15</mn></math>.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0110</mn></math> is the <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn></math>th state in this cycle (index <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math>).</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2027</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">mod</mi><mspace width="0.2em"></mspace><mn>15</mn><mo>=</mo><mn>2</mn></mrow></math>, so we move <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> steps ahead: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>0110</mn><mo>&rarr;</mo><mn>1101</mn><mo>&rarr;</mo><mn>1010</mn></mrow></math>.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p>A branch's outcome pattern repeats as T T T T N (20 repetitions, 100 executions in total). Predictor X is a 2-bit saturating counter with states 0 to 3 (0 and 1 predict N, 2 and 3 predict T), initial state 0. Predictor Y is a 1-bit predictor that predicts the last outcome, with an initial prediction of N. How many more mispredictions does Y make than X over the 100 executions?</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 18,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">X</mi></math>, period <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">T</mi></math> miss (<math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>0</mn><mo>&#8594;</mo><mn>1</mn></mrow></math>), <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">T</mi></math> miss (<math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn><mo>&#8594;</mo><mn>2</mn></mrow></math>), <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">T</mi></math> hit (<math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math>), <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">T</mi></math> hit (<math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math>), <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">N</mi></math> miss (<math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>&#8594;</mo><mn>2</mn></mrow></math>). That is <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> misses.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">X</mi></math>, every later period starts at state <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">TTTT</mi></math> are hits (state <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math>), and <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">N</mi></math> is a miss (<math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>&#8594;</mo><mn>2</mn></mrow></math>). That is <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math> miss per period.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">X</mi></math> total = <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mo>+</mo><mn>19</mn><mo>=</mo><mn>22</mn></mrow></math>.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">Y</mi></math> misses the first <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">T</mi></math> of every period (the previous outcome was <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">N</mi></math>) and misses <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">N</mi></math>. That is <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> per period, so <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">Y</mi></math> total = <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>40</mn></math>.</p>
+<p>Difference = <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>40</mn><mo>&#8722;</mo><mn>22</mn><mo>=</mo><mn>18</mn></mrow></math>.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0,
+            type: "MSQ",
+            text: `<span style="display: inline;"><p>For a given Turing machine M, which of the following problems is/are undecidable?</p></span>`,
+            image: "",
+            options: [
+                `<p>Does M have fewer than 7 states?</p>`,
+                `<p>Is L(M) a regular language?</p>`,
+                `<p>When started on a blank tape, does M ever write a non-blank symbol?</p>`,
+                `<p>Does M halt when started on a blank tape?</p>`
+            ],
+            answer: ["B", "D"],
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <ul>
+<li>(B) is a non-trivial semantic property of L(M), so Rice's theorem makes it undecidable.</li>
+<li>(D) is the halting problem on a fixed input, so it is undecidable.</li>
+<li>(A) is a syntactic check, so it is decidable.</li>
+<li>(C) is decidable. While the tape is all blank, every move depends only on the current state. So simulate <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>|</mo><mi mathvariant="normal">Q</mi><mo>|</mo><mo>+</mo><mn>1</mn></math> steps. If a non-blank symbol is written, answer yes. Otherwise, a state repeats on a blank tape; the machine loops forever with the tape blank, and the answer is no.</li>
+</ul></div>`
+        },
+        {
+            marks: 2,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn><mo>:</mo><mspace width="0.2em"></mspace><mi mathvariant="normal">a</mi><mo>=</mo><mn>5</mn></mrow></math></p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>:</mo><mspace width="0.2em"></mspace><mi mathvariant="normal">b</mi><mo>=</mo><mi mathvariant="normal">a</mi><mo>+</mo><mn>3</mn></mrow></math></p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mo>:</mo><mspace width="0.2em"></mspace><mi mathvariant="normal">c</mi><mo>=</mo><mi mathvariant="normal">b</mi><mo>*</mo><mn>2</mn></mrow></math></p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4</mn><mo>:</mo><mspace width="0.2em"></mspace><mi mathvariant="normal">if</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">c</mi><mo>&gt;</mo><mn>10</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">goto</mi><mspace width="0.2em"></mspace><mn>8</mn></mrow></math></p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mo>:</mo><mspace width="0.2em"></mspace><mi mathvariant="normal">d</mi><mo>=</mo><mi mathvariant="normal">a</mi><mo>+</mo><mi mathvariant="normal">b</mi></mrow></math></p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6</mn><mo>:</mo><mspace width="0.2em"></mspace><mi mathvariant="normal">e</mi><mo>=</mo><mi mathvariant="normal">d</mi><mo>*</mo><mi mathvariant="normal">c</mi></mrow></math></p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>7</mn><mo>:</mo><mspace width="0.2em"></mspace><mi mathvariant="normal">goto</mi><mspace width="0.2em"></mspace><mn>10</mn></mrow></math></p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>8</mn><mo>:</mo><mspace width="0.2em"></mspace><mi mathvariant="normal">d</mi><mo>=</mo><mi mathvariant="normal">a</mi><mo>&minus;</mo><mi mathvariant="normal">b</mi></mrow></math></p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>9</mn><mo>:</mo><mspace width="0.2em"></mspace><mi mathvariant="normal">e</mi><mo>=</mo><mi mathvariant="normal">d</mi><mo>+</mo><mi mathvariant="normal">c</mi></mrow></math></p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>10</mn><mo>:</mo><mspace width="0.2em"></mspace><mi mathvariant="normal">f</mi><mo>=</mo><mi mathvariant="normal">e</mi><mo>+</mo><mi mathvariant="normal">d</mi></mrow></math></p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>11</mn><mo>:</mo><mspace width="0.2em"></mspace><mi mathvariant="normal">if</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">f</mi><mo>&lt;</mo><mn>0</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">goto</mi><mspace width="0.2em"></mspace><mn>2</mn></mrow></math></p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12</mn><mo>:</mo><mspace width="0.2em"></mspace><mi mathvariant="normal">print</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">f</mi></mrow></math></p>
+<p>Let <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">n</mi></math> be the number of basic blocks, and let <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">m</mi></math> be the sum, over all basic blocks, of the number of variables live at block entry. Find <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">n</mi><mo>+</mo><mi mathvariant="normal">m</mi></mrow></math>.</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 17,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>The leaders are <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10</mn></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>12</mn></math>, so <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">n</mi><mo>=</mo><mn>6</mn></mrow></math>. The blocks are <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">B1</mi><mo>=</mo><mo>{</mo><mn>1</mn><mo>}</mo></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">B2</mi><mo>=</mo><mo>{</mo><mn>2</mn><mo>&#8211;</mo><mn>4</mn><mo>}</mo></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">B3</mi><mo>=</mo><mo>{</mo><mn>5</mn><mo>&#8211;</mo><mn>7</mn><mo>}</mo></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">B4</mi><mo>=</mo><mo>{</mo><mn>8</mn><mo>&#8211;</mo><mn>9</mn><mo>}</mo></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">B5</mi><mo>=</mo><mo>{</mo><mn>10</mn><mo>&#8211;</mo><mn>11</mn><mo>}</mo></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">B6</mi><mo>=</mo><mo>{</mo><mn>12</mn><mo>}</mo></mrow></math>.</p>
+<p>Live-in sets, computed backwards:</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">B6</mi></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>{</mo><mi mathvariant="normal">f</mi><mo>}</mo></mrow></math>, so <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math>.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">B5</mi></math>: uses <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">e</mi></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">d</mi></math>, and <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">f</mi></math> is defined before it is used, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">live</mi><mo>&#8722;</mo><mi mathvariant="normal">out</mi><mo>(</mo><mi mathvariant="normal">B5</mi><mo>)</mo><mo>=</mo><mi mathvariant="normal">live</mi><mo>&#8722;</mo><mi mathvariant="normal">in</mi><mo>(</mo><mi mathvariant="normal">B2</mi><mo>)</mo><mo>&#8746;</mo><mi mathvariant="normal">live</mi><mo>&#8722;</mo><mi mathvariant="normal">in</mi><mo>(</mo><mi mathvariant="normal">B6</mi><mo>)</mo></mrow></math>, and <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">live</mi><mo>&#8722;</mo><mi mathvariant="normal">in</mi><mo>(</mo><mi mathvariant="normal">B2</mi><mo>)</mo><mo>=</mo><mo>{</mo><mi mathvariant="normal">a</mi><mo>}</mo></mrow></math>, so <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">a</mi></math> is carried through. Live-in = <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>{</mo><mi mathvariant="normal">a</mi><mo>,</mo><mi mathvariant="normal">d</mi><mo>,</mo><mi mathvariant="normal">e</mi><mo>}</mo></mrow></math>, so <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math>.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">B4</mi></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>{</mo><mi mathvariant="normal">a</mi><mo>,</mo><mi mathvariant="normal">b</mi><mo>,</mo><mi mathvariant="normal">c</mi><mo>}</mo><mo>&#8746;</mo><mo>(</mo><mo>{</mo><mi mathvariant="normal">a</mi><mo>,</mo><mi mathvariant="normal">d</mi><mo>,</mo><mi mathvariant="normal">e</mi><mo>}</mo><mo>&#8722;</mo><mo>{</mo><mi mathvariant="normal">d</mi><mo>,</mo><mi mathvariant="normal">e</mi><mo>}</mo><mo>)</mo><mo>=</mo><mo>{</mo><mi mathvariant="normal">a</mi><mo>,</mo><mi mathvariant="normal">b</mi><mo>,</mo><mi mathvariant="normal">c</mi><mo>}</mo></mrow></math>, so <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math>.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">B3</mi></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>{</mo><mi mathvariant="normal">a</mi><mo>,</mo><mi mathvariant="normal">b</mi><mo>,</mo><mi mathvariant="normal">c</mi><mo>}</mo></mrow></math>, so <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math>.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">B2</mi></math>: live-out = <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>{</mo><mi mathvariant="normal">a</mi><mo>,</mo><mi mathvariant="normal">b</mi><mo>,</mo><mi mathvariant="normal">c</mi><mo>}</mo></mrow></math>, and <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">b</mi></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">c</mi></math> are defined inside, so live-in = <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>{</mo><mi mathvariant="normal">a</mi><mo>}</mo></mrow></math>, so <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math>.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">B1</mi></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">a</mi></math> is defined inside, so live-in = <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>{</mo><mo>}</mo></mrow></math>, so <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0</mn></math>.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">m</mi><mo>=</mo><mn>1</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>1</mn><mo>+</mo><mn>0</mn><mo>=</mo><mn>11</mn></mrow></math>, and <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">n</mi><mo>+</mo><mi mathvariant="normal">m</mi><mo>=</mo><mn>17</mn></mrow></math>.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0,
+            type: "MSQ",
+            text: `<span style="display: inline;"><p style="text-align: justify;">A Unix-like inode has 12 direct, 1 single-indirect, 1 double-indirect and 1 triple-indirect pointer. The block size is 1 KB (1024 B) and a disk block pointer is 4 B. The inode is already in memory, and index blocks are not cached. For which byte offsets does reading that byte require exactly 3 disk block reads?</p></span>`,
+            image: "",
+            options: [
+                `<p>12,288</p>`,
+                `<p>300,000</p>`,
+                `<p>67,000,000</p>`,
+                `<p>67,500,000</p>`
+            ],
+            answer: ["B", "C"],
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>Each index block holds <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>256</mn></math> pointers.</p>
+<p>Direct covers blocks <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0</mn></math> to <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>11</mn></math> (<math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math> read).</p>
+<p>Single covers blocks <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>12</mn></math> to <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>267</mn></math> (<math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> reads).</p>
+<p>Double covers blocks <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>268</mn></math> to <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>65803</mn></math> (<math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> reads).</p>
+<p>Triple covers blocks <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>65804</mn></math> onward (<math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math> reads).</p>
+<p>Block numbers:</p>
+<p>(A) <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12288</mn><mo>/</mo><mn>1024</mn><mo>=</mo><mtext>block </mtext><mn>12</mn></mrow></math>, which is single-indirect, so <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> reads.</p>
+<p>(B) <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>300000</mn><mo>/</mo><mn>1024</mn></mrow></math> gives block <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>292</mn></math>, which is double-indirect, so <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> reads.</p>
+<p>(C) <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>67,000,000</mn><mo>/</mo><mn>1024</mn></mrow></math> gives block <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>65429</mn></math>, which is double-indirect, so <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> reads.</p>
+<p>(D) <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>67,500,000</mn><mo>/</mo><mn>1024</mn></mrow></math> gives block <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>65917</mn></math>, which is triple-indirect, so <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math> reads.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p style="text-align: justify;">A <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi mathvariant="normal">B</mi><mo>+</mo></msup></math> tree indexes <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>5</mn><mo>&times;</mo><msup><mn>10</mn><mn>6</mn></msup></mrow></math> distinct keys. The block size is <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>4096</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">B</mi></mrow></math>, the key is <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>12</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">B</mi></mrow></math>, the record pointer is <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>8</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">B</mi></mrow></math>, and the block pointer is <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">B</mi></mrow></math>. A leaf holds key&ndash;record&ndash;pointer pairs plus one next-leaf block pointer. An internal node holds <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">n</mi></math> block pointers and <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">n</mi><mo>&minus;</mo><mn>1</mn></mrow></math> keys. Let <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">L</mi></math> be the maximum number of keys in a leaf and <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">n</mi></math> the maximum number of children of an internal node. Leaves hold at least <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>&lceil;</mo><mi mathvariant="normal">L</mi><mo>/</mo><mn>2</mn><mo>&rceil;</mo></mrow></math> keys, internal nodes (other than the root) have at least <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>&lceil;</mo><mi mathvariant="normal">n</mi><mo>/</mo><mn>2</mn><mo>&rceil;</mo></mrow></math> children, and the root has at least <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> children. Let <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">a</mi></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">b</mi></math> be the minimum and maximum possible number of levels (root to leaf, inclusive). Find <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">a</mi><mo>&times;</mo><mi mathvariant="normal">b</mi></mrow></math>.</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 12,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>Leaf: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>20</mn><mi mathvariant="normal">L</mi><mo>+</mo><mn>6</mn><mo>&#8804;</mo><mn>4096</mn></mrow></math> gives <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">L</mi><mo>=</mo><mn>204</mn></mrow></math>.</p>
+<p>Internal: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>6</mn><mi mathvariant="normal">n</mi><mo>+</mo><mn>12</mn><mo>(</mo><mi mathvariant="normal">n</mi><mo>&#8722;</mo><mn>1</mn><mo>)</mo><mo>&#8804;</mo><mn>4096</mn></mrow></math> gives <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">n</mi><mo>=</mo><mn>228</mn></mrow></math>.</p>
+<p>Minimum levels: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math> levels hold at most <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>228</mn><mo>&#215;</mo><mn>204</mn><mo>=</mo><mn>46,512</mn></mrow></math> keys, which is too few. <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> levels hold at most <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mn>228</mn><mn>2</mn></msup><mo>&#215;</mo><mn>204</mn><mo>&#8776;</mo><mn>10.6</mn><mi mathvariant="normal">M</mi><mo>&#8805;</mo><mn>5</mn><mi mathvariant="normal">M</mi></mrow></math>. So <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">a</mi><mo>=</mo><mn>3</mn></mrow></math>.</p>
+<p>Minimum fill: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>&#8968;</mo><mn>228</mn><mo>/</mo><mn>2</mn><mo>&#8969;</mo><mo>=</mo><mn>114</mn></mrow></math> children, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>&#8968;</mo><mn>204</mn><mo>/</mo><mn>2</mn><mo>&#8969;</mo><mo>=</mo><mn>102</mn></mrow></math> keys.</p>
+<p>Minimum keys with <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">h</mi></math> levels: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math> levels give <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>&#215;</mo><mn>114</mn><mo>&#215;</mo><mn>102</mn><mo>=</mo><mn>23,256</mn></mrow></math>. <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math> levels give <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>2</mn><mo>&#215;</mo><msup><mn>114</mn><mn>2</mn></msup><mo>&#215;</mo><mn>102</mn><mo>=</mo><mn>2,651,184</mn><mo>&#8804;</mo><mn>5</mn><mi mathvariant="normal">M</mi></mrow></math>. <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math> levels give about <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>302</mn><mi mathvariant="normal">M</mi><mo>&#62;</mo><mn>5</mn><mi mathvariant="normal">M</mi></mrow></math>. So <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">b</mi><mo>=</mo><mn>4</mn></mrow></math>.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">a</mi><mo>&#215;</mo><mi mathvariant="normal">b</mi><mo>=</mo><mn>12</mn></mrow></math>.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p>A <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">TCP</mi></math> sender starts with <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">cwnd</mi><mo>=</mo><mn>1</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">MSS</mi></mrow></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">ssthresh</mi><mo>=</mo><mn>16</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">MSS</mi></mrow></math>. In each round, the sender transmits <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">cwnd</mi></math> segments and all <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">ACKs</mi></math> return before the next round.</p>
+<p>Slow start doubles <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">cwnd</mi></math> each round, capped at <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">ssthresh</mi></math>.</p>
+<p>Once <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">cwnd</mi></math> equals <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">ssthresh</mi></math>, congestion avoidance adds <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mspace width="0.2em"></mspace><mi mathvariant="normal">MSS</mi></math> per round.</p>
+<p>At the end of round <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>9</mn></math>, three duplicate <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">ACKs</mi></math> arrive (<math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">Reno</mi></math>): <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">ssthresh</mi><mo>=</mo><mi mathvariant="normal">cwnd</mi><mo>/</mo><mn>2</mn></mrow></math>, and <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">cwnd</mi></math> in round <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10</mn></math> equals the new <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">ssthresh</mi></math>.</p>
+<p>At the end of round <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>12</mn></math>, a timeout occurs: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">ssthresh</mi><mo>=</mo><mi mathvariant="normal">cwnd</mi><mo>/</mo><mn>2</mn></mrow></math>, and <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">cwnd</mi></math> in round <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>13</mn></math> is <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math>.</p>
+<p>What is the total number of segments sent in rounds <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math> to <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>18</mn></math>?</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 166,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>The <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">cwnd</mi></math> values per round are:</p>
+<p>Rounds <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mo>&#8211;</mo><mn>5</mn></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn><mo>,</mo><mn>2</mn><mo>,</mo><mn>4</mn><mo>,</mo><mn>8</mn><mo>,</mo><mn>16</mn></mrow></math>, sum <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>31</mn></math>.</p>
+<p>Rounds <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn><mo>&#8211;</mo><mn>9</mn></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>17</mn><mo>,</mo><mn>18</mn><mo>,</mo><mn>19</mn><mo>,</mo><mn>20</mn></mrow></math>, sum <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>74</mn></math>.</p>
+<p>At the end of round <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>9</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">ssthresh</mi><mo>=</mo><mn>10</mn></mrow></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">cwnd</mi><mo>=</mo><mn>10</mn></mrow></math>. Rounds <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10</mn><mo>&#8211;</mo><mn>12</mn></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>10</mn><mo>,</mo><mn>11</mn><mo>,</mo><mn>12</mn></mrow></math>, sum <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>33</mn></math>.</p>
+<p>At the end of round <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>12</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">ssthresh</mi><mo>=</mo><mn>6</mn></mrow></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="normal">cwnd</mi><mo>=</mo><mn>1</mn></mrow></math>. Rounds <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>13</mn><mo>&#8211;</mo><mn>18</mn></math>: <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>1</mn><mo>,</mo><mn>2</mn><mo>,</mo><mn>4</mn><mo>,</mo><mn>6</mn></mrow></math> (capped from <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn></math>), <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>7</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn></math>, sum <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>28</mn></math>.</p>
+<p>Total = <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>31</mn><mo>+</mo><mn>74</mn><mo>+</mo><mn>33</mn><mo>+</mo><mn>28</mn><mo>=</mo><mn>166</mn></mrow></math>.</p></div>`
+        }
+    ]
+});
+
+// Extra alias registrations for robust matching
+if (typeof window !== "undefined") {
+    window.testBackendIdMap = window.testBackendIdMap || {};
+    const _safeId_01 = "pw_cs_gate_flt_1___full_length_mock_test_1";
+    window.testBackendIdMap["pw-cs-gate|FLT 1 - Full Length Mock Test 1"] = _safeId_01;
+    window.testBackendIdMap["FLT 1 - Full Length Mock Test 1"] = _safeId_01;
+    window.testBackendIdMap["pw-cs-gate|FLT 01 : Full Syllabus"] = _safeId_01;
+    window.testBackendIdMap["FLT 01 : Full Syllabus"] = _safeId_01;
+    window.testBackendIdMap["FLT 1"] = _safeId_01;
+    window.testBackendIdMap["FLT 01"] = _safeId_01;
+}
+
+registerTest({
+    series: "pw-cs-gate",
+    name: "FLT 2 - Full Length Mock Test 2",
+    date: "December 19, 2026",
+    questions: [
+        {
+            marks: 1,
+            neg: 0.33,
+            type: "MCQ",
+            text: `<span style="display: inline;"><p>The number of ways to partition the set <math xmlns="http://www.w3.org/1998/Math/MathML"><mfenced open="{" close="}"><mrow><mn>1</mn><mo>,</mo><mn>2</mn><mo>,</mo><mn>3</mn><mo>,</mo><mn>4</mn><mo>,</mo><mn>5</mn><mo>,</mo><mn>6</mn></mrow></mfenced></math> into exactly 3 non-empty unlabelled blocks such that elements 1 and 2 lie in different blocks is</p></span>`,
+            image: "",
+            options: [
+                `<p>65</p>`,
+                `<p>75</p>`,
+                `<p>90</p>`,
+                `<p>65</p>`
+            ],
+            answer: "D",
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>Total partitions into 3 blocks = S(6,3) = 90.</p>
+<p>Partitions with 1 and 2 together: merge them into one element, giving <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">S</mi><mo>(</mo><mn>5</mn><mo>,</mo><mn>3</mn><mo>)</mo><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>25</mn><mo>.</mo></math></p>
+<p>Answer = <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>90</mn><mo>&nbsp;</mo><mo>&minus;</mo><mo>&nbsp;</mo><mn>25</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>65</mn><mo>.</mo></math></p></div>`
+        },
+        {
+            marks: 1,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p>A real <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn><mo>&times;</mo><mn>3</mn></math> matrix A has <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>tr</mi><mo>(</mo><mi mathvariant="normal">A</mi><mo>)</mo><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>6</mn><mo>,</mo><mo>&nbsp;</mo><mi>tr</mi><mo>(</mo><msup><mi mathvariant="normal">A</mi><mn>2</mn></msup><mo>)</mo><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>14</mn></math> and det(A) = 6. <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>Find</mi><mo>&nbsp;</mo><mi>tr</mi><mo>(</mo><mi>adj</mi><mo>(</mo><mi mathvariant="normal">A</mi><mo>)</mo><mo>)</mo><mo>.</mo></math></p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 11,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>Let the eigenvalues have <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="normal">e</mi><mn>1</mn></msub><mo>=</mo><mo>&sum;</mo><mi mathvariant="normal">&lambda;</mi><mo>=</mo><mn>6</mn></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="normal">e</mi><mn>2</mn></msub><mo>=</mo><mo>&sum;</mo><msub><mi mathvariant="normal">&lambda;</mi><mi mathvariant="normal">i</mi></msub><msub><mi mathvariant="normal">&lambda;</mi><mi mathvariant="normal">j</mi></msub></math>.</p>
+<p>Since <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&sum;</mo><msup><mi mathvariant="normal">&lambda;</mi><mn>2</mn></msup><mo>=</mo><msup><msub><mi mathvariant="normal">e</mi><mn>1</mn></msub><mn>2</mn></msup><mo>-</mo><mn>2</mn><msub><mi mathvariant="normal">e</mi><mn>2</mn></msub></math>, we get <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>14</mn><mo>=</mo><mn>36</mn><mo>-</mo><mn>2</mn><msub><mi mathvariant="normal">e</mi><mn>2</mn></msub></math>, so <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="normal">e</mi><mn>2</mn></msub><mo>=</mo><mn>11</mn></math>.</p>
+<p>For a <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn><mo>&times;</mo><mn>3</mn></math> matrix, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">tr</mi><mo>(</mo><mi mathvariant="normal">adj</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">A</mi><mo>)</mo><mo>=</mo><msub><mi mathvariant="normal">e</mi><mn>2</mn></msub><mo>=</mo><mn mathvariant="bold">11</mn></math>.</p>
+<p>The eigenvalues are <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn></math>, which is consistent with <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">det</mi><mo>=</mo><mn>6</mn></math>.</p></div>`
+        },
+        {
+            marks: 1,
+            neg: 0.33,
+            type: "MCQ",
+            text: `<span style="display: inline;"><p>A 5-bit Johnson counter (Q0 Q1 Q2 Q3 Q4) shifts Q0<math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&rarr;</mo></math>Q1<math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&rarr;</mo></math>&hellip;<math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&rarr;</mo></math>Q4 on every clock, with Q0 <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&larr;</mo></math> Q4&prime;. It starts at 00000. The state (Q0Q1Q2Q3Q4) after 2027 clock pulses is</p></span>`,
+            image: "",
+            options: [
+                `<p>01111</p>`,
+                `<p>11100&nbsp;</p>`,
+                `<p>00111&nbsp;</p>`,
+                `<p>11000</p>`
+            ],
+            answer: "C",
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>A 5-bit Johnson counter has period 10, and 2027 mod 10 = 7. The sequence is 00000<math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&nbsp;</mo><mo>&rarr;</mo><mo>&nbsp;</mo></math>10000 <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&rarr;</mo></math> 11000 <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&rarr;</mo></math> 11100 <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&rarr;</mo></math> 11110 <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&rarr;</mo></math> 11111 <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&rarr;</mo></math> 01111 <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&rarr;</mo></math> <strong>00111</strong>.</p></div>`
+        },
+        {
+            marks: 1,
+            neg: 0,
+            type: "MSQ",
+            text: `<span style="display: inline;"><p>An 8-bit two's complement adder computes <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0</mn><mi mathvariant="normal">x</mi><mn>9</mn><mi mathvariant="normal">C</mi><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>0</mn><mi>xB</mi><mn>7</mn></math>. Which of the following is/are correct?</p></span>`,
+            image: "",
+            options: [
+                `<p>The 8-bit result is 0x53</p>`,
+                `<p>The carry-out of the MSB is 0</p>`,
+                `<p>The overflow flag V = 1</p>`,
+                `<p>The sign flag N = 1</p>`
+            ],
+            answer: ["A", "C"],
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0</mn><mi mathvariant="normal">x</mi><mn>9</mn><mi mathvariant="normal">C</mi><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>0</mn><mi>xB</mi><mn>7</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>0</mn><mi mathvariant="normal">x</mi><mn>153</mn></math>, so the 8-bit result is <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0</mn><mi mathvariant="normal">x</mi><mn>53</mn></math> and the carry-out is 1, which makes B false. Both operands are negative <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mo>&minus;</mo><mn>100</mn><mo>&nbsp;</mo><mi>and</mi><mo>&nbsp;</mo><mo>&minus;</mo><mn>73</mn><mo>)</mo></math>, and the result <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0</mn><mi mathvariant="normal">x</mi><mn>53</mn></math> is positive, so V = 1. N = 0 because bit<math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&nbsp;</mo><mn>7</mn><mo>&nbsp;</mo><mi>of</mi><mo>&nbsp;</mo><mn>0</mn><mi mathvariant="normal">x</mi><mn>53</mn><mo>&nbsp;</mo></math> is 0, which makes D false.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p>A 64 KB, 4-way set-associative, write-back cache uses 64-byte blocks and a 32-bit physical address. Each line stores a tag, one valid bit and one dirty bit. Each set additionally stores the minimum number of bits needed to encode a full true-LRU ordering of its 4 lines. Find the total number of metadata bits (tag + valid + dirty + LRU) in the cache.</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 21760,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>Sets<math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&#160;</mo><mo>=</mo><mo>&#160;</mo><mn>65536</mn><mo>/</mo><mo>(</mo><mn>4</mn><mo>&#183;</mo><mn>64</mn><mo>)</mo><mo>&#160;</mo><mo>=</mo><mo>&#160;</mo><mn>256</mn></math>, so the index is 8 bits and the offset is 6 bits, leaving a tag of<math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&#160;</mo><mn>32</mn><mo>&#160;</mo><mo>&#8722;</mo><mo>&#160;</mo><mn>14</mn><mo>&#160;</mo><mo>=</mo><mo>&#160;</mo><mn>18</mn><mo>&#160;</mo></math> bits. Per line: <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>18</mn><mo>&#160;</mo><mo>+</mo><mo>&#160;</mo><mn>1</mn><mo>&#160;</mo><mo>+</mo><mo>&#160;</mo><mn>1</mn><mo>&#160;</mo><mo>=</mo><mo>&#160;</mo><mn>20</mn><mo>&#160;</mo><mi>bits</mi><mo>,</mo></math> and there are 1024 lines, giving 20480 bits. <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>LRU</mi><mo>:</mo><mo>&#160;</mo><mn>4</mn><mo>!</mo><mo>&#160;</mo><mo>=</mo><mo>&#160;</mo><mn>24</mn></math> orderings need<math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&#160;</mo><mo>&#8968;</mo><msub><mi>log</mi><mn>2</mn></msub><mn>24</mn><mo>&#8969;</mo><mo>&#160;</mo><mo>=</mo><mo>&#160;</mo><mn>5</mn><mo>&#160;</mo></math>bits per set, so <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>256</mn><mo>&#160;</mo><mo>&#215;</mo><mo>&#160;</mo><mn>5</mn><mo>&#160;</mo><mo>=</mo><mo>&#160;</mo><mn>1280</mn></math> bits. Total = 20480 + 1280 = <strong>21760</strong>.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0.66,
+            type: "MCQ",
+            text: `<span style="display: inline;"><p>A 5-stage pipeline has a branch frequency of 20% (60% of them taken) and a load frequency of 30%. Initially, it does no prediction and always fetches sequentially, so a taken branch costs 2 stall cycles. 50% of loads cause a 1-cycle load-use stall. The branch scheme is then replaced with a predict-taken scheme with 80% accuracy, where a misprediction costs 2 cycles and a correct prediction costs 0. Assume the same clock and independent stalls. The speedup of the new design over the old is approximately</p></span>`,
+            image: "",
+            options: [
+                `<p>1.13&nbsp;</p>`,
+                `<p>1.08&nbsp;</p>`,
+                `<p>1.21&nbsp;</p>`,
+                `<p>1.30</p>`
+            ],
+            answer: "A",
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>Old CPI = <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>0</mn><mo>.</mo><mn>2</mn><mo>&middot;</mo><mn>0</mn><mo>.</mo><mn>6</mn><mo>&middot;</mo><mn>2</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>0</mn><mo>.</mo><mn>3</mn><mo>&middot;</mo><mn>0</mn><mo>.</mo><mn>5</mn><mo>&middot;</mo><mn>1</mn></math> = 1.39.</p>
+<p>New CPI = <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>0</mn><mo>.</mo><mn>2</mn><mo>&middot;</mo><mn>0</mn><mo>.</mo><mn>2</mn><mo>&middot;</mo><mn>2</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>0</mn><mo>.</mo><mn>15</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>1</mn><mo>.</mo><mn>23</mn></math>.</p>
+<p>Speedup = <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mo>.</mo><mn>39</mn><mo>/</mo><mn>1</mn><mo>.</mo><mn>23</mn><mo>&nbsp;</mo><mo>&asymp;</mo><mo>&nbsp;</mo><mn>1</mn><mo>.</mo><mn>13</mn><mo>.</mo></math></p></div>`
+        },
+        {
+            marks: 1,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p>The number of distinct binary search trees on keys <math xmlns="http://www.w3.org/1998/Math/MathML"><mfenced open="{" close="}"><mrow><mn>1</mn><mo>,</mo><mn>2</mn><mo>,</mo><mn>3</mn><mo>,</mo><mn>4</mn><mo>,</mo><mn>5</mn></mrow></mfenced></math> whose height (edges on the longest root-to-leaf path) is exactly 3 is ______.</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 20,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>Let f_h(n) be the number of BSTs on n nodes with at most h levels. Then<math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&nbsp;</mo><msub><mi mathvariant="normal">f</mi><mn>3</mn></msub><mo>(</mo><mn>5</mn><mo>)</mo><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>6</mn><mo>&nbsp;</mo></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="normal">f</mi><mn>4</mn></msub><mo>(</mo><mn>5</mn><mo>)</mo><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>26</mn></math>.</p>
+<p>Exactly 4 levels (height 3) = <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="normal">f</mi><mn>4</mn></msub><mo>(</mo><mn>5</mn><mo>)</mo><mo>&nbsp;</mo><mo>&minus;</mo><mo>&nbsp;</mo><msub><mi mathvariant="normal">f</mi><mn>3</mn></msub><mo>(</mo><mn>5</mn><mo>)</mo><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>26</mn><mo>&nbsp;</mo><mo>&minus;</mo><mo>&nbsp;</mo><mn>6</mn></math> = <strong>20</strong>.&nbsp;</p></div>`
+        },
+        {
+            marks: 1,
+            neg: 0,
+            type: "MSQ",
+            text: `<span style="display: inline;"><p>Let H be a binary min-heap with n distinct keys stored in a 1-indexed array. Which of the following is/are always true?</p></span>`,
+            image: "",
+            options: [
+                `<p>The largest key is stored at an index in<math xmlns="http://www.w3.org/1998/Math/MathML"><mfenced open="{" close="}"><mrow><mo>&lfloor;</mo><mi mathvariant="normal">n</mi><mo>/</mo><mn>2</mn><mo>&rfloor;</mo><mo>+</mo><mn>1</mn><mo>,</mo><mo>&hellip;</mo><mo>,</mo><mi mathvariant="normal">n</mi></mrow></mfenced></math></p>`,
+                `<p>The second largest key is stored at a leaf</p>`,
+                `<p>The third smallest key <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mi mathvariant="normal">n</mi><mo>&nbsp;</mo><mo>&ge;</mo><mo>&nbsp;</mo><mn>3</mn><mo>)</mo></math> is stored at an index <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&le;</mo><mo>&nbsp;</mo><mn>7</mn></math></p>`,
+                `<p>The second smallest key is stored at index 2 or 3</p>`
+            ],
+            answer: ["A", "C", "D"],
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>A: the maximum cannot have a child, so it must be a leaf. B is false: take the heap <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>[</mo><mn>1</mn><mo>,</mo><mo>&nbsp;</mo><mn>3</mn><mo>,</mo><mo>&nbsp;</mo><mn>2</mn><mo>,</mo><mo>&nbsp;</mo><mn>4</mn><mo>]</mo></math>, where 3 is the second largest and is internal. C: the k-th smallest has at most k&minus;1 smaller ancestors, so the third smallest has depth <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&le;</mo><mo>&nbsp;</mo><mn>2</mn></math> and index <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&le;</mo></math> 7. D: the second smallest must be a child of the root.</p></div>`
+        },
+        {
+            marks: 1,
+            neg: 0.33,
+            type: "MCQ",
+            text: `<span style="display: inline;"><p>The solution of <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">T</mi><mo>(</mo><mi mathvariant="normal">n</mi><mo>)</mo><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>2</mn><mi mathvariant="normal">T</mi><mo>(</mo><mi mathvariant="normal">n</mi><mo>/</mo><mn>2</mn><mo>)</mo><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mi mathvariant="normal">n</mi><mo>/</mo><mi>log</mi><mo>&nbsp;</mo><mi mathvariant="normal">n</mi></math>, with <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">T</mi><mo>(</mo><mn>1</mn><mo>)</mo><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>1</mn></math>, is&nbsp;</p></span>`,
+            image: "",
+            options: [
+                `<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">&Theta;</mi><mo>(</mo><mi mathvariant="normal">n</mi><mo>&nbsp;</mo><mi>log</mi><mo>&nbsp;</mo><mi mathvariant="normal">n</mi><mo>)</mo><mo>&nbsp;</mo></math></p>`,
+                `<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">&Theta;</mi><mo>(</mo><mi mathvariant="normal">n</mi><mo>&nbsp;</mo><mi>log</mi><mo>&nbsp;</mo><mi>log</mi><mo>&nbsp;</mo><mi mathvariant="normal">n</mi><mo>)</mo></math></p>`,
+                `<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">&Theta;</mi><mo>(</mo><mi mathvariant="normal">n</mi><mo>)</mo></math></p>`,
+                `<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">&Theta;</mi><mo>(</mo><mi mathvariant="normal">n</mi><mo>&nbsp;</mo><mi>log</mi><mo>&nbsp;</mo><mi mathvariant="normal">n</mi><mo>&nbsp;</mo><mo>/</mo><mo>&nbsp;</mo><mi>log</mi><mo>&nbsp;</mo><mi>log</mi><mo>&nbsp;</mo><mi mathvariant="normal">n</mi><mo>)</mo></math></p>`
+            ],
+            answer: "B",
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>The Master theorem does not apply here. Level i costs <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>2</mn><mi mathvariant="normal">i</mi></msup><mo>&nbsp;</mo><mo>&middot;</mo><mo>&nbsp;</mo><mo>(</mo><mi mathvariant="normal">n</mi><mo>/</mo><msup><mn>2</mn><mi mathvariant="normal">i</mi></msup><mo>)</mo><mo>/</mo><mi>log</mi><mo>(</mo><mi mathvariant="normal">n</mi><mo>/</mo><msup><mn>2</mn><mi mathvariant="normal">i</mi></msup><mo>)</mo><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mi mathvariant="normal">n</mi><mo>/</mo><mo>(</mo><mi>log</mi><mo>&nbsp;</mo><mi mathvariant="normal">n</mi><mo>&nbsp;</mo><mo>&minus;</mo><mo>&nbsp;</mo><mi mathvariant="normal">i</mi><mo>)</mo></math>. Summing over levels gives <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">n</mi><mo>&middot;</mo><mi mathvariant="normal">H</mi><mo>(</mo><mi>log</mi><mo>&nbsp;</mo><mi mathvariant="normal">n</mi><mo>)</mo><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo></math><math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">&Theta;</mi><mo>(</mo><mi mathvariant="normal">n</mi><mo>&nbsp;</mo><mi>log</mi><mo>&nbsp;</mo><mi>log</mi><mo>&nbsp;</mo><mi mathvariant="normal">n</mi><mo>)</mo></math>. The leaves add only <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">&Theta;</mi><mo>(</mo><mi mathvariant="normal">n</mi><mo>)</mo></math>.</p></div>`
+        },
+        {
+            marks: 1,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p>Symbols with frequencies 1, 1, 2, 3, 5, 8, 13, 21 are encoded with an optimal Huffman code. The total weighted external path length <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&nbsp;</mo><mi mathvariant="normal">&Sigma;</mi><mo>&nbsp;</mo><msub><mi mathvariant="normal">f</mi><mi mathvariant="normal">i</mi></msub><mo>&middot;</mo><msub><mi mathvariant="normal">d</mi><mi mathvariant="normal">i</mi></msub><mo>&nbsp;</mo></math>is ______.</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 132,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>The merge costs are 2, 4, 7, 12, 20, 33, 54, which sum to <strong>132</strong>. Check by depths: 21&middot;1 + 13&middot;2 + 8&middot;3 + 5&middot;4 + 3&middot;5 + 2&middot;6 + 1&middot;7 + 1&middot;7 = 132. Tie-breaking does not change the total.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p>Let <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&nbsp;</mo><mi mathvariant="normal">L</mi><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mo>{</mo><mo>&nbsp;</mo><mi mathvariant="normal">w</mi><mo>&nbsp;</mo><mo>&isin;</mo><mo>&nbsp;</mo><mo>{</mo><mi mathvariant="normal">a</mi><mo>,</mo><mi mathvariant="normal">b</mi><mo>}</mo><mo>*</mo><mo>&nbsp;</mo><mo>:</mo><mo>&nbsp;</mo><mo>#</mo><mi mathvariant="normal">a</mi><mo>(</mo><mi mathvariant="normal">w</mi><mo>)</mo><mo>&nbsp;</mo><mo>&equiv;</mo><mo>&nbsp;</mo></math><math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&nbsp;</mo><mn>0</mn><mo>&nbsp;</mo><mo>(</mo><mi>mod</mi><mo>&nbsp;</mo><mn>4</mn><mo>)</mo><mo>&nbsp;</mo></math>or <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>#</mo><mi mathvariant="normal">b</mi><mo>(</mo><mi mathvariant="normal">w</mi><mo>)</mo><mo>&nbsp;</mo><mo>&equiv;</mo><mo>&nbsp;</mo><mn>0</mn><mo>&nbsp;</mo><mo>(</mo><mi>mod</mi><mo>&nbsp;</mo><mn>6</mn><mo>)</mo><mo>&nbsp;</mo><mo>}</mo><mo>.</mo></math> The number of final states in the minimal DFA for L is ______.</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 9,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>The minimal DFA has <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn><mo>&nbsp;</mo><mo>&times;</mo><mo>&nbsp;</mo><mn>6</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>24</mn></math> states (i, j) with<math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&nbsp;</mo><mi mathvariant="normal">i</mi><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mo>#</mo><mi mathvariant="normal">a</mi><mo>&nbsp;</mo><mi>mod</mi><mo>&nbsp;</mo></math> 4 and <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">j</mi><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mo>#</mo><mi mathvariant="normal">b</mi><mo>&nbsp;</mo><mi>mod</mi><mo>&nbsp;</mo><mn>6</mn></math>. All are reachable and pairwise distinguishable. Final states are those with <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">i</mi><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>0</mn><mo>&nbsp;</mo><mi>or</mi><mo>&nbsp;</mo><mi mathvariant="normal">j</mi><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>0</mn></math>, which gives <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>4</mn><mo>&nbsp;</mo><mo>&minus;</mo><mo>&nbsp;</mo><mn>1</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>9</mn></math>.</p></div>`
+        },
+        {
+            marks: 1,
+            neg: 0,
+            type: "MSQ",
+            text: `<span style="display: inline;"><p>Which of the following statements is/are TRUE?</p></span>`,
+            image: "",
+            options: [
+                `<p>The intersection of two DCFLs is always a DCFL</p>`,
+                `<p>The complement of<math xmlns="http://www.w3.org/1998/Math/MathML"><mfenced open="{" close="}"><mrow><mi mathvariant="normal">a</mi><mo>ⁿ</mo><mi mathvariant="normal">b</mi><mo>ⁿ</mo><mi mathvariant="normal">c</mi><mo>ⁿ</mo><mo>|</mo><mi mathvariant="normal">n</mi><mo>&ge;</mo><mn>0</mn></mrow></mfenced></math> is context-free</p>`,
+                `<p>For regular R and CFL M, R &minus; M is always context-free</p>`,
+                `<p>For regular R and CFL M, M &minus; R is always context-free</p>`
+            ],
+            answer: ["B", "D"],
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>&nbsp;A is false: <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>{</mo><msup><mi mathvariant="normal">a</mi><mi mathvariant="normal">n</mi></msup><msup><mi mathvariant="normal">b</mi><mi mathvariant="normal">n</mi></msup><msup><mi mathvariant="normal">c</mi><mi mathvariant="normal">m</mi></msup><mo>}</mo><mo>&cap;</mo><mo>{</mo><msup><mi mathvariant="normal">a</mi><mi mathvariant="normal">m</mi></msup><msup><mi mathvariant="normal">b</mi><mi mathvariant="normal">n</mi></msup><msup><mi mathvariant="normal">c</mi><mi mathvariant="normal">n</mi></msup><mo>}</mo><mo>=</mo><mo>{</mo><msup><mi mathvariant="normal">a</mi><mi mathvariant="normal">n</mi></msup><msup><mi mathvariant="normal">b</mi><mi mathvariant="normal">n</mi></msup><msup><mi mathvariant="normal">c</mi><mi mathvariant="normal">n</mi></msup><mo>}</mo></math>, which is not a CFL.</p>
+<p>B is true: the complement is the union of (not in <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">a</mi><mi mathvariant="normal">b</mi><mi mathvariant="normal">c</mi></math>), (<math xmlns="http://www.w3.org/1998/Math/MathML"><mo>#</mo><mi mathvariant="normal">a</mi><mo>&ne;</mo><mo>#</mo><mi mathvariant="normal">b</mi></math>) and (<math xmlns="http://www.w3.org/1998/Math/MathML"><mo>#</mo><mi mathvariant="normal">b</mi><mo>&ne;</mo><mo>#</mo><mi mathvariant="normal">c</mi></math>), and each of these is a CFL.</p>
+<p>C is false: with <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">M</mi><mo>=</mo></math> complement of <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>{</mo><msup><mi mathvariant="normal">a</mi><mi mathvariant="normal">n</mi></msup><msup><mi mathvariant="normal">b</mi><mi mathvariant="normal">n</mi></msup><msup><mi mathvariant="normal">c</mi><mi mathvariant="normal">n</mi></msup><mo>}</mo></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">&Sigma;</mi><mo>-</mo><mi mathvariant="normal">M</mi><mo>=</mo><mo>{</mo><msup><mi mathvariant="normal">a</mi><mi mathvariant="normal">n</mi></msup><msup><mi mathvariant="normal">b</mi><mi mathvariant="normal">n</mi></msup><msup><mi mathvariant="normal">c</mi><mi mathvariant="normal">n</mi></msup><mo>}</mo></math>.</p>
+<p>D is true: <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">M</mi><mo>-</mo><mi mathvariant="normal">R</mi><mo>=</mo><mi mathvariant="normal">M</mi><mo>&cap;</mo><msup><mi mathvariant="normal">R</mi><mi mathvariant="normal">c</mi></msup></math>, and CFLs are closed under intersection with a regular language.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0.66,
+            type: "MCQ",
+            text: `<span style="display: inline;"><p>Consider the grammar: <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">S</mi><mo>&rarr;</mo><mi mathvariant="normal">x</mi><mo>&nbsp;</mo><mi mathvariant="normal">A</mi><mo>&nbsp;</mo><mi mathvariant="normal">y</mi><mo>&nbsp;</mo><mo>|</mo><mo>&nbsp;</mo><mi mathvariant="normal">z</mi><mo>&nbsp;</mo><mi mathvariant="normal">A</mi><mo>&nbsp;</mo><mi mathvariant="normal">w</mi><mo>&nbsp;</mo><mo>|</mo><mo>&nbsp;</mo><mi mathvariant="normal">x</mi><mo>&nbsp;</mo><mi mathvariant="normal">B</mi><mo>&nbsp;</mo><mi mathvariant="normal">w</mi><mo>&nbsp;</mo><mo>|</mo></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">z</mi><mo>&nbsp;</mo><mi mathvariant="normal">B</mi><mo>&nbsp;</mo><mi mathvariant="normal">y</mi><mo>;</mo><mo>&nbsp;</mo><mi mathvariant="normal">A</mi><mo>&nbsp;</mo><mo>&rarr;</mo><mo>&nbsp;</mo><mi mathvariant="normal">p</mi><mo>;</mo><mo>&nbsp;</mo><mi mathvariant="normal">B</mi><mo>&rarr;</mo><mi mathvariant="normal">p</mi><mo>.</mo></math> The grammar is</p></span>`,
+            image: "",
+            options: [
+                `<p>SLR(1)</p>`,
+                `<p>LALR(1) but not LR(1)</p>`,
+                `<p>not LR(1)</p>`,
+                `<p>LR(1) but not LALR(1)</p>`
+            ],
+            answer: "D",
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>After <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>"</mo><mi mathvariant="normal">x</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">p</mi><mo>"</mo></math> the items are <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>{</mo><mi mathvariant="normal">A</mi><mo>&rarr;</mo><mi mathvariant="normal">p</mi><mo>.</mo><mo>,</mo><mspace width="0.2em"></mspace><mi mathvariant="normal">y</mi><mo>;</mo><mspace width="0.2em"></mspace><mi mathvariant="normal">B</mi><mo>&rarr;</mo><mi mathvariant="normal">p</mi><mo>.</mo><mo>,</mo><mspace width="0.2em"></mspace><mi mathvariant="normal">w</mi><mo>}</mo></math>.</p>
+<p>After <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>"</mo><mi mathvariant="normal">z</mi><mspace width="0.2em"></mspace><mi mathvariant="normal">p</mi><mo>"</mo></math>, they are <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>{</mo><mi mathvariant="normal">A</mi><mo>&rarr;</mo><mi mathvariant="normal">p</mi><mo>.</mo><mo>,</mo><mspace width="0.2em"></mspace><mi mathvariant="normal">w</mi><mo>;</mo><mspace width="0.2em"></mspace><mi mathvariant="normal">B</mi><mo>&rarr;</mo><mi mathvariant="normal">p</mi><mo>.</mo><mo>,</mo><mspace width="0.2em"></mspace><mi mathvariant="normal">y</mi><mo>}</mo></math>.</p>
+<p>These are distinct <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">LR</mi><mo>(</mo><mn>1</mn><mo>)</mo></math> states with no conflict, so the grammar is <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">LR</mi><mo>(</mo><mn>1</mn><mo>)</mo></math>.</p>
+<p>Merging states with the same core in <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">LALR</mi></math> gives <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>{</mo><mi mathvariant="normal">A</mi><mo>&rarr;</mo><mi mathvariant="normal">p</mi><mo>.</mo><mo>,</mo><mspace width="0.2em"></mspace><mo>{</mo><mi mathvariant="normal">y</mi><mo>,</mo><mi mathvariant="normal">w</mi><mo>}</mo><mo>;</mo><mspace width="0.2em"></mspace><mi mathvariant="normal">B</mi><mo>&rarr;</mo><mi mathvariant="normal">p</mi><mo>.</mo><mo>,</mo><mspace width="0.2em"></mspace><mo>{</mo><mi mathvariant="normal">w</mi><mo>,</mo><mi mathvariant="normal">y</mi><mo>}</mo><mo>}</mo></math>, which is a reduce&ndash;reduce conflict.</p>
+<p>So it is not <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">LALR</mi><mo>(</mo><mn>1</mn><mo>)</mo></math>, and therefore not <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">SLR</mi><mo>(</mo><mn>1</mn><mo>)</mo></math> either.</p></div>`
+        },
+        {
+            marks: 1,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p>For the grammar <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">S</mi><mo>&#8594;</mo><mi>ABC</mi><mo>;</mo><mo>&#160;</mo><mi mathvariant="normal">A</mi><mo>&#160;</mo><mo>&#8594;</mo><mo>&#160;</mo><mi>aA</mi><mo>&#160;</mo><mo>|</mo></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">&#949;</mi><mo>;</mo><mi mathvariant="normal">B</mi><mo>&#8594;</mo><mi>bB</mi><mo>&#160;</mo><mo>|</mo><mo>&#160;</mo><mi mathvariant="normal">&#949;</mi><mo>;</mo><mo>&#160;</mo><mi mathvariant="normal">C</mi><mo>&#8594;</mo><mi>cC</mi><mo>&#160;</mo><mo>|</mo><mo>&#160;</mo><mi mathvariant="normal">d</mi></math>, the number of non-empty entries in the LL(1) parsing table is ______.</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 13,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>FIRST(ABC) = <math xmlns="http://www.w3.org/1998/Math/MathML"><mfenced open="{" close="}"><mrow><mi mathvariant="normal">a</mi><mo>,</mo><mi mathvariant="normal">b</mi><mo>,</mo><mi mathvariant="normal">c</mi><mo>,</mo><mi mathvariant="normal">d</mi></mrow></mfenced></math>, giving 4 entries. FOLLOW(A) = <math xmlns="http://www.w3.org/1998/Math/MathML"><mfenced open="{" close="}"><mrow><mi mathvariant="normal">b</mi><mo>,</mo><mi mathvariant="normal">c</mi><mo>,</mo><mi mathvariant="normal">d</mi></mrow></mfenced></math>and FOLLOW(B) =<math xmlns="http://www.w3.org/1998/Math/MathML"><mfenced open="{" close="}"><mrow><mi mathvariant="normal">c</mi><mo>,</mo><mi mathvariant="normal">d</mi></mrow></mfenced></math>. Entries per rule: <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">A</mi><mo>&rarr;</mo><mi>aA</mi><mo>&nbsp;</mo><mn>1</mn><mo>,</mo><mo>&nbsp;</mo><mi mathvariant="normal">A</mi><mo>&rarr;</mo><mi mathvariant="normal">&epsilon;</mi><mo>&nbsp;</mo><mn>3</mn><mo>,</mo></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">B</mi><mo>&rarr;</mo><mi>bB</mi><mo>&nbsp;</mo><mn>1</mn><mo>,</mo><mo>&nbsp;</mo><mi mathvariant="normal">B</mi><mo>&rarr;</mo><mi mathvariant="normal">&epsilon;</mi><mo>&nbsp;</mo><mn>2</mn><mo>,</mo></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&nbsp;</mo><mi mathvariant="normal">C</mi><mo>&rarr;</mo><mi>cC</mi><mo>&nbsp;</mo><mn>1</mn><mo>,</mo><mo>&nbsp;</mo><mi mathvariant="normal">C</mi><mo>&rarr;</mo><mi mathvariant="normal">d</mi><mo>&nbsp;</mo><mn>1</mn><mo>.</mo><mo>&nbsp;</mo></math>Total = 4+1+3+1+2+1+1 = <strong>13</strong>, with no conflicts.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p>A system uses 48-bit virtual addresses, 4 KB pages and 8-byte PTEs. The multi-level page table is designed so that every table occupies exactly one page. The TLB lookup takes 10 ns and is always performed first. Memory access takes 100 ns, and the TLB hit ratio is 90%. There are no page faults and no page-walk caches. The effective access time (in ns) is ______.</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 150,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>Offset = 12 bits, leaving 36 bits for page numbers. A page holds <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4096</mn><mo>/</mo><mn>8</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>512</mn></math> PTEs, so 9 bits per level, which gives 4 levels. Hit: <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&nbsp;</mo><mn>10</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>100</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>110</mn><mo>&nbsp;</mo><mi>ns</mi><mo>.</mo><mo>&nbsp;</mo></math>Miss:<math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&nbsp;</mo><mn>10</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>4</mn><mo>&middot;</mo><mn>100</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>100</mn><mo>&nbsp;</mo></math> = 510 ns. EAT =<math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&nbsp;</mo><mn>0</mn><mo>.</mo><mn>9</mn><mo>&middot;</mo><mn>110</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>0</mn><mo>.</mo><mn>1</mn><mo>&middot;</mo><mn>510</mn><mo>&nbsp;</mo></math>= <strong>150 ns</strong>.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0,
+            type: "MSQ",
+            text: `<span style="display: inline;"><p>A system has 12 units of a single resource type. Banker's algorithm state:</p>
+<table data-path-to-node="0">
+<thead>
+<tr>
+<td style="text-align: center;"><strong>Process</strong></td>
+<td style="text-align: center;"><strong>Allocated</strong></td>
+<td style="text-align: center;"><strong>Max</strong></td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><span data-path-to-node="0,1,0,0">P1</span></td>
+<td style="text-align: center;"><span data-path-to-node="0,1,1,0">4</span></td>
+<td style="text-align: center;"><span data-path-to-node="0,1,2,0">8</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span data-path-to-node="0,2,0,0">P2</span></td>
+<td style="text-align: center;"><span data-path-to-node="0,2,1,0">2</span></td>
+<td style="text-align: center;"><span data-path-to-node="0,2,2,0">4</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span data-path-to-node="0,3,0,0">P3</span></td>
+<td style="text-align: center;"><span data-path-to-node="0,3,1,0">2</span></td>
+<td style="text-align: center;"><span data-path-to-node="0,3,2,0">9</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span data-path-to-node="0,4,0,0">P4</span></td>
+<td style="text-align: center;"><span data-path-to-node="0,4,1,0">1</span></td>
+<td style="text-align: center;"><span data-path-to-node="0,4,2,0">6</span></td>
+</tr>
+</tbody>
+</table>
+<p>Available = 3. Which of the following is/are correct?</p></span>`,
+            image: "",
+            options: [
+                `<p>P3's request for 2 units can be granted immediately without risking an unsafe state</p>`,
+                `<p>In every safe sequence, P2 must be first</p>`,
+                `<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mo>⟨</mo><mi mathvariant="normal">P</mi><mn>2</mn><mo>,</mo><mo>&nbsp;</mo><mi mathvariant="normal">P</mi><mn>4</mn><mo>,</mo><mo>&nbsp;</mo><mi mathvariant="normal">P</mi><mn>1</mn><mo>,</mo><mo>&nbsp;</mo><mi mathvariant="normal">P</mi><mn>3</mn><mo>⟩</mo></math> is a safe sequence</p>`,
+                `<p>P1's request for 1 unit can be granted immediately</p>`
+            ],
+            answer: ["B", "C", "D"],
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>Needs are P1 4, P2 2, P3 7, P4 5, and available is 3, so only P2 can start, which makes B true. Following <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&nbsp;</mo><mo>⟨</mo><mi mathvariant="normal">P</mi><mn>2</mn><mo>,</mo><mo>&nbsp;</mo><mi mathvariant="normal">P</mi><mn>4</mn><mo>,</mo><mo>&nbsp;</mo><mi mathvariant="normal">P</mi><mn>1</mn><mo>,</mo><mo>&nbsp;</mo><mi mathvariant="normal">P</mi><mn>3</mn><mo>⟩</mo><mo>:</mo><mo>&nbsp;</mo></math>work 3 <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&rarr;</mo></math> 5 <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&rarr;</mo></math> 6 <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&rarr;</mo></math> 10, and P3 needs <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>7</mn><mo>&nbsp;</mo><mo>&le;</mo><mo>&nbsp;</mo><mn>10</mn></math>, so C is true. A: after granting, available = 1 and every need is above 1, so the state is unsafe, and A is false. D: after granting, available = 2 and P1's need is 3. P2 runs (work 4), P1 runs (work 9), then P4 and P3, so the state is safe, and D is true.</p></div>`
+        },
+        {
+            marks: 1,
+            neg: 0.33,
+            type: "MCQ",
+            text: `<span style="display: inline;"><p>Relation R(A, B, C, D) has FDs: <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&nbsp;</mo><mi>AB</mi><mo>&rarr;</mo><mi mathvariant="normal">C</mi><mo>,</mo><mo>&nbsp;</mo><mi mathvariant="normal">C</mi><mo>&rarr;</mo><mi mathvariant="normal">D</mi><mo>,</mo><mo>&nbsp;</mo><mi mathvariant="normal">D</mi><mo>&rarr;</mo><mi mathvariant="normal">A</mi><mo>.</mo><mo>&nbsp;</mo></math>The number of candidate keys and the highest normal form of R are</p></span>`,
+            image: "",
+            options: [
+                `<p>3 keys, BCNF</p>`,
+                `<p>2 keys, 3NF</p>`,
+                `<p>3 keys, 3NF but not BCNF</p>`,
+                `<p>3 keys, only 2NF</p>`
+            ],
+            answer: "C",
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>B never appears on the right-hand side, so every key contains B. Closures: <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mi>AB</mi><mo>)</mo><mo>⁺</mo><mo>,</mo><mo>&nbsp;</mo><mo>(</mo><mi>BC</mi><mo>)</mo><mo>⁺</mo></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&nbsp;</mo><mo>(</mo><mi>BD</mi><mo>)</mo><mo>⁺</mo><mo>&nbsp;</mo></math>each equal ABCD, so there are 3 keys: AB, BC, BD. All attributes are prime, so 3NF holds. <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">C</mi><mo>&rarr;</mo><mi mathvariant="normal">D</mi></math> violates BCNF because C is not a superkey.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p>A dense <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi mathvariant="normal">B</mi><mo>+</mo></msup></math>-tree index on a unique key covers <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&nbsp;</mo><msup><mn>10</mn><mn>6</mn></msup><mo>&nbsp;</mo></math>records. Block size is 1024 B, block pointer 8 B, key 12 B, record pointer 8 B, and each leaf has one 8 B next-leaf pointer. Nodes are packed to maximum capacity wherever it helps. With no caching, the minimum number of block accesses to retrieve a record through the index is ______.</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 5,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>Internal fanout p: <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&nbsp;</mo><mn>8</mn><mi mathvariant="normal">p</mi><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>12</mn><mo>(</mo><mi mathvariant="normal">p</mi><mo>&minus;</mo><mn>1</mn><mo>)</mo><mo>&nbsp;</mo><mo>&le;</mo><mo>&nbsp;</mo><mn>1024</mn><mo>&nbsp;</mo></math>gives p = 51. Leaf entries <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">q</mi><mo>:</mo><mo>&nbsp;</mo><mn>20</mn><mi mathvariant="normal">q</mi><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>8</mn><mo>&nbsp;</mo><mo>&le;</mo><mo>&nbsp;</mo><mn>1024</mn></math> gives q = 50. Three levels hold at most <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&nbsp;</mo><mn>51</mn><mo>&middot;</mo><mn>51</mn><mo>&middot;</mo><mn>50</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>130</mn><mo>,</mo><mn>050</mn><mo>&nbsp;</mo><mo>&lt;</mo><mo>&nbsp;</mo><msup><mn>10</mn><mn>6</mn></msup><mo>,</mo><mo>&nbsp;</mo></math>so 4 levels are needed (capacity 6,632,550). Accesses = 4 (index) + 1 (data block) = <strong>5</strong>.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p>A link has a 10 Mbps rate and a 20 ms one-way propagation delay. Frames are 1250 bytes, ACK transmission time is negligible, and there is no processing delay. Selective Repeat is used with 6-bit sequence numbers and the maximum permissible window. The link utilization in % (up to 2 decimal places) is ______.</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: [78, 78.1],
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>T_frame = <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10000</mn><mo>/</mo><msup><mn>10</mn><mn>7</mn></msup><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>1</mn></math> ms, so the cycle time is <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>2</mn><mo>&middot;</mo><mn>20</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>41</mn></math> ms. In SR, the maximum window is <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>2</mn><mrow><mo>(</mo><mn>6</mn><mo>&minus;</mo><mn>1</mn><mo>)</mo></mrow></msup><mo>=</mo><mn>32</mn><mo>.</mo></math>Utilization = 32/41 = <strong>78.05%</strong>.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0.66,
+            type: "MCQ",
+            text: `<span style="display: inline;"><p>A router has these routes and uses longest-prefix match:</p>
+<table width="162">
+<tbody>
+<tr>
+<td width="98">
+<p><strong>Prefix</strong></p>
+</td>
+<td width="64">
+<p><strong>Interface</strong></p>
+</td>
+</tr>
+<tr>
+<td width="98">
+<p>172.16.0.0/12</p>
+</td>
+<td width="64">
+<p>I1</p>
+</td>
+</tr>
+<tr>
+<td width="98">
+<p>172.20.0.0/14</p>
+</td>
+<td width="64">
+<p>I2</p>
+</td>
+</tr>
+<tr>
+<td width="98">
+<p>172.22.64.0/18</p>
+</td>
+<td width="64">
+<p>I3</p>
+</td>
+</tr>
+<tr>
+<td width="98">
+<p>172.22.80.0/20</p>
+</td>
+<td width="64">
+<p>I4</p>
+</td>
+</tr>
+<tr>
+<td width="98">
+<p>0.0.0.0/0</p>
+</td>
+<td width="64">
+<p>I5</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>The number of addresses in 172.22.0.0/16 that are forwarded via I3 is</p></span>`,
+            image: "",
+            options: [
+                `<p>12288&nbsp;</p>`,
+                `<p>16384</p>`,
+                `<p>4096</p>`,
+                `<p>49152</p>`
+            ],
+            answer: "A",
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>172</mn><mo>.</mo><mn>22</mn><mo>.</mo><mn>64</mn><mo>.</mo><mn>0</mn><mo>/</mo><mn>18</mn></math> spans the third octet 64&ndash;127, which is 16384 addresses. The more specific <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>172</mn><mo>.</mo><mn>22</mn><mo>.</mo><mn>80</mn><mo>.</mo><mn>0</mn><mo>/</mo><mn>20</mn></math> spans 80&ndash;95, which is 4096 addresses, and these go to I4. So I3 gets 16384 &minus; 4096 = <strong>12288</strong>.</p></div>`
+        },
+        {
+            marks: 1,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p>A biased coin has P(H) = 1/3. It is tossed repeatedly until the pattern H T H appears for the first time as three consecutive tosses. The expected number of tosses is ______.</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 16.5,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>Expected waiting time = <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">&Sigma;</mi></math> over every k where the length-k prefix equals the length-k suffix of 1/P(prefix). For HTH, k = 1 (H) and k = 3 (HTH). That gives <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&nbsp;</mo><mn>1</mn><mo>/</mo><mi mathvariant="normal">p</mi><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>1</mn><mo>/</mo><mo>(</mo><mi mathvariant="normal">p</mi><mo>&sup2;</mo><mi mathvariant="normal">q</mi><mo>)</mo><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo></math><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>1</mn><mo>/</mo><mo>(</mo><mo>(</mo><mn>1</mn><mo>/</mo><mn>9</mn><mo>)</mo><mo>(</mo><mn>2</mn><mo>/</mo><mn>3</mn><mo>)</mo><mo>)</mo><mo>&nbsp;</mo><mo>=</mo></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>13</mn><mo>.</mo><mn>5</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>16</mn><mo>.</mo><mn>5</mn><mo>.</mo></math></p></div>`
+        },
+        {
+            marks: 1,
+            neg: 0,
+            type: "MSQ",
+            text: `<span style="display: inline;"><p>Let A = 3I + J, where J is the <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn><mo>&times;</mo><mn>6</mn></math> all-ones matrix. Which of the following is/are correct?</p></span>`,
+            image: "",
+            options: [
+                `<p>det(A) = 2187</p>`,
+                `<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>tr</mi><mo>(</mo><msup><mi mathvariant="normal">A</mi><mrow><mo>&ndash;</mo><mn>1</mn></mrow></msup><mo>)</mo><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>16</mn><mo>/</mo><mn>9</mn></math></p>`,
+                `<p>A is positive definite</p>`,
+                `<p>rank(A &minus; 3I) = 6</p>`
+            ],
+            answer: ["A", "B", "C"],
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>J has eigenvalues 6 (once) and 0 (five times), so A has eigenvalues 9 (once) and 3 (five times). <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&nbsp;</mo><mi>det</mi><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><msup><mn>3</mn><mn>5</mn></msup><mo>&middot;</mo><mn>9</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo></math>2187, so A is true. <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>tr</mi><mo>(</mo><msup><mi mathvariant="normal">A</mi><mrow><mo>&ndash;</mo><mn>1</mn></mrow></msup><mo>)</mo><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>5</mn><mo>/</mo><mn>3</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>1</mn><mo>/</mo><mn>9</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>16</mn><mo>/</mo><mn>9</mn></math>, so B is true. All eigenvalues are positive, so C is true. A &minus; 3I = J has rank 1, so D is false.</p></div>`
+        },
+        {
+            marks: 1,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p>A Boolean function of 7 variables is symmetric if its value depends only on the number of 1s in the input. It is self-dual if<math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&nbsp;</mo><mi mathvariant="normal">f</mi><mo>(</mo><mi mathvariant="normal">x</mi><mo>&prime;</mo><mo>)</mo><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mo>(</mo><mi mathvariant="normal">f</mi><mo>(</mo><mi mathvariant="normal">x</mi><mo>)</mo><mo>)</mo><mo>&prime;</mo><mo>.</mo><mo>&nbsp;</mo></math> The number of 7-variable functions that are both symmetric and self-dual is ______.</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 16,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>A symmetric function is fixed by its value on each weight w = 0..7. Complementing the input maps weight w to 7 &minus; w, so self-duality forces <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">f</mi><mo>(</mo><mn>7</mn><mo>&minus;</mo><mi mathvariant="normal">w</mi><mo>)</mo><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mo>&not;</mo><mi mathvariant="normal">f</mi><mo>(</mo><mi mathvariant="normal">w</mi><mo>)</mo><mo>.</mo></math> The weights pair up as (0,7), (1,6), (2,5), (3,4). Each pair has one free bit, giving <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>2</mn><mn>4</mn></msup><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>16</mn><mo>.</mo></math> No weight is self-paired because 7 is odd.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0.66,
+            type: "MCQ",
+            text: `<span style="display: inline;"><p>f(A,B,C) = <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>&#931;m</mi><mo>(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo>,</mo><mn>5</mn><mo>,</mo><mn>6</mn><mo>,</mo><mn>7</mn><mo>)</mo><mo>.</mo><mo>&#160;</mo></math>The number of prime implicants of f and the number of distinct minimal SOP expressions are, respectively,</p></span>`,
+            image: "",
+            options: [
+                `<p>6 and 1&nbsp;</p>`,
+                `<p>4 and 2</p>`,
+                `<p>6 and 3&nbsp;</p>`,
+                `<p>6 and 2</p>`
+            ],
+            answer: "D",
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>The prime implicants are A&prime;B&prime;, A&prime;C&prime;, B&prime;C, BC&prime;, AC and AB. These are 6 pairs forming a cycle on the K-map with no essential PI. A minimum cover needs 3 terms, which is a perfect matching of the 6-cycle. The two matchings are <math xmlns="http://www.w3.org/1998/Math/MathML"><mfenced open="{" close="}"><mrow><mi mathvariant="normal">A</mi><mo>'</mo><mi mathvariant="normal">B</mi><mo>'</mo><mo>,</mo><mi>BC</mi><mo>'</mo><mo>,</mo><mi>AC</mi></mrow></mfenced></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mfenced open="{" close="}"><mrow><mi mathvariant="normal">A</mi><mo>'</mo><mi mathvariant="normal">C</mi><mo>'</mo><mo>,</mo><mi>AB</mi><mo>,</mo><mi mathvariant="normal">B</mi><mo>'</mo><mi mathvariant="normal">C</mi></mrow></mfenced><mo>,</mo></math> so there are <strong>2</strong> minimal SOPs.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p>A processor has a base CPI of 1.0 with a perfect memory system. The L1 instruction-cache miss rate is 2%, and the L1 data-cache miss rate is 5%. 30% of instructions are loads/stores. Every L1 miss goes to a unified L2 with a 10-cycle access time, and the L2 local miss rate is 20% with a 100-cycle penalty to main memory. Assume no overlap and no write-buffer stalls. The overall CPI is ______.</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 2.05,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>L1 misses per instruction <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>=</mo><mo>&nbsp;</mo><mn>0</mn><mo>.</mo><mn>02</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>0</mn><mo>.</mo><mn>30</mn><mo>&nbsp;</mo><mo>&times;</mo><mo>&nbsp;</mo><mn>0</mn><mo>.</mo><mn>05</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>0</mn><mo>.</mo><mn>035</mn><mo>.</mo></math> Penalty per L1 miss <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>=</mo><mo>&nbsp;</mo><mn>10</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>0</mn><mo>.</mo><mn>2</mn><mo>&nbsp;</mo><mo>&times;</mo><mo>&nbsp;</mo><mn>100</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>30</mn></math> cycles. Stall CPI <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>=</mo><mo>&nbsp;</mo><mn>0</mn><mo>.</mo><mn>035</mn><mo>&nbsp;</mo><mo>&times;</mo><mo>&nbsp;</mo><mn>30</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>1</mn><mo>.</mo><mn>05</mn><mo>.</mo></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>CPI</mi><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>1</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>1</mn><mo>.</mo><mn>05</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>2</mn><mo>.</mo><mn>05</mn><mo>.</mo></math></p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0.66,
+            type: "MCQ",
+            text: `<span style="display: inline;"><p>A 32 KB set-associative VIPT L1 data cache has 64-byte lines, and the page size is 4 KB. To make the cache free of synonym (aliasing) problems without OS help, the minimum associativity required is</p></span>`,
+            image: "",
+            options: [
+                `<p>4</p>`,
+                `<p>16</p>`,
+                `<p>8</p>`,
+                `<p>2</p>`
+            ],
+            answer: "C",
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>No aliasing requires index bits + offset bits <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&le;</mo></math> page-offset bits (12). So sets &times; <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>64</mn><mo>&nbsp;</mo><mo>&le;</mo><mo>&nbsp;</mo><mn>4096</mn></math>, which gives sets <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&le;</mo></math> 64. Associativity = 32768 / (64 &times; sets) <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&ge;</mo></math> 32768/4096 = <strong>8</strong>.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>int</mi><mo>&#160;</mo><mi mathvariant="normal">g</mi><mo>&#160;</mo><mo>=</mo><mo>&#160;</mo><mn>0</mn><mo>;</mo></math></p>
+<p>int F(int n) <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>{</mo></math></p>
+<p>&nbsp;&nbsp;&nbsp;<math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&#160;</mo><mi>int</mi><mo>&#160;</mo><mi mathvariant="normal">t</mi><mo>;</mo></math></p>
+<p>&nbsp;&nbsp;&nbsp; <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>if</mi><mo>&#160;</mo><mo>(</mo><mi mathvariant="normal">n</mi><mo>&#160;</mo><mo>=</mo><mo>=</mo><mo>&#160;</mo><mn>0</mn><mo>)</mo><mo>&#160;</mo><mi>return</mi><mo>&#160;</mo><mn>1</mn><mo>;</mo></math></p>
+<p>&nbsp;&nbsp;&nbsp;<math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&#160;</mo><mi mathvariant="normal">g</mi><mo>&#160;</mo><mo>+</mo><mo>=</mo><mo>&#160;</mo><mi mathvariant="normal">n</mi><mo>;</mo></math></p>
+<p>&nbsp;&nbsp;&nbsp;<math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&#160;</mo><mi mathvariant="normal">t</mi><mo>&#160;</mo><mo>=</mo><mo>&#160;</mo><mi mathvariant="normal">F</mi><mo>(</mo><mi mathvariant="normal">n</mi><mo>&#160;</mo><mo>-</mo><mo>&#160;</mo><mn>1</mn><mo>)</mo><mo>;</mo></math></p>
+<p>&nbsp;&nbsp;&nbsp; <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>return</mi><mo>&#160;</mo><mn>2</mn><mo>&#160;</mo><mo>*</mo><mo>&#160;</mo><mi mathvariant="normal">t</mi><mo>&#160;</mo><mo>+</mo><mo>&#160;</mo><mi mathvariant="normal">g</mi><mo>;</mo></math></p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mo>}</mo></math></p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>int</mi><mo>&#160;</mo><mi>main</mi><mo>(</mo><mo>&#160;</mo><mo>)</mo><mo>&#160;</mo><mi mathvariant="normal">{</mi></math></p>
+<p>&nbsp;&nbsp;&nbsp; int x = F(4);</p>
+<p>&nbsp;&nbsp;&nbsp; int y = F(2);</p>
+<p>&nbsp;&nbsp;&nbsp; <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>printf</mi><mo>(</mo><mo>"</mo><mo>%</mo><mi mathvariant="normal">d</mi><mo>"</mo><mo>,</mo><mo>&#160;</mo><mi mathvariant="normal">x</mi><mo>&#160;</mo><mo>+</mo><mo>&#160;</mo><mi mathvariant="normal">y</mi><mo>&#160;</mo><mo>+</mo><mo>&#160;</mo><mi mathvariant="normal">g</mi><mo>)</mo><mo>;</mo></math></p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mo>}</mo></math></p>
+<p>The value printed is ______.</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 222,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>In F(4), g becomes 4, 7, 9, 10 on the way down. The returns are <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">F</mi><mo>(</mo><mn>1</mn><mo>)</mo><mo>=</mo><mn>2</mn><mo>&middot;</mo><mn>1</mn><mo>+</mo><mn>10</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>12</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">F</mi><mo>(</mo><mn>2</mn><mo>)</mo><mo>=</mo><mn>34</mn><mo>,</mo><mo>&nbsp;</mo><mi mathvariant="normal">F</mi><mo>(</mo><mn>3</mn><mo>)</mo><mo>=</mo><mn>78</mn></math>,<math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&nbsp;</mo><mi mathvariant="normal">F</mi><mo>(</mo><mn>4</mn><mo>)</mo><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>166</mn><mo>,</mo><mo>&nbsp;</mo></math>with g = 10. In F(2), g becomes 12 and then 13. <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">F</mi><mo>(</mo><mn>1</mn><mo>)</mo><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>2</mn><mo>&middot;</mo><mn>1</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>13</mn></math> = 15 and<math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&nbsp;</mo><mi mathvariant="normal">F</mi><mo>(</mo><mn>2</mn><mo>)</mo><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>30</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>13</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>43</mn></math>, with g = 13. Output = 166 + 43 + 13 = <strong>222</strong>.</p></div>`
+        },
+        {
+            marks: 1,
+            neg: 0,
+            type: "MSQ",
+            text: `<span style="display: inline;"><p>Keys 10, 20, 30, 40, 50, 25 are inserted in this order into an initially empty AVL tree. Which of the following is/are true for the final tree?</p></span>`,
+            image: "",
+            options: [
+                `<p>The root is 30</p>`,
+                `<p>The total number of rotations performed (a double rotation counted as two) is 4</p>`,
+                `<p>The height of the tree (in edges) is 3</p>`,
+                `<p>Node 20 is the left child of the root and has two children</p>`
+            ],
+            answer: ["A", "B", "D"],
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>After 10, 20, 30, a left rotation gives 20(10, 30). After 40 and 50, a left rotation at 30 gives 20(10, 40(30, 50)). Inserting 25 unbalances 20 in the right-left case, so a double rotation gives 30(20(10, 25), 40(&ndash;, 50)). Rotations: 1 + 1 + 2 = 4. The height is 2, so C is false.</p></div>`
+        },
+        {
+            marks: 1,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p>A weighted undirected graph on vertices A, B, C, D, E has these edges. Weight 1: AB, BC, CA. Weight 2: BD, CD, BE, CE, DE. The number of distinct minimum spanning trees is ______.</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 24,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>Every MST uses exactly 2 of the 3 weight-1 triangle edges, which is 3 ways. Contract <math xmlns="http://www.w3.org/1998/Math/MathML"><mfenced open="{" close="}"><mrow><mi mathvariant="normal">A</mi><mo>,</mo><mi mathvariant="normal">B</mi><mo>,</mo><mi mathvariant="normal">C</mi></mrow></mfenced></math>into X. The weight-2 edges become X&ndash;D (2 parallel edges), X&ndash;E (2 parallel edges) and D&ndash;E (1 edge). The spanning trees of this multigraph number <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn><mo>&middot;</mo><mn>2</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>2</mn><mo>&middot;</mo><mn>1</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>2</mn><mo>&middot;</mo><mn>1</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>8</mn></math>. The total is 3 &times; 8 = <strong>24</strong>.</p></div>`
+        },
+        {
+            marks: 1,
+            neg: 0.33,
+            type: "MCQ",
+            text: `<span style="display: inline;"><p>The solution of <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&nbsp;</mo><mi mathvariant="normal">T</mi><mo>(</mo><mi mathvariant="normal">n</mi><mo>)</mo><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>2</mn><mi mathvariant="normal">T</mi><mo>(</mo><msqrt><mi mathvariant="normal">n</mi></msqrt><mo>)</mo><mo>&nbsp;</mo></math>+ log n, with T(2) = 1, is</p></span>`,
+            image: "",
+            options: [
+                `<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">&Theta;</mi><mo>(</mo><mi>log</mi><mo>&sup2;</mo><mi mathvariant="normal">n</mi><mo>)</mo><mo>&nbsp;</mo></math></p>`,
+                `<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">&Theta;</mi><mo>(</mo><mi>log</mi><mo>&nbsp;</mo><mi mathvariant="normal">n</mi><mo>&nbsp;</mo><mo>&middot;</mo><mo>&nbsp;</mo><mi>log</mi><mo>&nbsp;</mo><mi>log</mi><mo>&nbsp;</mo><mi mathvariant="normal">n</mi><mo>)</mo></math></p>`,
+                `<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">&Theta;</mi><mo>(</mo><mi>log</mi><mo>&nbsp;</mo><mi mathvariant="normal">n</mi><mo>)</mo><mo>&nbsp;</mo></math></p>`,
+                `<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">&Theta;</mi><mo>(</mo><mi>log</mi><mo>&nbsp;</mo><mi>log</mi><mo>&nbsp;</mo><mi mathvariant="normal">n</mi><mo>)</mo></math></p>`
+            ],
+            answer: "B",
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>Let m = log n and <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">S</mi><mo>(</mo><mi mathvariant="normal">m</mi><mo>)</mo><mo>=</mo><mi mathvariant="normal">T</mi><mo>(</mo><msup><mn>2</mn><mi mathvariant="normal">m</mi></msup><mo>)</mo><mo>.</mo></math>Then<math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&nbsp;</mo><mi mathvariant="normal">S</mi><mo>(</mo><mi mathvariant="normal">m</mi><mo>)</mo><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>2</mn><mi mathvariant="normal">S</mi><mo>(</mo><mi mathvariant="normal">m</mi><mo>/</mo><mn>2</mn><mo>)</mo><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mi mathvariant="normal">m</mi></math>, which solves to <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">&Theta;</mi><mo>(</mo><mi mathvariant="normal">m</mi><mo>&nbsp;</mo><mi>log</mi><mo>&nbsp;</mo><mi mathvariant="normal">m</mi><mo>)</mo><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mi mathvariant="normal">&Theta;</mi><mo>(</mo><mi>log</mi><mo>&nbsp;</mo><mi mathvariant="normal">n</mi><mo>&nbsp;</mo><mo>&middot;</mo><mo>&nbsp;</mo><mi>log</mi><mo>&nbsp;</mo><mi>log</mi><mo>&nbsp;</mo><mi mathvariant="normal">n</mi><mo>)</mo><mo>.</mo></math></p></div>`
+        },
+        {
+            marks: 1,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p>Let L be the set of binary strings (read MSB first, &epsilon; has value 0) whose numeric value &equiv; 2 (mod 7) and which contain an even number of 1s. The number of states in the minimal DFA for L is ______.</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 14,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>Track (value mod 7, parity of 1s) with transition r <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&rarr;</mo></math> (2r + b) mod 7. Appending <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&nbsp;</mo><mo>"</mo><mn>111</mn><mo>"</mo><mo>&nbsp;</mo></math>gives r <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&rarr;</mo></math> 8r + 7 &equiv; r (mod 7) and flips the parity. So every pair (r, p) is reachable from (0, 0), giving 14 states. Any two distinct states can be separated: pick a suffix that drives one residue to 2 mod 7, and the other state either lands on a different residue or has the other parity. The minimal DFA has <strong>14</strong> states.</p></div>`
+        },
+        {
+            marks: 1,
+            neg: 0,
+            type: "MSQ",
+            text: `<span style="display: inline;"><p>Which of the following problems is/are decidable?</p></span>`,
+            image: "",
+            options: [
+                `<p>Given a PDA P and a DFA D, is L(P) <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&sube;</mo></math> L(D)?</p>`,
+                `<p>Given a DFA D and a PDA P, is L(D) <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&sube;</mo></math> L(P)?</p>`,
+                `<p>Given CFGs <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="normal">G</mi><mn>1</mn></msub></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="normal">G</mi><mn>2</mn></msub></math>, is <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">L</mi><mo>(</mo><msub><mi mathvariant="normal">G</mi><mn>1</mn></msub><mo>)</mo><mo>&nbsp;</mo><mo>&cap;</mo><mo>&nbsp;</mo><mi mathvariant="normal">L</mi><mo>(</mo><msub><mi mathvariant="normal">G</mi><mn>2</mn></msub><mo>)</mo><mo>=</mo><mo>&empty;</mo></math>?</p>`,
+                `<p>Given a CFG G and a DFA D, is <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">L</mi><mo>(</mo><mi mathvariant="normal">G</mi><mo>)</mo><mo>&nbsp;</mo><mo>&cap;</mo><mo>&nbsp;</mo><mi mathvariant="normal">L</mi><mo>(</mo><mi mathvariant="normal">D</mi><mo>)</mo></math> infinite?</p>`
+            ],
+            answer: ["A", "D"],
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>A is decidable because<math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&nbsp;</mo><mi mathvariant="normal">L</mi><mo>(</mo><mi mathvariant="normal">P</mi><mo>)</mo><mo>&nbsp;</mo><mo>&cap;</mo><mo>&nbsp;</mo><mi mathvariant="normal">L</mi><msup><mrow><mo>(</mo><mi mathvariant="normal">D</mi><mo>)</mo></mrow><mi mathvariant="normal">c</mi></msup><mo>&nbsp;</mo></math> is context-free and its emptiness is decidable. B is undecidable because it contains CFL universality (take L(D) = <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">&Sigma;</mi><mo>*</mo></math>). C is undecidable. D is decidable because <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">L</mi><mo>(</mo><mi mathvariant="normal">G</mi><mo>)</mo><mo>&nbsp;</mo><mo>&cap;</mo><mo>&nbsp;</mo><mi mathvariant="normal">L</mi><mo>(</mo><mi mathvariant="normal">D</mi><mo>)</mo></math> is a CFL and finiteness of a CFL is decidable.</p></div>`
+        },
+        {
+            marks: 1,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p>A basic block is: <math xmlns="http://www.w3.org/1998/Math/MathML" class="wrs_chemistry"><mo>(</mo><mn>1</mn><mo>)</mo><mo>&nbsp;</mo><mi mathvariant="normal">x</mi><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mi mathvariant="normal">a</mi><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mi mathvariant="normal">b</mi><mo>&nbsp;</mo><mo>(</mo><mn>2</mn><mo>)</mo><mo>&nbsp;</mo><mi mathvariant="normal">y</mi><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mi mathvariant="normal">x</mi><mo>*</mo><mi mathvariant="normal">c</mi></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>3</mn><mo>)</mo><mo>&nbsp;</mo><mi mathvariant="normal">a</mi><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mi mathvariant="normal">y</mi><mo>&nbsp;</mo><mo>&minus;</mo><mo>&nbsp;</mo><mi mathvariant="normal">x</mi><mo>&nbsp;</mo><mo>(</mo><mn>4</mn><mo>)</mo><mo>&nbsp;</mo><mi mathvariant="normal">z</mi><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mi mathvariant="normal">a</mi><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mi mathvariant="normal">b</mi></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mn>5</mn><mo>)</mo><mo>&nbsp;</mo><mi mathvariant="normal">w</mi><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mi mathvariant="normal">z</mi><mo>*</mo><mi mathvariant="normal">c</mi><mo>&nbsp;</mo><mo>(</mo><mn>6</mn><mo>)</mo><mo>&nbsp;</mo><mi mathvariant="normal">u</mi><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mi mathvariant="normal">x</mi><mo>&nbsp;</mo><mo>*</mo><mo>&nbsp;</mo><mi mathvariant="normal">c</mi></math> (7) v = w &minus; u. The number of nodes (leaves + interior) in its DAG is ______.</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 9,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>Leaves: initial a, b, c, which is 3. Interior nodes: <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&nbsp;</mo><msub><mi mathvariant="normal">a</mi><mn>0</mn></msub><mo>+</mo><mi mathvariant="normal">b</mi><mo>,</mo><mo>&nbsp;</mo><mo>(</mo><mo>&middot;</mo><mo>)</mo><mo>*</mo><mi mathvariant="normal">c</mi><mo>&nbsp;</mo></math>(shared by y and u), <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">y</mi><mo>&minus;</mo><mi mathvariant="normal">x</mi><mo>,</mo><mo>&nbsp;</mo><msub><mi mathvariant="normal">a</mi><mn>1</mn></msub><mo>+</mo><mi mathvariant="normal">b</mi></math> (new, because a was redefined), <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><msub><mi mathvariant="normal">a</mi><mn>1</mn></msub><mo>+</mo><mi mathvariant="normal">b</mi><mo>)</mo><mo>*</mo><mi mathvariant="normal">c</mi></math> and w&minus;u, which is 6. Total = <strong>9</strong>.</p></div>`
+        },
+        {
+            marks: 1,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p>For the augmented grammar S&prime; <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&rarr;</mo></math> S; S <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&rarr;</mo></math> A A; A <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&rarr;</mo></math> a A | b | c, the number of states in the canonical LR(1) collection of items is ______.</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 12,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>The LR(0) automaton has 8 states. Each of the states A<math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&rarr;</mo></math>a.A, A<math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&rarr;</mo></math>b., A<math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&rarr;</mo></math>c. and A<math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&rarr;</mo></math>aA. appears twice in LR(1), once with lookahead <math xmlns="http://www.w3.org/1998/Math/MathML"><mfenced open="{" close="}"><mrow><mi mathvariant="normal">a</mi><mo>,</mo><mi mathvariant="normal">b</mi><mo>,</mo><mi mathvariant="normal">c</mi></mrow></mfenced></math> and once with lookahead <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>{</mo><mo>$</mo><mo>}</mo></math>. The count is 8 + 4 = <strong>12</strong>. LALR merging would bring it back to 8.</p></div>`
+        },
+        {
+            marks: 1,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p>SRTF (preemptive SJF) is used. The processes are P1 (arrival 0, burst 8), P2 (1, 4), P3 (2, 2), P4 (5, 3). The average waiting time is ______.</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 3.25,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>Gantt chart: <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">P</mi><mn>1</mn><mo>&nbsp;</mo><mn>0</mn><mo>&ndash;</mo><mn>1</mn><mo>,</mo><mo>&nbsp;</mo><mi mathvariant="normal">P</mi><mn>2</mn><mo>&nbsp;</mo><mn>1</mn><mo>&ndash;</mo><mn>2</mn></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">P</mi><mn>3</mn><mo>&nbsp;</mo><mn>2</mn><mo>&ndash;</mo><mn>4</mn><mo>,</mo><mo>&nbsp;</mo><mi mathvariant="normal">P</mi><mn>2</mn><mo>&nbsp;</mo><mn>4</mn><mo>&ndash;</mo><mn>7</mn></math>,<math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&nbsp;</mo><mi mathvariant="normal">P</mi><mn>4</mn><mo>&nbsp;</mo><mn>7</mn><mo>&ndash;</mo><mn>10</mn><mo>,</mo><mo>&nbsp;</mo><mi mathvariant="normal">P</mi><mn>1</mn><mo>&nbsp;</mo><mn>10</mn><mo>&ndash;</mo><mn>17</mn></math>. At t = 5, P2 has 2 remaining against P4's 3, so P2 continues. Completion times are P1 17, P2 7, P3 4, P4 10. Waiting times = 9, 2, 0, 2, which sum to 13, so the average is 13/4 = <strong>3.25</strong>.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0,
+            type: "MSQ",
+            text: `<span style="display: inline;"><p>Reference string: 1, 3, 5, 1, 4, 3, 2, 1, 5, 3, with 3 frames, initially empty. Which of the following is/are true?</p></span>`,
+            image: "",
+            options: [
+                `<p>FIFO causes 8 page faults</p>`,
+                `<p>LRU causes more page faults than FIFO</p>`,
+                `<p>Optimal causes 7 page faults</p>`,
+                `<p>Under FIFO, page 3 is evicted exactly once</p>`
+            ],
+            answer: ["A", "B", "D"],
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>FIFO has faults on 1, 3, 5, 4, 2, 1, 5, 3, which is 8, and its evictions are 1, 3, 5, 4, 2. LRU has faults at positions 1, 2, 3, 5, 6, 7, 8, 9 and 10. Only position 4 is a hit (the second reference to page 1). Therefore, LRU has 9 page faults. OPT has faults on 1, 3, 5, 4, 2, 5, which is <strong>6</strong>, so C is false. FIFO evicts page 3 only once, at the reference to 2.</p></div>`
+        },
+        {
+            marks: 1,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p>R(A, B, C, D, E, F) has FDs: A <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&rarr;</mo></math> B, B <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&nbsp;</mo><mo>&rarr;</mo><mo>&nbsp;</mo></math>C, C <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&rarr;</mo></math> A, D <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&rarr;</mo></math> E, E <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&rarr;</mo></math> D, AD <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&rarr;</mo></math> F. The number of superkeys of R is ______.</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 42,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mfenced open="{" close="}"><mrow><mi mathvariant="normal">A</mi><mo>,</mo><mi mathvariant="normal">B</mi><mo>,</mo><mi mathvariant="normal">C</mi></mrow></mfenced></math> are mutually equivalent, and so are <math xmlns="http://www.w3.org/1998/Math/MathML"><mfenced open="{" close="}"><mrow><mi mathvariant="normal">D</mi><mo>,</mo><mi mathvariant="normal">E</mi></mrow></mfenced></math>. A superkey must contain at least one of A, B, C and at least one of D, E. Then AD <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&rarr;</mo></math> F (reachable via any such pair) gives F, so F is free. Count =<math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&nbsp;</mo><mo>(</mo><msup><mn>2</mn><mn>3</mn></msup><mo>&nbsp;</mo><mo>&minus;</mo><mo>&nbsp;</mo><mn>1</mn><mo>)</mo><mo>(</mo><msup><mn>2</mn><mn>2</mn></msup><mo>&nbsp;</mo><mo>&minus;</mo><mo>&nbsp;</mo><mn>1</mn><mo>)</mo><mo>(</mo><msup><mn>2</mn><mn>1</mn></msup><mo>)</mo><mo>&nbsp;</mo></math> = <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>7</mn><mo>&nbsp;</mo><mo>&times;</mo><mo>&nbsp;</mo><mn>3</mn><mo>&nbsp;</mo><mo>&times;</mo><mo>&nbsp;</mo><mn>2</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>42</mn><mo>.</mo></math></p></div>`
+        },
+        {
+            marks: 1,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">A</mi><mo>&nbsp;</mo><msup><mi mathvariant="normal">B</mi><mo>+</mo></msup><mo>-</mo></math>tree holds at most 3 keys per node (leaf and internal). A leaf with 4 keys splits into 2 + 2, and the smallest key of the right leaf is copied up. An internal node with 4 keys splits into left 2 keys, one key pushed up, and right 1 key. Keys 1, 2, 3, &hellip;, 12 are inserted in ascending order into an empty tree. The total number of nodes in the final tree is ______.</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 9,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>Leaf splits happen at inserts 4, 6, 8, 10 and 12. The root overflows when 10 is inserted (keys 3, 5, 7, 9), giving root <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&nbsp;</mo><mo>[</mo><mn>7</mn><mo>]</mo><mo>&nbsp;</mo></math>with internal children <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>[</mo><mn>3</mn><mo>,</mo><mn>5</mn><mo>]</mo></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>[</mo><mn>9</mn><mo>,</mo><mn>11</mn><mo>]</mo></math> after 12. Leaves:<math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&nbsp;</mo><mo>[</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo>]</mo><mo>,</mo><mo>&nbsp;</mo><mo>[</mo><mn>3</mn><mo>,</mo><mn>4</mn><mo>]</mo><mo>,</mo><mo>&nbsp;</mo><mo>[</mo><mn>5</mn><mo>,</mo><mn>6</mn><mo>]</mo><mo>,</mo><mo>&nbsp;</mo></math><math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&nbsp;</mo><mo>[</mo><mn>7</mn><mo>,</mo><mn>8</mn><mo>]</mo><mo>,</mo><mo>&nbsp;</mo><mo>[</mo><mn>9</mn><mo>,</mo><mn>10</mn><mo>]</mo><mo>,</mo><mo>&nbsp;</mo><mo>[</mo><mn>11</mn><mo>,</mo><mn>12</mn><mo>]</mo><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>6</mn></math>. Internal nodes = 3. Total = <strong>9</strong>.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p>A TCP Reno sender starts with cwnd = 1 MSS in round 1 and ssthresh = 16 MSS. Each round sends cwnd segments. Slow start doubles cwnd per round, capped at ssthresh. Congestion avoidance adds 1 per round. A triple-duplicate ACK at the end of round 9 triggers fast retransmit and recovery (ssthresh = cwnd/2, and cwnd = ssthresh in round 10). A timeout at the end of round 12 sets ssthresh = cwnd/2 and cwnd = 1. The total number of segments sent in rounds 1 to 17 is ______.</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 158,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>Rounds <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mo>&ndash;</mo><mn>5</mn></math>: 1, 2, 4, 8, 16, sum 31. Rounds<math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&nbsp;</mo><mn>6</mn><mo>&ndash;</mo><mn>9</mn></math>: 17, 18, 19, 20, sum 74. Rounds <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>10</mn><mo>&ndash;</mo><mn>12</mn></math>: ssthresh = 10, so 10, 11, 12, sum 33. The timeout sets ssthresh = 6. Rounds 13&ndash;17: 1, 2, 4, 6 (capped), 7, sum 20. Total = 31 + 74 + 33 + 20 = <strong>158</strong>.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0.66,
+            type: "MCQ",
+            text: `<span style="display: inline;"><p>A 4000-byte IP datagram (20-byte header, 3980 bytes of data) crosses a link with MTU 1500 and then a link with MTU 576. All fragments are further fragmented as needed (no reassembly in between). The number of fragments received at the destination and the fragment offset field of the last fragment are, respectively,</p></span>`,
+            image: "",
+            options: [
+                `<p>8 and 370&nbsp;</p>`,
+                `<p>7 and 439&nbsp;</p>`,
+                `<p>8 and 439&nbsp;</p>`,
+                `<p>9 and 438</p>`
+            ],
+            answer: "C",
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>MTU 1500 gives 1480 bytes of data per fragment, so the fragments carry 1480, 1480 and 1020 bytes, with offsets 0, 185 and 370. For MTU 576, the maximum data is 556, rounded down to 552, which is a multiple of 8. 1480 <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&rarr;</mo></math> 552 + 552 + 376, which is 3 fragments for the first two. 1020 <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&rarr;</mo></math> 552 + 468, which is 2 fragments. The total is 3 + 3 + 2 = 8. The last fragment's offset is 370 + 552/8 = <strong>439</strong>.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p>The number of permutations of <math xmlns="http://www.w3.org/1998/Math/MathML"><mfenced open="{" close="}"><mrow><mn>1</mn><mo>,</mo><mn>2</mn><mo>,</mo><mo>&hellip;</mo><mo>,</mo><mn>7</mn></mrow></mfenced></math> in which every cycle has length at least 3 is ______.</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 1140,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>Cycle types summing to 7 with all parts <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&ge;</mo></math> 3 are (7) and (4,3). Type (7): <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>6</mn><mo>!</mo><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>720</mn><mo>.</mo></math> Type (4,3): <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">C</mi><mo>(</mo><mn>7</mn><mo>,</mo><mn>3</mn><mo>)</mo><mo>&times;</mo><mn>2</mn><mo>&times;</mo><mn>3</mn><mo>!</mo></math> = <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&nbsp;</mo><mn>35</mn><mo>&times;</mo><mn>2</mn><mo>&times;</mo><mn>6</mn><mo>=</mo><mn>420</mn><mo>.</mo><mo>&nbsp;</mo></math>Total = 720 + 420 = <strong>1140</strong>.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0,
+            type: "MSQ",
+            text: `<span style="display: inline;"><p>Let<math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&nbsp;</mo><mi mathvariant="normal">G</mi><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><msub><mi mathvariant="normal">K</mi><mn>3</mn></msub><msub><mo>,</mo><mn>3</mn></msub></math>. Which of the following is/are TRUE?</p></span>`,
+            image: "",
+            options: [
+                `<p>G has exactly 81 spanning trees</p>`,
+                `<p>G has exactly 6 distinct Hamiltonian cycles</p>`,
+                `<p>The edge chromatic number of G is 3</p>`,
+                `<p>The complement of G is connected</p>`
+            ],
+            answer: ["A", "B", "C"],
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p><strong>Correct Answer:</strong> <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">A</mi><mo>,</mo><mspace width="0.2em"></mspace><mi mathvariant="normal">B</mi><mo>,</mo><mspace width="0.2em"></mspace><mi mathvariant="normal">C</mi></math></p>
+<p><strong>Solution:</strong> <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">A</mi><mo>:</mo><mspace width="0.2em"></mspace><mi mathvariant="normal">&tau;</mi><mo>(</mo><msub><mi mathvariant="normal">K</mi><mrow><mi mathvariant="normal">m</mi><mo>,</mo><mi mathvariant="normal">n</mi></mrow></msub><mo>)</mo><mo>=</mo><msup><mi mathvariant="normal">m</mi><mrow><mi mathvariant="normal">n</mi><mo>-</mo><mn>1</mn></mrow></msup><mo>&middot;</mo><msup><mi mathvariant="normal">n</mi><mrow><mi mathvariant="normal">m</mi><mo>-</mo><mn>1</mn></mrow></msup><mo>=</mo><msup><mn>3</mn><mn>2</mn></msup><mo>&middot;</mo><msup><mn>3</mn><mn>2</mn></msup><mo>=</mo><mn>81</mn></math>.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">B</mi><mo>:</mo></math> the number of Hamiltonian cycles in <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="normal">K</mi><mrow><mi mathvariant="normal">n</mi><mo>,</mo><mi mathvariant="normal">n</mi></mrow></msub></math> is <math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mrow><mi mathvariant="normal">n</mi><mo>!</mo><mo>(</mo><mi mathvariant="normal">n</mi><mo>-</mo><mn>1</mn><mo>)</mo><mo>!</mo></mrow><mn>2</mn></mfrac><mo>=</mo><mfrac><mrow><mn>6</mn><mo>&middot;</mo><mn>2</mn></mrow><mn>2</mn></mfrac><mo>=</mo><mn>6</mn></math>.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">C</mi><mo>:</mo></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">G</mi></math> is bipartite with <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">&Delta;</mi><mo>=</mo><mn>3</mn></math>, so <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi mathvariant="normal">&chi;</mi><mo>&prime;</mo></msup><mo>=</mo><mn>3</mn></math> by <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">K</mi><mo>&ouml;</mo><mi mathvariant="normal">n</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">g</mi></math>'s theorem.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">D</mi><mo>:</mo></math> The complement is two disjoint triangles, so it is disconnected, and <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">D</mi></math> is false.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p>The number of 8-bit patterns that represent the same integer in both sign-magnitude and two's complement is ______.</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 129,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>For patterns with MSB = 0, both representations give the same value, so that is 128 patterns. For MSB = 1 with lower 7 bits x, sign-magnitude gives &minus;x and two's complement gives x &minus; 128. These are equal only when x = 64, which is pattern 11000000 (&minus;64 in both). Pattern 10000000 gives 0 vs &minus;128, so it does not count. Total = 128 + 1 = <strong>129</strong>.</p></div>`
+        },
+        {
+            marks: 1,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p>The number of positive normalized IEEE 754 single-precision numbers x satisfying <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&nbsp;</mo><msup><mn>2</mn><mrow><mo>&ndash;</mo><mn>3</mn></mrow></msup><mo>&nbsp;</mo><mo>&lt;</mo><mo>&nbsp;</mo><mi mathvariant="normal">x</mi><mo>&nbsp;</mo><mo>&lt;</mo><mo>&nbsp;</mo><msup><mn>2</mn><mn>5</mn></msup><mo>&nbsp;</mo></math>is ______.</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 67108863,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>The range <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>[</mo><msup><mn>2</mn><mrow><mo>&ndash;</mo><mn>3</mn></mrow></msup><mo>,</mo><mo>&nbsp;</mo><msup><mn>2</mn><mn>5</mn></msup><mo>)</mo></math> covers unbiased exponents &minus;3 to 4, which is 8 exponents with <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&nbsp;</mo><msup><mn>2</mn><mn>23</mn></msup><mo>&nbsp;</mo></math>mantissas each, giving <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>8</mn><mo>&middot;</mo><msup><mn>2</mn><mn>23</mn></msup></math> = <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>2</mn><mn>26</mn></msup></math> = 67108864. The strict lower bound excludes<math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&nbsp;</mo><msup><mn>2</mn><mrow><mo>&ndash;</mo><mn>3</mn></mrow></msup><mo>&nbsp;</mo></math> itself, giving 67108864 &minus; 1 = <strong>67108863</strong>.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0.66,
+            type: "MCQ",
+            text: `<span style="display: inline;"><p>A memory system protects each 128-bit data word with an SEC-DED Hamming code (single-error correct, double-error detect). The total number of bits stored per word is</p></span>`,
+            image: "",
+            options: [
+                `<p>136</p>`,
+                `<p>138</p>`,
+                `<p>137</p>`,
+                `<p>135</p>`
+            ],
+            answer: "C",
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>SEC needs the smallest r with <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>2</mn><mi mathvariant="normal">r</mi></msup><mo>&nbsp;</mo><mo>&ge;</mo></math> 128 + r + 1. r = 7 gives <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>128</mn><mo>&nbsp;</mo><mo>&ge;</mo><mo>&nbsp;</mo><mn>136</mn></math>, which fails, and r = 8 gives <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>256</mn><mo>&nbsp;</mo><mo>&ge;</mo><mo>&nbsp;</mo><mn>137</mn></math>, which holds. DED adds 1 overall parity bit, so 9 check bits in total. 128 + 9 = <strong>13</strong></p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>int</mi><mo>&nbsp;</mo><mi mathvariant="normal">f</mi><mo>(</mo><mi>intn</mi><mo>)</mo><mo>&nbsp;</mo><mi mathvariant="normal">{</mi></math></p>
+<p>&nbsp;&nbsp;&nbsp; static int c = 0;</p>
+<p>&nbsp;&nbsp;&nbsp; if <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mi mathvariant="normal">n</mi><mo>&nbsp;</mo><mo>&lt;</mo><mo>=</mo><mo>&nbsp;</mo><mn>1</mn><mo>)</mo><mo>&nbsp;</mo><mi>return</mi><mo>&nbsp;</mo><mo>+</mo><mo>+</mo><mi mathvariant="normal">c</mi><mo>;</mo></math></p>
+<p>&nbsp;&nbsp;&nbsp; <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>int</mi><mo>&nbsp;</mo><mi mathvariant="normal">a</mi><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mi mathvariant="normal">f</mi><mo>(</mo><mi mathvariant="normal">n</mi><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>1</mn><mo>)</mo><mo>;</mo></math></p>
+<p>&nbsp;&nbsp;&nbsp; <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>int</mi><mo>&nbsp;</mo><mi mathvariant="normal">b</mi><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mi mathvariant="normal">f</mi><mo>(</mo><mi mathvariant="normal">n</mi><mo>&nbsp;</mo><mo>-</mo><mo>&nbsp;</mo><mn>2</mn><mo>)</mo><mo>;</mo></math></p>
+<p>&nbsp;&nbsp;&nbsp;<math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&nbsp;</mo><mi>return</mi><mo>&nbsp;</mo><mi mathvariant="normal">a</mi><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mi mathvariant="normal">b</mi><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mi mathvariant="normal">c</mi><mo>;</mo></math></p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mo>}</mo></math></p>
+<p>The value returned by f(4) is ______.</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 30,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>Evaluate in call order with static c.</p>
+<ul>
+<li>Inner f(2): f(1) gives c=1, returns 1. f(0) gives c=2, returns 2. Returns 1 + 2 + 2 = 5.</li>
+<li>f(3): a = 5. f(1) gives c=3, returns 3. Returns 5 + 3 + 3 = 11.</li>
+<li>Second f(2) (from f(4)): f(1) gives c=4, returns 4. f(0) gives c=5, returns 5. Returns 4 + 5 + 5 = 14.</li>
+</ul>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">f</mi><mo>(</mo><mn>4</mn><mo>)</mo><mo>:</mo><mo>&nbsp;</mo><mn>11</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>14</mn><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mi mathvariant="normal">c</mi><mo>&nbsp;</mo><mo>(</mo><mi>now</mi><mo>&nbsp;</mo><mn>5</mn><mo>)</mo><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>30</mn><mo>.</mo></math></p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0.66,
+            type: "MCQ",
+            text: `<span style="display: inline;"><p>The number of distinct binary trees (left/right distinguished) on nodes 1, 2, 3, 4 with preorder 1 2 3 4 and postorder 4 3 2 1 is</p></span>`,
+            image: "",
+            options: [
+                `<p>4</p>`,
+                `<p>8</p>`,
+                `<p>12</p>`,
+                `<p>16</p>`
+            ],
+            answer: "B",
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>If any node had two children, its left subtree's nodes would appear before its right subtree's nodes in both traversals, and the postorder 4 3 2 1 would then not start with a node of the left subtree. So every node has exactly one child, and the tree is a chain 1<math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&rarr;</mo></math>2<math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&rarr;</mo></math>3<math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&rarr;</mo></math>4. Each of the 3 links can be a left or a right child, so <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>2</mn><mn>3</mn></msup><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>8</mn></math>.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p>Matrices <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="normal">A</mi><mn>1</mn></msub><mo>(</mo><mn>5</mn><mo>&times;</mo><mn>2</mn><mo>)</mo><mo>,</mo><mo>&nbsp;</mo><msub><mi mathvariant="normal">A</mi><mn>2</mn></msub><mo>(</mo><mn>2</mn><mo>&times;</mo><mn>6</mn><mo>)</mo><mo>,</mo></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="normal">A</mi><mn>3</mn></msub><mo>(</mo><mn>6</mn><mo>&times;</mo><mn>3</mn><mo>)</mo><mo>,</mo><mo>&nbsp;</mo><msub><mi mathvariant="normal">A</mi><mn>4</mn></msub><mo>(</mo><mn>3</mn><mo>&times;</mo><mn>8</mn><mo>)</mo><mo>,</mo><mo>&nbsp;</mo><msub><mi mathvariant="normal">A</mi><mn>5</mn></msub><mo>(</mo><mn>8</mn><mo>&times;</mo><mn>4</mn><mo>)</mo></math> are to be multiplied. The minimum number of scalar multiplications needed is ______.</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 188,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>With <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">p</mi><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mo>[</mo><mn>5</mn><mo>,</mo><mn>2</mn><mo>,</mo><mn>6</mn><mo>,</mo><mn>3</mn><mo>,</mo><mn>8</mn><mo>,</mo><mn>4</mn><mo>]</mo><mo>:</mo></math></p>
+<ul>
+<li><math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">m</mi><mn>12</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>60</mn><mo>,</mo><mo>&nbsp;</mo><mi mathvariant="normal">m</mi><mn>23</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>36</mn><mo>,</mo><mo>&nbsp;</mo><mi mathvariant="normal">m</mi><mn>34</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>144</mn><mo>,</mo><mo>&nbsp;</mo><mi mathvariant="normal">m</mi><mn>45</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>96</mn><mo>.</mo></math></li>
+<li><math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">m</mi><mn>13</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>66</mn><mo>,</mo><mo>&nbsp;</mo><mi mathvariant="normal">m</mi><mn>24</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>84</mn><mo>,</mo><mo>&nbsp;</mo><mi mathvariant="normal">m</mi><mn>35</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>168</mn><mo>.</mo></math></li>
+<li><math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">m</mi><mn>14</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>164</mn><mo>,</mo><mo>&nbsp;</mo><mi mathvariant="normal">m</mi><mn>25</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>148</mn><mo>.</mo></math></li>
+<li><math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">m</mi><mn>15</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mi>min</mi><mo>(</mo><mn>188</mn><mo>,</mo><mo>&nbsp;</mo><mn>348</mn><mo>,</mo><mo>&nbsp;</mo><mn>222</mn><mo>,</mo><mo>&nbsp;</mo><mn>324</mn><mo>)</mo><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>188</mn><mo>,</mo></math> the optimal parenthesization is <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="normal">A</mi><mn>1</mn></msub><mo>(</mo><mo>(</mo><mo>(</mo><msub><mi mathvariant="normal">A</mi><mn>2</mn></msub><msub><mi mathvariant="normal">A</mi><mn>3</mn></msub><mo>)</mo><msub><mi mathvariant="normal">A</mi><mn>4</mn></msub><mo>)</mo><msub><mi mathvariant="normal">A</mi><mn>5</mn></msub><mo>)</mo><mo>,</mo></math> requiring 188 scalar multiplications.</li>
+</ul></div>`
+        },
+        {
+            marks: 2,
+            neg: 0,
+            type: "MSQ",
+            text: `<span style="display: inline;"><p>Let G be a connected, weighted, undirected graph. Which of the following is/are TRUE?</p></span>`,
+            image: "",
+            options: [
+                `<p>If all edge weights are distinct, the heaviest edge on any cycle belongs to no MST</p>`,
+                `<p>The lightest edge crossing a cut belongs to every MST</p>`,
+                `<p>Replacing every weight <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">w</mi><mo>&nbsp;</mo><mo>&gt;</mo><mo>&nbsp;</mo><mn>0</mn><mo>&nbsp;</mo><mi>by</mi><mo>&nbsp;</mo><msup><mi mathvariant="normal">w</mi><mn>3</mn></msup></math> never changes the set of MSTs</p>`,
+                `<p>Replacing every weight <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">w</mi><mo>&nbsp;</mo><mo>&gt;</mo><mo>&nbsp;</mo><mn>0</mn><mo>&nbsp;</mo><mi>by</mi><mo>&nbsp;</mo><msup><mi mathvariant="normal">w</mi><mn>3</mn></msup></math> never changes the set of shortest s&ndash;t paths</p>`
+            ],
+            answer: ["A", "C"],
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>A is the cycle property, so it is true. B is false because with ties, another edge of equal weight may be chosen instead. C is true because the MST set depends only on the ordering of weights, including ties, and cubing preserves it. D is false: path A has edges 2+2 = 4 and path B has one edge of 3.5, so B is the shorter path, but after cubing A = 16 and<math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&nbsp;</mo><mi mathvariant="normal">B</mi><mo>&nbsp;</mo><mo>&asymp;</mo><mo>&nbsp;</mo><mn>42</mn><mo>.</mo><mn>9</mn><mo>&nbsp;</mo></math> and A becomes the shorter path.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p>Let <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">L</mi><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mo>{</mo><mo>&nbsp;</mo><mi mathvariant="normal">w</mi><mo>&nbsp;</mo><mo>&isin;</mo><mo>&nbsp;</mo><mo>{</mo><mi mathvariant="normal">a</mi><mo>,</mo><mi mathvariant="normal">b</mi><mo>}</mo><mo>*</mo></math> : w has no substring <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>"</mo><mi>bb</mi><mo>"</mo><mo>,</mo><mo>&nbsp;</mo><mo>#</mo><mi mathvariant="normal">a</mi><mo>(</mo><mi mathvariant="normal">w</mi><mo>)</mo><mo>&nbsp;</mo><mo>&equiv;</mo><mo>&nbsp;</mo><mn>1</mn><mo>&nbsp;</mo><mo>(</mo><mi>mod</mi><mo>&nbsp;</mo><mn>3</mn><mo>)</mo></math>, and <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>#</mo><mi mathvariant="normal">b</mi><mo>(</mo><mi mathvariant="normal">w</mi><mo>)</mo><mo>&nbsp;</mo><mi>is</mi><mo>&nbsp;</mo><mi>even</mi><mo>&nbsp;</mo><mo>}</mo></math>. The number of states in the minimal DFA for L is ______.</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 13,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>Track <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mi mathvariant="normal">i</mi><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mo>#</mo><mi mathvariant="normal">a</mi><mo>&nbsp;</mo><mi>mod</mi><mo>&nbsp;</mo><mn>3</mn><mo>,</mo><mo>&nbsp;</mo><mi mathvariant="normal">j</mi><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mo>#</mo><mi mathvariant="normal">b</mi><mo>&nbsp;</mo><mi>mod</mi></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn><mo>,</mo><mo>&nbsp;</mo><mi mathvariant="normal">f</mi><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mi>last</mi><mo>&nbsp;</mo><mi>symbol</mi><mo>&nbsp;</mo><mi>is</mi><mo>&nbsp;</mo><mi mathvariant="normal">b</mi><mo>)</mo><mo>,</mo></math> giving <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3</mn><mo>&middot;</mo><mn>2</mn><mo>&middot;</mo><mn>2</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>12</mn></math> live states, plus one dead state for "bb". All 12 are reachable (for example, (0,0,1) via "baaab"). They are pairwise distinguishable: f = 0 vs f = 1 is separated by a suffix starting with b, and differing i or j is separated by a suffix of a's and b's that fixes the counts. Total = 12 + 1 = <strong>13</strong>.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0,
+            type: "MSQ",
+            text: `<span style="display: inline;"><p>Which of the following is/are TRUE?</p></span>`,
+            image: "",
+            options: [
+                `<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mfenced open="{" close="}"><mrow><msup><mi mathvariant="normal">a</mi><mi mathvariant="normal">i</mi></msup><msup><mi mathvariant="normal">b</mi><mi mathvariant="normal">j</mi></msup><mi>cᵏ</mi><mo>:</mo><mi mathvariant="normal">i</mi><mo>=</mo><mi mathvariant="normal">j</mi><mo>&nbsp;</mo><mi>or</mi><mo>&nbsp;</mo><mi mathvariant="normal">j</mi><mo>=</mo><mi mathvariant="normal">k</mi></mrow></mfenced></math> is context-free but not a DCFL</p>`,
+                `<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mfenced open="{" close="}"><mrow><mi>wwᴿ</mi><mo>:</mo><mi mathvariant="normal">w</mi><mo>&isin;</mo><mi mathvariant="normal">a</mi><mo>,</mo><mi mathvariant="normal">b</mi><mo>*</mo></mrow></mfenced></math> is a DCFL</p>`,
+                `<p>If L is context-free and h is a string homomorphism, then h(L) is context-free</p>`,
+                `<p>If L is a DCFL and R is regular, then <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">L</mi><mo>&nbsp;</mo><mo>&cap;</mo><mo>&nbsp;</mo><mi mathvariant="normal">R</mi></math> is a DCFL</p>`
+            ],
+            answer: ["A", "C", "D"],
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>A: The language is the union of two CFLs, so it is context-free. It is a classical inherently ambiguous language; hence it cannot be a DCFL, since every DCFL has an unambiguous grammar. B is false because wwᴿ needs nondeterministic guessing of the midpoint. C is true because CFLs are closed under homomorphism. D is true because DCFLs are closed under intersection with regular languages.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p>Grammar: S <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&rarr;</mo></math> T U; T <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&rarr;</mo></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">x</mi><mo>&nbsp;</mo><mi mathvariant="normal">T</mi><mo>&nbsp;</mo><mi mathvariant="normal">y</mi><mo>&nbsp;</mo><mo>|</mo><mo>&nbsp;</mo><mi mathvariant="normal">&epsilon;</mi><mo>;</mo><mo>&nbsp;</mo><mi mathvariant="normal">U</mi><mo>&nbsp;</mo><mo>&rarr;</mo><mo>&nbsp;</mo><mi mathvariant="normal">z</mi><mo>&nbsp;</mo><mi mathvariant="normal">U</mi><mo>&nbsp;</mo><mo>|</mo><mo>&nbsp;</mo><mi mathvariant="normal">T</mi><mo>&nbsp;</mo><mi mathvariant="normal">w</mi><mo>&nbsp;</mo><mo>|</mo><mo>&nbsp;</mo><mi mathvariant="normal">&epsilon;</mi><mo>.</mo></math><br />Let X = <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">&Sigma;</mi></math> over <math xmlns="http://www.w3.org/1998/Math/MathML"><mfenced open="{" close="}"><mrow><mi mathvariant="normal">S</mi><mo>,</mo><mi mathvariant="normal">T</mi><mo>,</mo><mi mathvariant="normal">U</mi></mrow></mfenced></math> of |FIRST(N) <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&minus;</mo><mfenced open="{" close="}"><mi mathvariant="normal">&epsilon;</mi></mfenced><mo>|</mo><mo>+</mo><mi mathvariant="normal">&Sigma;</mi></math> over <math xmlns="http://www.w3.org/1998/Math/MathML"><mfenced open="{" close="}"><mrow><mi mathvariant="normal">S</mi><mo>,</mo><mi mathvariant="normal">T</mi><mo>,</mo><mi mathvariant="normal">U</mi></mrow></mfenced></math>of |FOLLOW(N)<math xmlns="http://www.w3.org/1998/Math/MathML" class="wrs_chemistry"><mo>|</mo></math>. The value of X is ______.</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 14,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">FIRST</mi><mo>(</mo><mi mathvariant="normal">T</mi><mo>)</mo><mo>-</mo><mi mathvariant="normal">&epsilon;</mi><mo>=</mo><mo>{</mo><mi mathvariant="normal">x</mi><mo>}</mo></math>. <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">FIRST</mi><mo>(</mo><mi mathvariant="normal">U</mi><mo>)</mo><mo>-</mo><mi mathvariant="normal">&epsilon;</mi><mo>=</mo><mo>{</mo><mi mathvariant="normal">z</mi><mo>,</mo><mspace width="0.2em"></mspace><mi mathvariant="normal">x</mi><mo>,</mo><mspace width="0.2em"></mspace><mi mathvariant="normal">w</mi><mo>}</mo></math>. <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">FIRST</mi><mo>(</mo><mi mathvariant="normal">S</mi><mo>)</mo><mo>-</mo><mi mathvariant="normal">&epsilon;</mi><mo>=</mo><mo>{</mo><mi mathvariant="normal">x</mi><mo>,</mo><mspace width="0.2em"></mspace><mi mathvariant="normal">z</mi><mo>,</mo><mspace width="0.2em"></mspace><mi mathvariant="normal">w</mi><mo>}</mo></math>. The sum is <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>7</mn></math>.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">FOLLOW</mi><mo>(</mo><mi mathvariant="normal">S</mi><mo>)</mo><mo>=</mo><mo>{</mo><mi mathvariant="normal">$</mi><mo>}</mo></math>, which has size <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math>.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">FOLLOW</mi><mo>(</mo><mi mathvariant="normal">T</mi><mo>)</mo><mo>=</mo><mo>{</mo><mi mathvariant="normal">z</mi><mo>,</mo><mspace width="0.2em"></mspace><mi mathvariant="normal">x</mi><mo>,</mo><mspace width="0.2em"></mspace><mi mathvariant="normal">w</mi><mo>}</mo></math> (from <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">FIRST</mi><mo>(</mo><mi mathvariant="normal">U</mi><mo>)</mo></math>) <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&cup;</mo><mo>{</mo><mi mathvariant="normal">$</mi><mo>}</mo></math> (<math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">U</mi></math> nullable) <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&cup;</mo><mo>{</mo><mi mathvariant="normal">y</mi><mo>}</mo><mo>&cup;</mo><mo>{</mo><mi mathvariant="normal">w</mi><mo>}</mo><mo>=</mo><mo>{</mo><mi mathvariant="normal">z</mi><mo>,</mo><mspace width="0.2em"></mspace><mi mathvariant="normal">x</mi><mo>,</mo><mspace width="0.2em"></mspace><mi mathvariant="normal">w</mi><mo>,</mo><mspace width="0.2em"></mspace><mi mathvariant="normal">$</mi><mo>,</mo><mspace width="0.2em"></mspace><mi mathvariant="normal">y</mi><mo>}</mo></math>, which has size <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math>.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">FOLLOW</mi><mo>(</mo><mi mathvariant="normal">U</mi><mo>)</mo><mo>=</mo><mi mathvariant="normal">FOLLOW</mi><mo>(</mo><mi mathvariant="normal">S</mi><mo>)</mo><mo>=</mo><mo>{</mo><mi mathvariant="normal">$</mi><mo>}</mo></math>, which has size <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn></math>. The sum is <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>1</mn><mo>+</mo><mn>5</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>7</mn></math>.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">X</mi><mo>=</mo><mn>7</mn><mo>+</mo><mn>7</mn><mo>=</mo><mn mathvariant="bold">14</mn></math>.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p>A file system has 2 KB blocks and 8-byte block pointers. Each inode has 10 direct pointers, 1 single-indirect pointer and 1 double-indirect pointer. A 40 MB file is stored. The total number of disk blocks consumed (data blocks plus index blocks) is ______.</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 20561,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>Data blocks = 40 MB / 2 KB = 20480. Pointers per block = 2048/8 = 256. Direct plus single-indirect cover 10 + 256 = 266 blocks, so 20480 &minus; 266 = 20214 data blocks go through the double-indirect pointer. These need <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&lceil;</mo><mn>20214</mn><mo>/</mo><mn>256</mn><mo>&rceil;</mo><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>79</mn></math> second-level index blocks. Index blocks = 1 (single) + 1 (double root) + 79 = 81. Total = 20480 + 81 = <strong>20561</strong>.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0,
+            type: "MSQ",
+            text: `<span style="display: inline;"><p>Consider the schedule <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">S</mi><mo>:</mo><mo>&nbsp;</mo><msub><mi mathvariant="normal">r</mi><mn>1</mn></msub><mo>(</mo><mi mathvariant="normal">A</mi><mo>)</mo><mo>,</mo><mo>&nbsp;</mo><msub><mi mathvariant="normal">w</mi><mn>1</mn></msub><mo>(</mo><mi mathvariant="normal">A</mi><mo>)</mo><mo>,</mo></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&nbsp;</mo><msub><mi mathvariant="normal">r</mi><mn>2</mn></msub><mo>(</mo><mi mathvariant="normal">A</mi><mo>)</mo><mo>,</mo><mo>&nbsp;</mo><msub><mi mathvariant="normal">r</mi><mn>1</mn></msub><mo>(</mo><mi mathvariant="normal">B</mi><mo>)</mo><mo>,</mo><mo>&nbsp;</mo><msub><mi mathvariant="normal">w</mi><mn>2</mn></msub><mo>(</mo><mi mathvariant="normal">A</mi><mo>)</mo><mo>,</mo><mo>&nbsp;</mo></math><math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="normal">c</mi><mn>2</mn></msub><mo>,</mo><mo>&nbsp;</mo><msub><mi mathvariant="normal">w</mi><mn>1</mn></msub><mo>(</mo><mi mathvariant="normal">B</mi><mo>)</mo><mo>,</mo><mo>&nbsp;</mo><msub><mi mathvariant="normal">c</mi><mn>1</mn></msub><mo>.</mo></math> Which of the following is/are TRUE?</p></span>`,
+            image: "",
+            options: [
+                `<p>S is conflict serializable</p>`,
+                `<p>S is recoverable</p>`,
+                `<p>Moving <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="normal">c</mi><mn>2</mn></msub></math> to after <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="normal">c</mi><mn>1</mn></msub></math> (all else unchanged) makes the schedule recoverable</p>`,
+                `<p>S can be produced by a strict two-phase locking protocol</p>`
+            ],
+            answer: ["A", "C"],
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>A: every conflict <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><msub><mi mathvariant="normal">w</mi><mn>1</mn></msub><mo>(</mo><mi mathvariant="normal">A</mi><mo>)</mo><mo>&rarr;</mo><msub><mi mathvariant="normal">r</mi><mn>2</mn></msub><mo>(</mo><mi mathvariant="normal">A</mi><mo>)</mo><mo>,</mo><mo>&nbsp;</mo><msub><mi mathvariant="normal">w</mi><mn>1</mn></msub><mo>(</mo><mi mathvariant="normal">A</mi><mo>)</mo></math><math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&rarr;</mo><msub><mi mathvariant="normal">w</mi><mn>2</mn></msub><mo>(</mo><mi mathvariant="normal">A</mi><mo>)</mo><mo>,</mo><mo>&nbsp;</mo><msub><mi mathvariant="normal">r</mi><mn>1</mn></msub><mo>(</mo><mi mathvariant="normal">A</mi><mo>)</mo><mo>&rarr;</mo><msub><mi mathvariant="normal">w</mi><mn>2</mn></msub><mo>(</mo><mi mathvariant="normal">A</mi><mo>)</mo><mo>)</mo></math> gives the edge <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&nbsp;</mo><msub><mi mathvariant="normal">T</mi><mn>1</mn></msub><mo>&rarr;</mo><msub><mi mathvariant="normal">T</mi><mn>2</mn></msub><mo>&nbsp;</mo></math>only, so the graph has no cycle. B: <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="normal">T</mi><mn>2</mn></msub></math> reads A written by <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="normal">T</mi><mn>1</mn></msub></math> and commits before <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="normal">T</mi><mn>1</mn></msub><mo>,</mo></math> so S is not recoverable. C: if <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="normal">c</mi><mn>2</mn></msub></math> comes after <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="normal">c</mi><mn>1</mn></msub></math>, the reader commits after the writer it depends on, so it is recoverable. D: under strict 2PL, <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&nbsp;</mo><msub><mi mathvariant="normal">T</mi><mn>1</mn></msub><mo>&nbsp;</mo></math>holds its exclusive lock on A until commit, so <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="normal">r</mi><mn>2</mn></msub></math>(A) would be blocked. D is false.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p>A 9-bit message 101101101 is protected by CRC with generator <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">g</mi><mo>(</mo><mi mathvariant="normal">x</mi><mo>)</mo><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><msup><mi mathvariant="normal">x</mi><mn>3</mn></msup><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mi mathvariant="normal">x</mi><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><mn>1</mn></math>, producing a 12-bit codeword. The number of 2-bit error patterns (exactly two bits flipped anywhere in the 12 bits) that go undetected is ______.</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 5,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>The data is irrelevant, since undetected errors depend only on the error polynomial. An error <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi mathvariant="normal">x</mi><mi mathvariant="normal">i</mi></msup><mo>&nbsp;</mo><mo>+</mo><mo>&nbsp;</mo><msup><mi mathvariant="normal">x</mi><mi mathvariant="normal">j</mi></msup><mo>&nbsp;</mo><mo>(</mo><mi mathvariant="normal">i</mi><mo>&nbsp;</mo><mo>&gt;</mo><mo>&nbsp;</mo><mi mathvariant="normal">j</mi><mo>)</mo></math> is undetected iff g(x) divides<math xmlns="http://www.w3.org/1998/Math/MathML"><mi>xʲ</mi><mo>(</mo><msup><mi mathvariant="normal">x</mi><mrow><mo>(</mo><mi mathvariant="normal">i</mi><mo>&minus;</mo><mi mathvariant="normal">j</mi><mo>)</mo></mrow></msup><mo>+</mo><mn>1</mn><mo>)</mo></math>, which is iff <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">g</mi><mo>|</mo><msup><mi mathvariant="normal">x</mi><mrow><mo>(</mo><mi mathvariant="normal">i</mi><mo>&minus;</mo><mi mathvariant="normal">j</mi><mo>)</mo></mrow></msup><mo>+</mo><mn>1</mn><mo>.</mo></math> g is primitive of degree 3, so the order of x modulo g is 7, and the condition is <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&nbsp;</mo><mn>7</mn><mo>&nbsp;</mo><mo>|</mo><mo>&nbsp;</mo><mo>(</mo><mi mathvariant="normal">i</mi><mo>&nbsp;</mo><mo>&minus;</mo><mo>&nbsp;</mo><mi mathvariant="normal">j</mi><mo>)</mo><mo>.</mo><mo>&nbsp;</mo></math>Positions are 0 to 11, so the only possible difference is 7, with j = 0, 1, 2, 3, 4. That gives <strong>5</strong> patterns.</p></div>`
+        },
+        {
+            marks: 1,
+            neg: 0.33,
+            type: "MCQ",
+            text: `<span style="display: inline;"><p>In a study of 40 cities, those with a protected cycle-lane network had 20% fewer cyclist fatalities per million cycling-kilometres than those without. A planner concludes that building protected lanes reduces cyclist fatality risk. Which of the following, if true, most seriously weakens this conclusion?</p></span>`,
+            image: "",
+            options: [
+                `<p>Cities with lane networks have higher total cyclist fatalities in absolute terms.</p>`,
+                `<p>Before any lanes were built, the cities that later built them already had cyclist fatality rates about 20% lower than the rest.</p>`,
+                `<p>The cost of building lanes per kilometre varies widely across cities.</p>`,
+                `<p>Cyclists in lane cities report feeling safer than cyclists elsewhere.</p>`
+            ],
+            answer: "B",
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>The conclusion is causal. B shows the gap existed before the lanes, so the lanes cannot explain it. A talks about totals while the claim is about a per-km rate, so it is irrelevant. C is irrelevant to risk. D concerns perception, not measured risk.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0.66,
+            type: "MCQ",
+            text: `<span style="display: inline;"><p>Arrange the sentences into a coherent paragraph.<br />P. Yet the same diversification that cushions an investor against idiosyncratic shocks does nothing against systemic ones.<br />Q. Portfolio theory rests on the observation that assets do not all move in lockstep.<br />R. In such episodes, correlations that were modest in calm periods tend to converge towards one.<br />S. Combining imperfectly correlated assets therefore lowers risk without necessarily lowering expected return.<br />T. This is why diversification offers the least protection precisely when it is most needed.</p></span>`,
+            image: "",
+            options: [
+                `<p>QPSRT&nbsp;</p>`,
+                `<p>SQPRT</p>`,
+                `<p>QSPRT</p>`,
+                `<p>QSRPT</p>`
+            ],
+            answer: "C",
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>Q introduces the premise, and S follows from it <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mo>"</mo><mi>therefore</mi><mo>"</mo><mo>)</mo></math>. P contrasts with <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">S</mi><mo>&nbsp;</mo><mo>(</mo><mo>"</mo><mi>Yet</mi><mo>"</mo><mo>)</mo></math>. R needs <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>"</mo><mi>such</mi><mo>&nbsp;</mo><mi>episodes</mi><mo>"</mo></math>, which refers to the systemic shocks in P, so R comes after P. T concludes <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>(</mo><mo>"</mo><mi>This</mi><mo>&nbsp;</mo><mi>is</mi><mo>&nbsp;</mo><mi>why</mi><mo>"</mo><mo>)</mo><mo>.</mo></math> The order is <strong>QSPRT</strong>.</p></div>`
+        },
+        {
+            marks: 1,
+            neg: 0.33,
+            type: "MCQ",
+            text: `<span style="display: inline;"><p>Though the treatise was widely ______ as profound, a closer reading reveals its central claim to be little more than a ______ dressed in erudition.</p></span>`,
+            image: "",
+            options: [
+                `<p>derided, novelty&nbsp;</p>`,
+                `<p>lauded, truism</p>`,
+                `<p>acclaimed, discovery&nbsp;</p>`,
+                `<p>dismissed, paradox</p>`
+            ],
+            answer: "B",
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>"Though" sets up a contrast between public praise and a hollow core. "Lauded" fits the praise and "truism" fits the hollow core. The other pairs break either the contrast or the sense of "dressed in erudition".</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0.66,
+            type: "MCQ",
+            text: `<span style="display: inline;"><p><strong>Passage: </strong>Economists distinguish between a measure that is a good proxy and one that is a good target. A proxy is useful because, left undisturbed, it co-varies with the quantity of real interest. Once it is turned into a target, agents optimise the proxy directly, and the co-variation that justified its use erodes.</p>
+<p>Which of the following is the best illustration of the principle in the passage?</p></span>`,
+            image: "",
+            options: [
+                `<p>A company improves its product, and its customer-satisfaction scores rise accordingly.</p>`,
+                `<p>A student studies more widely, and her exam score rises.</p>`,
+                `<p>A city installs more sensors and discovers that earlier pollution readings were unreliable.</p>`,
+                `<p>A hospital is rewarded for low reported mortality, begins declining high-risk patients, and its mortality figures fall with no gain in quality of care.</p>`
+            ],
+            answer: "D",
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>The principle is that a proxy breaks once it becomes the target. In D, mortality is a proxy for care quality. Once rewarded, it is gamed, and the link to quality breaks. A and B show the proxy tracking the real quantity genuinely. C is a measurement-accuracy issue, not gaming.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p>Two numbers are chosen at random, without replacement, from <math xmlns="http://www.w3.org/1998/Math/MathML"><mfenced open="{" close="}"><mrow><mn>1</mn><mo>,</mo><mn>2</mn><mo>,</mo><mo>&hellip;</mo><mo>,</mo><mn>20</mn></mrow></mfenced><mo>.</mo></math> The probability that their product is divisible by 6 (up to 3 decimal places) is ______.</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: [0.394, 0.395],
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>Total pairs = C(20,2) = 190. Bad pairs have no factor of 2 or no factor of 3. Both odd: C(10,2) = 45. Both non-multiples of 3: C(14,2) = 91. Both odd and non-multiples of 3: C(7,2) = 21. Bad = 45 + 91 &minus; 21 = 115. Favourable = 190 &minus; 115 = 75. Probability = 75/190 = <strong>0.395.</strong></p></div>`
+        },
+        {
+            marks: 1,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p>The number of four-digit natural numbers whose digits are strictly increasing from left to right and whose digit sum is 20 is ______.</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 12,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>A strictly increasing four-digit number cannot contain <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0</mn></math>, so each valid number corresponds to a <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn></math>-element subset of <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>{</mo><mn>1</mn><mo>,</mo><mspace width="0.2em"></mspace><mo>...</mo><mo>,</mo><mspace width="0.2em"></mspace><mn>9</mn><mo>}</mo></math> with sum <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>20</mn></math>. Listing by smallest element:</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">a</mi><mo>=</mo><mn>1</mn><mo>:</mo></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>{</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo>,</mo><mn>8</mn><mo>,</mo><mn>9</mn><mo>}</mo><mo>,</mo><mspace width="0.2em"></mspace><mo>{</mo><mn>1</mn><mo>,</mo><mn>3</mn><mo>,</mo><mn>7</mn><mo>,</mo><mn>9</mn><mo>}</mo><mo>,</mo><mspace width="0.2em"></mspace><mo>{</mo><mn>1</mn><mo>,</mo><mn>4</mn><mo>,</mo><mn>6</mn><mo>,</mo><mn>9</mn><mo>}</mo><mo>,</mo><mspace width="0.2em"></mspace><mo>{</mo><mn>1</mn><mo>,</mo><mn>4</mn><mo>,</mo><mn>7</mn><mo>,</mo><mn>8</mn><mo>}</mo><mo>,</mo><mspace width="0.2em"></mspace><mo>{</mo><mn>1</mn><mo>,</mo><mn>5</mn><mo>,</mo><mn>6</mn><mo>,</mo><mn>8</mn><mo>}</mo></math>, which is <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math>.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">a</mi><mo>=</mo><mn>2</mn><mo>:</mo></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>{</mo><mn>2</mn><mo>,</mo><mn>3</mn><mo>,</mo><mn>6</mn><mo>,</mo><mn>9</mn><mo>}</mo><mo>,</mo><mspace width="0.2em"></mspace><mo>{</mo><mn>2</mn><mo>,</mo><mn>3</mn><mo>,</mo><mn>7</mn><mo>,</mo><mn>8</mn><mo>}</mo><mo>,</mo><mspace width="0.2em"></mspace><mo>{</mo><mn>2</mn><mo>,</mo><mn>4</mn><mo>,</mo><mn>5</mn><mo>,</mo><mn>9</mn><mo>}</mo><mo>,</mo><mspace width="0.2em"></mspace><mo>{</mo><mn>2</mn><mo>,</mo><mn>4</mn><mo>,</mo><mn>6</mn><mo>,</mo><mn>8</mn><mo>}</mo><mo>,</mo><mspace width="0.2em"></mspace><mo>{</mo><mn>2</mn><mo>,</mo><mn>5</mn><mo>,</mo><mn>6</mn><mo>,</mo><mn>7</mn><mo>}</mo></math>, which is <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn></math>.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">a</mi><mo>=</mo><mn>3</mn><mo>:</mo></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>{</mo><mn>3</mn><mo>,</mo><mn>4</mn><mo>,</mo><mn>5</mn><mo>,</mo><mn>8</mn><mo>}</mo><mo>,</mo><mspace width="0.2em"></mspace><mo>{</mo><mn>3</mn><mo>,</mo><mn>4</mn><mo>,</mo><mn>6</mn><mo>,</mo><mn>7</mn><mo>}</mo></math>, which is <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>2</mn></math>.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">a</mi><mo>&ge;</mo><mn>4</mn><mo>:</mo></math> the minimum sum is <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>4</mn><mo>+</mo><mn>5</mn><mo>+</mo><mn>6</mn><mo>+</mo><mn>7</mn><mo>=</mo><mn>22</mn><mo>&gt;</mo><mn>20</mn></math>, so none.</p>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">Total</mi><mo>=</mo><mn mathvariant="bold">12</mn></math>.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><table width="577">
+<tbody>
+<tr>
+<td width="69">
+<p><strong>Company</strong></p>
+</td>
+<td width="138">
+<p><strong>Revenue 2024 (₹ cr)</strong></p>
+</td>
+<td width="138">
+<p><strong>Revenue 2025 (₹ cr)</strong></p>
+</td>
+<td width="116">
+<p><strong>Net margin 2024</strong></p>
+</td>
+<td width="116">
+<p><strong>Net margin 2025</strong></p>
+</td>
+</tr>
+<tr>
+<td width="69">
+<p>P</p>
+</td>
+<td width="138">
+<p>800</p>
+</td>
+<td width="138">
+<p>1000</p>
+</td>
+<td width="116">
+<p>10%</p>
+</td>
+<td width="116">
+<p>12%</p>
+</td>
+</tr>
+<tr>
+<td width="69">
+<p>Q</p>
+</td>
+<td width="138">
+<p>600</p>
+</td>
+<td width="138">
+<p>540</p>
+</td>
+<td width="116">
+<p>15%</p>
+</td>
+<td width="116">
+<p>20%</p>
+</td>
+</tr>
+<tr>
+<td width="69">
+<p>R</p>
+</td>
+<td width="138">
+<p>400</p>
+</td>
+<td width="138">
+<p>600</p>
+</td>
+<td width="116">
+<p>25%</p>
+</td>
+<td width="116">
+<p>20%</p>
+</td>
+</tr>
+<tr>
+<td width="69">
+<p>S</p>
+</td>
+<td width="138">
+<p>200</p>
+</td>
+<td width="138">
+<p>300</p>
+</td>
+<td width="116">
+<p>30%</p>
+</td>
+<td width="116">
+<p>20%</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>Net margin = net profit &divide; revenue. Later, S's 2025 revenue is restated downward by 20% while its absolute net profit stays unchanged. The change in the combined net margin of the four companies from 2024 to the restated 2025, in percentage points (up to 2 decimal places), is ______.</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: [0.63, 0.65],
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>2024 profits are <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>80</mn><mo>+</mo><mn>90</mn><mo>+</mo><mn>100</mn><mo>+</mo><mn>60</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>330</mn></math>, and revenue is 2000, so the margin is 16.5%. 2025 profits are <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>120</mn><mo>+</mo><mn>108</mn><mo>+</mo><mn>120</mn><mo>+</mo><mn>60</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>408</mn><mo>.</mo></math> S's restated revenue = <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0</mn><mo>.</mo><mn>8</mn><mo>&times;</mo><mn>300</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>240</mn></math>, so 2025 revenue = <math xmlns="http://www.w3.org/1998/Math/MathML" class="wrs_chemistry"><mo>&nbsp;</mo><mn>1000</mn><mo>+</mo><mn>540</mn><mo>+</mo><mn>600</mn><mo>+</mo><mn>240</mn><mo>&nbsp;</mo><mo>=</mo><mo>&nbsp;</mo><mn>2380</mn><mo>.</mo><mo>&nbsp;</mo></math>The margin is 408/2380 = 17.14%. Change = 17.14 &minus; 16.5 = <strong>0.64</strong> percentage points.</p></div>`
+        },
+        {
+            marks: 2,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p>Eight people <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="normal">P</mi><mn>1</mn></msub><mo>,</mo><mo>&nbsp;</mo><mo>&hellip;</mo><mo>,</mo><mo>&nbsp;</mo><msub><mi mathvariant="normal">P</mi><mn>8</mn></msub></math> each make one statement. Each is either truthful (always tells the truth) or a liar (always lies). <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="normal">P</mi><mi mathvariant="normal">i</mi></msub></math> says: "At least i of the other seven are liars." The sum of the indices of all the liars is ______.</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 26,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>Let L be the total number of liars. A truthful <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="normal">P</mi><mi mathvariant="normal">i</mi></msub></math> sees L liars among the others, so the statement is true when<math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&nbsp;</mo><mi mathvariant="normal">i</mi><mo>&nbsp;</mo><mo>&le;</mo><mo>&nbsp;</mo><mi mathvariant="normal">L</mi></math>. A liar <math xmlns="http://www.w3.org/1998/Math/MathML"><mo>&nbsp;</mo><msub><mi mathvariant="normal">P</mi><mi mathvariant="normal">i</mi></msub><mo>&nbsp;</mo></math>sees L &minus; 1 liars among the others, and the statement must be false, so <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">i</mi><mo>&nbsp;</mo><mo>&ge;</mo><mo>&nbsp;</mo><mi mathvariant="normal">L</mi></math>. Hence <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">i</mi><mo>&nbsp;</mo><mo>&lt;</mo><mo>&nbsp;</mo><mi mathvariant="normal">L</mi></math> are truthful, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">i</mi><mo>&nbsp;</mo><mo>&gt;</mo><mo>&nbsp;</mo><mi mathvariant="normal">L</mi></math> are liars, and i = L can be either. Then L = (8 &minus; L) + x with <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>x</mi><mo>&isin;</mo><mfenced open="{" close="}"><mrow><mn>0</mn><mo>,</mo><mn>1</mn></mrow></mfenced></math>, so 2L = 8 + x. Only x = 0 works, giving L = 4, with <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="normal">P</mi><mn>4</mn></msub></math> truthful. The liars are <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="normal">P</mi><mn>5</mn></msub><mo>&nbsp;</mo><mi>to</mi><mo>&nbsp;</mo><msub><mi mathvariant="normal">P</mi><mn>8</mn></msub></math>, and the sum is <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>5</mn><mo>+</mo><mn>6</mn><mo>+</mo><mn>7</mn><mo>+</mo><mn>8</mn><mo>=</mo><mn>26</mn><mo>.</mo></math></p></div>`
+        },
+        {
+            marks: 1,
+            neg: 0,
+            type: "NAT",
+            text: `<span style="display: inline;"><p>An empty tank has two inlet pipes and one drain. Pipe A alone fills it in 12 hours, pipe B alone fills it in 18 hours, and drain C alone empties a full tank in 36 hours. The three are opened one at a time in the repeating order A, B, C, each for exactly 1 hour, starting with A. The time (in hours) at which the tank first becomes full is ______.</p></span>`,
+            image: "",
+            options: [
+            ],
+            answer: 25.5,
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>In units of 1/36: A adds 3, B adds 2, C removes 1, so each 3-hour cycle nets +4. After 8 cycles (24 h), the tank holds 32/36, and the peak within the previous cycle was only 33/36, so it was not full earlier. In the next cycle, A for 1 hour gives 35/36. B then needs 1/36 at a rate of 2/36 per hour, which takes 0.5 hours. Total = 24 + 1 + 0.5 = <strong>25.5 hours</strong>.</p></div>`
+        },
+        {
+            marks: 1,
+            neg: 0.33,
+            type: "MCQ",
+            text: `<span style="display: inline;"><p>Which of the following sentences is grammatically and idiomatically correct?</p></span>`,
+            image: "",
+            options: [
+                `<p>After being warned twice, the penalty was finally imposed on the vendor.</p>`,
+                `<p>Neither the vendor's claims nor his assurances has convinced the board.</p>`,
+                `<p>Not only the supervisors but also the director were present at the audit.</p>`,
+                `<p>No sooner had the auditors arrived than the records disappeared.</p>`
+            ],
+            answer: "D",
+            solution: `<div style="background-color: #bae1c4; border: 1px solid #75c98a; border-radius: 10px; padding: 10px 15px; margin-top: 15px; color: #155724; font-family: sans-serif;"> <strong style="font-size: 16px; color: #000;">Explanation:</strong><br> <p>A has a dangling modifier, since the penalty was not the one warned. B and C break the nearer-subject rule: in B the nearer subject "assurances" is plural, so it needs "have", and in C the nearer subject "director" is singular, so it needs "was". D uses the correct "No sooner &hellip; than" construction.</p></div>`
+        }
+    ]
+});
+
+// Extra alias registrations for robust matching
+if (typeof window !== "undefined") {
+    window.testBackendIdMap = window.testBackendIdMap || {};
+    const _safeId_02 = "pw_cs_gate_flt_2___full_length_mock_test_2";
+    window.testBackendIdMap["pw-cs-gate|FLT 2 - Full Length Mock Test 2"] = _safeId_02;
+    window.testBackendIdMap["FLT 2 - Full Length Mock Test 2"] = _safeId_02;
+    window.testBackendIdMap["pw-cs-gate|FLT 02 : Full Syllabus"] = _safeId_02;
+    window.testBackendIdMap["FLT 02 : Full Syllabus"] = _safeId_02;
+    window.testBackendIdMap["FLT 2"] = _safeId_02;
+    window.testBackendIdMap["FLT 02"] = _safeId_02;
+}
