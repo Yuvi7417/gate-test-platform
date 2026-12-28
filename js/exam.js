@@ -1994,6 +1994,14 @@ function renderPlayer() {
   startPlayerTimer();
 }
 
+function formatPlayerTime(totalSecs) {
+  const safe = Math.max(0, Math.floor(totalSecs || 0));
+  const h = Math.floor(safe / 3600);
+  const m = Math.floor((safe % 3600) / 60);
+  const s = safe % 60;
+  return String(h).padStart(2, "0") + ":" + String(m).padStart(2, "0") + ":" + String(s).padStart(2, "0");
+}
+
 function startPlayerTimer() {
   if (playerTimerInterval) clearInterval(playerTimerInterval);
 
@@ -2003,9 +2011,8 @@ function startPlayerTimer() {
     return;
   }
 
-  const m0 = Math.floor(playerTimerSecs / 60), s0 = playerTimerSecs % 60;
   const timerEl0 = document.getElementById("playerTimer");
-  if (timerEl0) timerEl0.textContent = String(m0).padStart(2, "0") + ":" + String(s0).padStart(2, "0");
+  if (timerEl0) timerEl0.textContent = formatPlayerTime(playerTimerSecs);
 
   playerTimerInterval = setInterval(() => {
     playerTimerSecs--;
@@ -2020,11 +2027,9 @@ function startPlayerTimer() {
       playerSubmit();
       return;
     }
-    const m = Math.floor(playerTimerSecs / 60),
-      s = playerTimerSecs % 60;
     const timerEl = document.getElementById("playerTimer");
     if (timerEl) {
-      timerEl.textContent = String(m).padStart(2, "0") + ":" + String(s).padStart(2, "0");
+      timerEl.textContent = formatPlayerTime(playerTimerSecs);
     }
 
     // Auto-sync state every 30 seconds
@@ -2041,9 +2046,7 @@ window.openTestPauseModal = function () {
 
   if (playerTimerInterval) clearInterval(playerTimerInterval);
 
-  const m = Math.max(0, Math.floor(playerTimerSecs / 60));
-  const s = Math.max(0, playerTimerSecs % 60);
-  const timeStr = String(m).padStart(2, "0") + ":" + String(s).padStart(2, "0");
+  const timeStr = formatPlayerTime(playerTimerSecs);
 
   let answeredCount = 0;
   const totalQ = (playerQuestions && playerQuestions.length) || 10;
