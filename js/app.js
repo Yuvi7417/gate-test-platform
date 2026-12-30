@@ -10746,7 +10746,7 @@ window.CSE_66_FULL_MOCKS_SUBJECTS = [
   { id: "fm66_pyq26", name: "GATE CSE 2026 Level Mocks (12 Tests)", iconType: "text", iconVal: "📘", iconBg: "#f0fdf4", iconColor: "#15803d" },
   { id: "fm66_zeal26", name: "Zeal 2026 Full Mocks (12 Tests)", iconType: "text", iconVal: "⚡", iconBg: "#fef3c7", iconColor: "#b45309" },
   { id: "fm66_pw26", name: "Wallah GBG Full Mocks (9 Tests)", iconType: "text", iconVal: "🏆", iconBg: "#fce7f3", iconColor: "#be185d" },
-  { id: "fm66_me", name: "Made Easy Full Mocks (8 Tests)", iconType: "text", iconVal: "🎯", iconBg: "#ede9fe", iconColor: "#6d28d9" },
+  { id: "fm66_me", name: "Apex Easy Full Mocks (8 Tests)", iconType: "text", iconVal: "🎯", iconBg: "#ede9fe", iconColor: "#6d28d9" },
   { id: "fm66_zeal25", name: "Zeal 2025 Full Mocks (6 Tests)", iconType: "text", iconVal: "🔥", iconBg: "#ffedd5", iconColor: "#c2410c" },
   { id: "fm66_pw", name: "Wallah FLT Full Mocks (2 Tests)", iconType: "text", iconVal: "📝", iconBg: "#e0f2fe", iconColor: "#0369a1" },
 ];
