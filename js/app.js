@@ -10665,6 +10665,8 @@ window.initCSEFullMocksSeries = function () {
     "FST - Amit sir AIMT-2",
     "FST - Amit sir AIMT-3",
     "FST - Classes CS 2027 - AIMT 1",
+    "FST - GFG CSE AIMT - 1",
+    "FST - GFG CSE AIMT 2",
   ];
   const aimtSyllabusMap = {
     "FST - Pre - All India Mock Test 1": "C, DS, Algo, CN, OS, EM, Apti",
