@@ -500,6 +500,41 @@ window.testSeries = [
     brandLabel: "APEX AIMT MOCKS"
   },
   {
+    id: "cse-66-full-mocks",
+    code: "CSE",
+    examTag: "GATE 2027",
+    subjectTag: "Full Length Mocks",
+    title: "CSE Complete 66 Full Length Mock Test Series",
+    f: "gate",
+    lang: "English",
+    objective: "Objective",
+    tests: 66,
+    startDate: "2026-03-01",
+    endDate: "2027-02-15",
+    session: "2026-2027",
+    desc: "Complete bundle of 66 GATE CSE Full Length Mock Tests (65 Questions, 180 Minutes each) aggregating Basic, Mock, Advance, GBG, FLT & FST series.",
+    features: [
+      "66 Full Length CSE Mock Tests (65 Qs each)",
+      "180-Min Real GATE Exam Simulation",
+      "Basic, Mock & Advance Level Coverage",
+      "Detailed Step-by-Step Solutions",
+      "All-India Rank & Score Analysis",
+    ],
+    batches: [
+      {
+        name: "Batch 1",
+        start: "March 01, 2026",
+        time: "12:00 AM – 11:59 PM",
+        selected: true,
+      },
+    ],
+    schedule: [],
+    oldPrice: "₹999",
+    price: "₹149",
+    basePrice: 149,
+    brandLabel: "APEX FULL MOCKS"
+  },
+  {
     id: "weekly-cs-gate-2027",
     code: "CSE",
     learnTag: "GO WEEKLY QUIZ CSE",
@@ -1394,7 +1429,7 @@ function openDetail(id, pushHistory = true) {
     .join("");
 
   const dSchedule = document.getElementById("dSchedule");
-  if (id === "cse-gate-2027" || id === "cs-gate-pyq" || id === "ee-gate-pyq-2027" || id === "ee-gate-ace-2026" || id === "pw-cs-gate-2026" || id === "pw-cs-gate" || id === "neet-ug-practice" || id === "cse-dpp-2027" || id === "cse-full-mocks" || id === "cs-gate-zeal-2026" || id === "cs-gate-zeal-2025") {
+  if (id === "cse-gate-2027" || id === "cs-gate-pyq" || id === "ee-gate-pyq-2027" || id === "ee-gate-ace-2026" || id === "pw-cs-gate-2026" || id === "pw-cs-gate" || id === "neet-ug-practice" || id === "cse-dpp-2027" || id === "cse-full-mocks" || id === "cse-66-full-mocks" || id === "cs-gate-zeal-2026" || id === "cs-gate-zeal-2025") {
     const enrolled = (window.isEnrolledSeries && window.isEnrolledSeries(id)) || false;
     if (dSchedule) {
       dSchedule.classList.add("pyq-full-width");
@@ -9345,6 +9380,13 @@ window.renderPYQAccordion = function (isEnrolled = true, statusFilter = "all", s
     (window.CSE_FULL_MOCKS_TESTS || []).forEach(t => {
       registeredMap.set(t.name, { ...t });
     });
+  } else if (seriesId === "cse-66-full-mocks") {
+    if (typeof window.initCSE66FullMocksSeries === "function") {
+      window.initCSE66FullMocksSeries();
+    }
+    (window.CSE_66_FULL_MOCKS_TESTS || []).forEach(t => {
+      registeredMap.set(t.name, { ...t });
+    });
   }
 
   // 2. Tests from apexTestRegistry
@@ -9446,10 +9488,12 @@ window.renderPYQAccordion = function (isEnrolled = true, statusFilter = "all", s
 
   const rawTargetSubjects = (seriesId === "cse-full-mocks")
     ? (window.CSE_FULL_MOCKS_SUBJECTS || [])
-    : (seriesId === "neet-ug-practice")
-      ? (window.NEET_SUBJECTS || [])
-      : ((seriesId === "ee-gate-pyq-2027" || seriesId === "ee-gate-ace-2026") ? (window.PYQ_EE_SUBJECTS || []) : (window.PYQ_CS_SUBJECTS || []));
-  let targetSubjects = (seriesId === "cse-gate-2027" || seriesId === "neet-ug-practice" || seriesId === "cse-full-mocks")
+    : (seriesId === "cse-66-full-mocks")
+      ? (window.CSE_66_FULL_MOCKS_SUBJECTS || [])
+      : (seriesId === "neet-ug-practice")
+        ? (window.NEET_SUBJECTS || [])
+        : ((seriesId === "ee-gate-pyq-2027" || seriesId === "ee-gate-ace-2026") ? (window.PYQ_EE_SUBJECTS || []) : (window.PYQ_CS_SUBJECTS || []));
+  let targetSubjects = (seriesId === "cse-gate-2027" || seriesId === "neet-ug-practice" || seriesId === "cse-full-mocks" || seriesId === "cse-66-full-mocks")
     ? rawTargetSubjects
     : rawTargetSubjects.filter(s => s.id !== "isro" && s.id !== "gate_pyq");
 
@@ -10694,21 +10738,115 @@ window.initCSEFullMocksSeries = function () {
   }
 };
 
+/* ==========================================================================
+   CSE Complete 66 Full Length Mock Test Series (Non-AIMT, Non-PYQ)
+   ========================================================================== */
+window.CSE_66_FULL_MOCKS_SUBJECTS = [
+  { id: "fm66_go", name: "Apex Classes Full Mocks (17 Tests)", iconType: "text", iconVal: "🚀", iconBg: "#eff6ff", iconColor: "#1d4ed8" },
+  { id: "fm66_pyq26", name: "GATE CSE 2026 Level Mocks (12 Tests)", iconType: "text", iconVal: "📘", iconBg: "#f0fdf4", iconColor: "#15803d" },
+  { id: "fm66_zeal26", name: "Zeal 2026 Full Mocks (12 Tests)", iconType: "text", iconVal: "⚡", iconBg: "#fef3c7", iconColor: "#b45309" },
+  { id: "fm66_pw26", name: "Wallah GBG Full Mocks (9 Tests)", iconType: "text", iconVal: "🏆", iconBg: "#fce7f3", iconColor: "#be185d" },
+  { id: "fm66_me", name: "Made Easy Full Mocks (8 Tests)", iconType: "text", iconVal: "🎯", iconBg: "#ede9fe", iconColor: "#6d28d9" },
+  { id: "fm66_zeal25", name: "Zeal 2025 Full Mocks (6 Tests)", iconType: "text", iconVal: "🔥", iconBg: "#ffedd5", iconColor: "#c2410c" },
+  { id: "fm66_pw", name: "Wallah FLT Full Mocks (2 Tests)", iconType: "text", iconVal: "📝", iconBg: "#e0f2fe", iconColor: "#0369a1" },
+];
+
+window.CSE_66_FULL_MOCKS_TESTS = [];
+let _cse66FullMocksInitLen = -1;
+
+window.initCSE66FullMocksSeries = function () {
+  const reg = Array.isArray(window.apexTestRegistry) ? window.apexTestRegistry : [];
+  if (_cse66FullMocksInitLen === reg.length && window.CSE_66_FULL_MOCKS_TESTS.length > 0) {
+    return;
+  }
+  _cse66FullMocksInitLen = reg.length;
+
+  const collected = [];
+  const seenKeys = new Set();
+  window.testMap = window.testMap || {};
+  window.testBackendIdMap = window.testBackendIdMap || {};
+
+  function addFullMock(item, subjectId, order, displayName) {
+    const finalName = displayName || item.name;
+    const dedupKey = item.series + "|" + finalName;
+    if (!item || !finalName || seenKeys.has(dedupKey)) return;
+    seenKeys.add(dedupKey);
+
+    const safeId = ("cse_66_full_mocks_" + item.series + "_" + finalName).toLowerCase().replace(/[^a-z0-9]/g, "_");
+    if (Array.isArray(item.questions) && item.questions.length > 0) {
+      window.testMap[safeId] = item.questions;
+    }
+    window.testBackendIdMap["cse-66-full-mocks|" + finalName] = safeId;
+
+    collected.push({
+      series: "cse-66-full-mocks",
+      name: finalName,
+      date: item.date || "Available Now",
+      subject: subjectId,
+      order: order,
+      testLabel: finalName,
+      testType: "Full Length",
+      bracket: "Complete GATE CSE Syllabus",
+      duration: item.duration || "180 Min",
+      totalMarks: item.totalMarks || 100,
+      topicsCovered: item.topicsCovered || "Complete GATE CSE Syllabus",
+      questions: item.questions,
+      questionCount: item.questionCount || (Array.isArray(item.questions) ? item.questions.length : 65),
+      isFree: false,
+    });
+  }
+
+  let orderIdx = 1;
+  const groups = [
+    { series: "cs-gate-classes", subjectId: "fm66_go", match: (n) => /^FST - Mock test-\d+$/i.test(n) },
+    { series: "cse-gate-2026-pyq", subjectId: "fm66_pyq26", match: (n) => /^FST - (Basic|Mock|Advance) Level Test-\d+$/i.test(n) },
+    { series: "cs-gate-zeal-2026", subjectId: "fm66_zeal26", match: (n) => /^FST - Mock - \d+$/i.test(n), prefix: "Zeal 2026 | " },
+    { series: "pw-cs-gate-2026", subjectId: "fm66_pw26", match: (n) => /^GBG \d+ - Full Length Mock Test \d+$/i.test(n) },
+    { series: "cs-gate-pyq", subjectId: "fm66_me", match: (n) => /^FST \d+ - Full Syllabus Test/i.test(n) },
+    { series: "cs-gate-zeal-2025", subjectId: "fm66_zeal25", match: (n) => /^FST - Mock - \d+$/i.test(n), prefix: "Zeal 2025 | " },
+    { series: "pw-cs-gate", subjectId: "fm66_pw", match: (n) => /^FLT \d+ - Full Length Mock Test \d+$/i.test(n) },
+  ];
+
+  groups.forEach((g) => {
+    reg.forEach((t) => {
+      if (
+        t &&
+        t.series === g.series &&
+        t.name &&
+        g.match(t.name) &&
+        Array.isArray(t.questions) &&
+        t.questions.length > 0
+      ) {
+        addFullMock(t, g.subjectId, orderIdx++, g.prefix ? g.prefix + t.name : t.name);
+      }
+    });
+  });
+
+  window.CSE_66_FULL_MOCKS_TESTS = collected;
+  const seriesObj = (window.testSeries || []).find((s) => s.id === "cse-66-full-mocks");
+  if (seriesObj && collected.length > 0) {
+    seriesObj.tests = collected.length;
+  }
+};
+
 document.addEventListener("DOMContentLoaded", () => {
   if (typeof window.initCSEFullMocksSeries === "function") {
     window.initCSEFullMocksSeries();
-    if (typeof renderTS === "function") {
-      const activeTab = document.querySelector("#filterTabsList .tab.active");
-      const activeF = activeTab ? activeTab.dataset.f : "all";
-      const searchEl = document.getElementById("tsSearch");
-      renderTS(activeF, searchEl ? searchEl.value : "");
-    }
-    if (
-      typeof currentDetailId !== "undefined" &&
-      currentDetailId === "cse-full-mocks" &&
-      typeof openDetail === "function"
-    ) {
-      openDetail("cse-full-mocks", false);
-    }
+  }
+  if (typeof window.initCSE66FullMocksSeries === "function") {
+    window.initCSE66FullMocksSeries();
+  }
+  if (typeof renderTS === "function") {
+    const activeTab = document.querySelector("#filterTabsList .tab.active");
+    const activeF = activeTab ? activeTab.dataset.f : "all";
+    const searchEl = document.getElementById("tsSearch");
+    renderTS(activeF, searchEl ? searchEl.value : "");
+  }
+  if (
+    typeof currentDetailId !== "undefined" &&
+    (currentDetailId === "cse-full-mocks" || currentDetailId === "cse-66-full-mocks") &&
+    typeof openDetail === "function"
+  ) {
+    openDetail(currentDetailId, false);
   }
 });
