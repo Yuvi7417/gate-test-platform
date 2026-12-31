@@ -3171,14 +3171,14 @@ function openPastResult(testName, seriesId) {
     }
 
     const qCount = result.answers ? Object.keys(result.answers).length : 0;
-    const testDef = findTestDefinition(testName, effectiveSeriesId, result.maxScore, qCount);
-    if (testDef && testDef.questions) {
-      playerQuestions = testDef.questions;
+    const matchedKey = (typeof findMatchingTest === 'function' ? (findMatchingTest(testName, effectiveSeriesId) || (result && findMatchingTest(result.testName, effectiveSeriesId))) : null);
+    const matchedBackendId = (matchedKey && window.testBackendIdMap) ? window.testBackendIdMap[matchedKey] : null;
+    if (matchedBackendId && window.testMap && window.testMap[matchedBackendId]) {
+      playerQuestions = window.testMap[matchedBackendId];
     } else {
-      const testKey = (typeof findMatchingTest === 'function' ? (findMatchingTest(testName, effectiveSeriesId) || (result && findMatchingTest(result.testName, effectiveSeriesId))) : null);
-      const backendId = (testKey && window.testBackendIdMap) ? window.testBackendIdMap[testKey] : null;
-      if (backendId && window.testMap && window.testMap[backendId]) {
-        playerQuestions = window.testMap[backendId];
+      const testDef = findTestDefinition(testName, effectiveSeriesId, result.maxScore, qCount);
+      if (testDef && testDef.questions) {
+        playerQuestions = testDef.questions;
       }
     }
 
@@ -3266,23 +3266,23 @@ function openSolutionMode(testName, seriesId) {
   }
 
   const qCount = result.answers ? Object.keys(result.answers).length : 0;
-  const testDef = findTestDefinition(cleanName, effectiveSeriesId, result.maxScore, qCount);
-
-  if (testDef && testDef.questions && testDef.questions.length > 0) {
-    closeResult();
-    startPlayer(cleanName, testDef.questions, true);
-    solutionMode = true;
-    playerState = result.answers;
-    renderPlayer();
-    return;
-  }
-
   const testKey = (typeof findMatchingTest === 'function' ? (findMatchingTest(cleanName, effectiveSeriesId) || (result.testName && findMatchingTest(result.testName, effectiveSeriesId))) : null);
   const backendTestId = (testKey && window.testBackendIdMap) ? window.testBackendIdMap[testKey] : null;
 
   if (backendTestId && window.testMap && window.testMap[backendTestId]) {
     closeResult();
     startPlayer(cleanName, window.testMap[backendTestId], true);
+    solutionMode = true;
+    playerState = result.answers;
+    renderPlayer();
+    return;
+  }
+
+  const testDef = findTestDefinition(cleanName, effectiveSeriesId, result.maxScore, qCount);
+
+  if (testDef && testDef.questions && testDef.questions.length > 0) {
+    closeResult();
+    startPlayer(cleanName, testDef.questions, true);
     solutionMode = true;
     playerState = result.answers;
     renderPlayer();
