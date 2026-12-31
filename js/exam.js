@@ -1994,6 +1994,17 @@ function renderPlayer() {
   startPlayerTimer();
 }
 
+function formatDurationHMS(totalSecs, compact) {
+  const safe = Math.max(0, Math.floor(totalSecs || 0));
+  const h = Math.floor(safe / 3600);
+  const m = Math.floor((safe % 3600) / 60);
+  const s = safe % 60;
+  if (compact) {
+    return `${h}h ${String(m).padStart(2, "0")}m ${String(s).padStart(2, "0")}s`;
+  }
+  return `${h} hr ${String(m).padStart(2, "0")} min ${String(s).padStart(2, "0")} sec`;
+}
+
 function formatPlayerTime(totalSecs) {
   const safe = Math.max(0, Math.floor(totalSecs || 0));
   const h = Math.floor(safe / 3600);
@@ -3769,9 +3780,11 @@ function renderTopperComparison(r, avgScore, avgAcc, highestScore, topperObj, to
     topperAcc = myAcc;
   }
 
-  let topperTime = (r.tMin || 0) + 'm ' + (r.tSec || 0) + 's';
+  const myTotalSecs = (r.timeTakenSecs != null) ? r.timeTakenSecs : ((r.tMin || 0) * 60 + (r.tSec || 0));
+  const myTimeStr = formatDurationHMS(myTotalSecs, true);
+  let topperTime = myTimeStr;
   if (topperObj && topperObj.timeTakenSecs) {
-    topperTime = `${Math.floor(topperObj.timeTakenSecs / 60)}m ${topperObj.timeTakenSecs % 60}s`;
+    topperTime = formatDurationHMS(topperObj.timeTakenSecs, true);
   }
 
   const topperAttempted = topperObj && (topperObj.correctCount || topperObj.wrongCount)
@@ -3779,7 +3792,7 @@ function renderTopperComparison(r, avgScore, avgAcc, highestScore, topperObj, to
     : qLen;
 
   const avgAttempted = Math.round(qLen * 0.7);
-  const avgTime = `${Math.max(1, Math.round(qLen * 1.5))}m 00s`;
+  const avgTime = formatDurationHMS(Math.max(1, Math.round(qLen * 1.5)) * 60, true);
   const topperNeg = (topperScore >= (r.maxScore || 100) * 0.9) ? 0 : 0.66;
 
   el.innerHTML = `
@@ -3828,7 +3841,7 @@ function renderTopperComparison(r, avgScore, avgAcc, highestScore, topperObj, to
           </tr>
           <tr>
             <td>Time Taken</td>
-            <td>${r.tMin}m ${r.tSec}s</td>
+            <td>${myTimeStr}</td>
             <td>${avgTime}</td>
             <td>${topperTime}</td>
           </tr>
@@ -4399,7 +4412,8 @@ async function showResultPage(explicitTestName) {
     ? Math.round((c / attemptedTotal) * 1000) / 10
     : 0;
   document.getElementById("statAccuracy").textContent = accuracy + "%";
-  document.getElementById("statTime").textContent = r.tMin + " min " + r.tSec + " sec";
+  const statTotalSecs = (r.timeTakenSecs != null) ? r.timeTakenSecs : ((r.tMin || 0) * 60 + (r.tSec || 0));
+  document.getElementById("statTime").textContent = formatDurationHMS(statTotalSecs, false);
 
   let avgScore = r.score;
   let highestScore = r.score;
