@@ -797,6 +797,7 @@ app.get('/api/test-stats/:testName', async (req, res) => {
           _id: null,
           avgScore: { $avg: "$score" },
           highestScore: { $max: "$score" },
+          avgTimeTakenSecs: { $avg: "$timeTakenSecs" },
           totalCorrect: { $sum: "$correctCount" },
           totalWrong: { $sum: "$wrongCount" },
           totalStudents: { $sum: 1 }
@@ -808,9 +809,10 @@ app.get('/api/test-stats/:testName', async (req, res) => {
       return res.json({ success: true, stats: null });
     }
 
-    const { avgScore, highestScore, totalCorrect, totalWrong, totalStudents } = stats[0];
+    const { avgScore, highestScore, avgTimeTakenSecs, totalCorrect, totalWrong, totalStudents } = stats[0];
     const totalAttempted = totalCorrect + totalWrong;
     const avgAccuracy = totalAttempted > 0 ? (totalCorrect / totalAttempted) * 100 : 0;
+    const avgAttempted = totalStudents > 0 ? Math.round((totalAttempted / totalStudents) * 10) / 10 : 0;
 
     res.json({
       success: true,
@@ -818,6 +820,8 @@ app.get('/api/test-stats/:testName', async (req, res) => {
         avgScore: Math.round(avgScore * 100) / 100,
         highestScore: Math.round(highestScore * 100) / 100,
         avgAccuracy: Math.round(avgAccuracy * 100) / 100,
+        avgAttempted,
+        avgTimeTakenSecs: Math.round(avgTimeTakenSecs || 0),
         totalStudents
       }
     });

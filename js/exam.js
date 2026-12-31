@@ -3773,27 +3773,46 @@ function renderTopperComparison(r, avgScore, avgAcc, highestScore, topperObj, to
     ? Math.round((myC / myAttempted) * 1000) / 10
     : 0;
 
-  let topperAcc = 94;
-  if (topperObj && topperObj.correctCount && topperObj.wrongCount) {
-    topperAcc = Math.round((topperObj.correctCount / (topperObj.correctCount + topperObj.wrongCount)) * 100);
-  } else if (topperScore === r.score && myAcc > 0) {
-    topperAcc = myAcc;
-  }
-
   const myTotalSecs = (r.timeTakenSecs != null) ? r.timeTakenSecs : ((r.tMin || 0) * 60 + (r.tSec || 0));
   const myTimeStr = formatDurationHMS(myTotalSecs, true);
+  const gStats = window.__latestGlobalStats || {};
+  const isSingleAspirant = (totalStudents || 1) <= 1;
+
+  let topperAcc = myAcc;
+  if (!isSingleAspirant) {
+    if (topperObj && (topperObj.correctCount || topperObj.wrongCount)) {
+      const tTot = (topperObj.correctCount || 0) + (topperObj.wrongCount || 0);
+      topperAcc = tTot > 0 ? Math.round(((topperObj.correctCount || 0) / tTot) * 1000) / 10 : myAcc;
+    } else if (topperScore === r.score && myAcc > 0) {
+      topperAcc = myAcc;
+    } else {
+      topperAcc = 94;
+    }
+  }
+
   let topperTime = myTimeStr;
-  if (topperObj && topperObj.timeTakenSecs) {
+  if (!isSingleAspirant && topperObj && topperObj.timeTakenSecs) {
     topperTime = formatDurationHMS(topperObj.timeTakenSecs, true);
   }
 
-  const topperAttempted = topperObj && (topperObj.correctCount || topperObj.wrongCount)
-    ? (topperObj.correctCount + topperObj.wrongCount)
-    : qLen;
+  const topperAttempted = isSingleAspirant
+    ? myAttempted
+    : (topperObj && (topperObj.correctCount || topperObj.wrongCount)
+      ? ((topperObj.correctCount || 0) + (topperObj.wrongCount || 0))
+      : myAttempted);
 
-  const avgAttempted = Math.round(qLen * 0.7);
-  const avgTime = formatDurationHMS(Math.max(1, Math.round(qLen * 1.5)) * 60, true);
-  const topperNeg = (topperScore >= (r.maxScore || 100) * 0.9) ? 0 : 0.66;
+  const avgAttemptedVal = isSingleAspirant
+    ? `${myAttempted} / ${qLen}`
+    : (gStats.avgAttempted != null ? `${Math.round(gStats.avgAttempted)} / ${qLen}` : `${myAttempted} / ${qLen}`);
+  const avgTime = isSingleAspirant
+    ? myTimeStr
+    : (gStats.avgTimeTakenSecs ? formatDurationHMS(gStats.avgTimeTakenSecs, true) : myTimeStr);
+  const avgMarksLostStr = isSingleAspirant ? `-${(totalLostNeg || 0).toFixed(2)}` : "—";
+  const topperNeg = isSingleAspirant
+    ? (totalLostNeg || 0)
+    : (topperObj && topperObj.wrongCount != null
+      ? Math.round(topperObj.wrongCount * 0.5 * 100) / 100
+      : (topperScore === r.score ? (totalLostNeg || 0) : 0));
 
   el.innerHTML = `
     <div class="adv-card">
@@ -3830,13 +3849,13 @@ function renderTopperComparison(r, avgScore, avgAcc, highestScore, topperObj, to
           <tr>
             <td>Attempted</td>
             <td>${myAttempted} / ${qLen}</td>
-            <td>~${avgAttempted}</td>
+            <td>${avgAttemptedVal}</td>
             <td style="color: #16a34a;">${topperAttempted} / ${qLen}</td>
           </tr>
           <tr>
             <td>Marks Lost</td>
             <td style="color: #ef4444;">-${(totalLostNeg || 0).toFixed(2)}</td>
-            <td style="color: #ef4444;">-${((totalLostNeg || 0) * 1.15).toFixed(2)}</td>
+            <td style="color: #ef4444;">${avgMarksLostStr}</td>
             <td style="color: #16a34a;">-${topperNeg.toFixed(2)}</td>
           </tr>
           <tr>
@@ -4586,6 +4605,7 @@ function getSubjectIcon(name) {
     const res = await fetch(statsUrl);
     const data = await res.json();
     if (data.success && data.stats) {
+      window.__latestGlobalStats = data.stats;
       avgScore = data.stats.avgScore;
       highestScore = data.stats.highestScore;
       avgAcc = data.stats.avgAccuracy;
