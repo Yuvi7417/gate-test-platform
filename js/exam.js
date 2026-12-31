@@ -1752,6 +1752,24 @@ async function fetchCloudBookmarks() {
   } catch (err) { console.error(err); }
 }
 
+function parseNatRange(ans) {
+  if (Array.isArray(ans)) {
+    const a = Number(ans[0]);
+    const b = ans[1] !== undefined ? Number(ans[1]) : a;
+    if (!isNaN(a) && !isNaN(b)) return [Math.min(a, b), Math.max(a, b)];
+    return [0, 0];
+  }
+  const s = String(ans ?? "").trim();
+  const rangeMatch = s.match(/^\s*(-?\d+(?:\.\d+)?)\s*(?:to|:|-)\s*(-?\d+(?:\.\d+)?)\s*$/i);
+  if (rangeMatch) {
+    const a = parseFloat(rangeMatch[1]);
+    const b = parseFloat(rangeMatch[2]);
+    if (!isNaN(a) && !isNaN(b)) return [Math.min(a, b), Math.max(a, b)];
+  }
+  const n = parseFloat(s);
+  return isNaN(n) ? [0, 0] : [n, n];
+}
+
 async function startPlayer(testName, fetchedQuestions, isSolution) {
   solutionMode = !!isSolution;
   examTabSwitchCount = 0;
@@ -1761,15 +1779,7 @@ async function startPlayer(testName, fetchedQuestions, isSolution) {
       if (q.isMTA || q.answer === "N/A") {
         q.correct = "N/A";
       } else if (q.type === "NAT") {
-        if (Array.isArray(q.answer)) {
-          q.correct = q.answer.map(Number);
-        } else if (typeof q.answer === "string" && /\s*(?:to|-)\s*/i.test(q.answer.trim()) && !/^-?\d+(?:\.\d+)?$/.test(q.answer.trim())) {
-          const parts = q.answer.trim().split(/\s*(?:to|-)\s*/i).map(Number);
-          q.correct = parts.length >= 2 && !isNaN(parts[0]) && !isNaN(parts[1]) ? [parts[0], parts[1]] : [parseFloat(q.answer), parseFloat(q.answer)];
-        } else {
-          const n = parseFloat(q.answer);
-          q.correct = isNaN(n) ? [0, 0] : [n, n];
-        }
+        q.correct = parseNatRange(q.answer);
       } else {
         const toIdx = (v) => {
           if (typeof v === "number") return v;
@@ -2284,7 +2294,7 @@ function renderPlayerQuestion(i) {
     const displayVal =
       st.answer !== null && st.answer !== undefined ? st.answer : "";
     if (solutionMode) {
-      const correctRange = q.correct ? `${q.correct[0]} to ${q.correct[1] || q.correct[0]}` : 'N/A';
+      const correctRange = q.correct ? `${q.correct[0]} to ${q.correct[1] !== undefined ? q.correct[1] : q.correct[0]}` : 'N/A';
       optsWrap.innerHTML = `
         <div class="player-nat-wrap">
           <div style="font-weight:bold; margin-bottom: 10px;">Your Answer: <span style="color:var(--gray-9);">${displayVal || "Not Attempted"}</span></div>
@@ -2898,16 +2908,9 @@ function confirmSubmit() {
         score -= q.neg;
       }
     } else if (q.type === "NAT") {
-      const val = parseFloat(given);
+      const val = parseFloat(String(given).trim());
       const correctVal = q.correct !== undefined ? q.correct : q.answer;
-      let cMin, cMax;
-      if (Array.isArray(correctVal)) {
-        cMin = correctVal[0];
-        cMax = correctVal[1] !== undefined ? correctVal[1] : correctVal[0];
-      } else {
-        cMin = parseFloat(correctVal);
-        cMax = cMin;
-      }
+      const [cMin, cMax] = parseNatRange(correctVal);
       if (!isNaN(val) && cMin !== undefined && val >= cMin && val <= cMax) {
         isCorrect = true;
         correctCount++;
