@@ -2064,6 +2064,10 @@ window.PYQ_TOPIC_MAP = {
   "Cache Memory-IV": "Multi-Level Cache, Miss Penalty & Memory Stall Cycles",
   "Cache Memory-V": "Cache Performance, Compulsory/Capacity/Conflict Misses",
   "Cache Memory-VI": "Cache Mapping, Tag Directory Size & PYQ Mixed",
+  "Pipeline Processor-I": "Pipeline Stages, Speedup, Throughput & Clock Cycle Time",
+  "Pipeline Processor-II": "Data Hazards, Operand Forwarding & Stall Cycles",
+  "Pipeline Processor-III": "Control Hazards, Branch Penalty & Delayed Branching",
+  "Pipeline Processor-IV": "Structural Hazards, CPI & Mixed Pipeline PYQs",
 
   "Computer network-1": "Concept of Layering, OSI & TCP/IP, Flow & Error Control",
   "Computer network-2": "Routing Algorithms, IP Addressing, IPv4/IPv6, TCP/UDP, Sockets",
