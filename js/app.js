@@ -2068,6 +2068,9 @@ window.PYQ_TOPIC_MAP = {
   "Pipeline Processor-II": "Data Hazards, Operand Forwarding & Stall Cycles",
   "Pipeline Processor-III": "Control Hazards, Branch Penalty & Delayed Branching",
   "Pipeline Processor-IV": "Structural Hazards, CPI & Mixed Pipeline PYQs",
+  "Secondary Storage-I": "Magnetic Disk Geometry, Seek Time & Rotational Latency",
+  "Secondary Storage-II": "DMA, Interrupts, Programmed I/O & Data Transfer Rate",
+  "Secondary Storage-III": "Disk Bandwidth, Raid & Secondary Storage PYQs",
 
   "Computer network-1": "Concept of Layering, OSI & TCP/IP, Flow & Error Control",
   "Computer network-2": "Routing Algorithms, IP Addressing, IPv4/IPv6, TCP/UDP, Sockets",
