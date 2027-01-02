@@ -2058,6 +2058,12 @@ window.PYQ_TOPIC_MAP = {
   "computer organization and architecture-1": "Machine Instructions, Addressing Modes, ALU, Data Path",
   "computer organization and architecture-2": "Instruction Pipelining, Cache Memory, Virtual Memory, I/O",
   "Computer organization and architecture": "Complete COA Syllabus",
+  "Cache Memory-I": "Direct Mapping, Tag/Index/Offset Bits & Cache Hit/Miss",
+  "Cache Memory-II": "Set-Associative Mapping, AMAT & Cache Size Calculations",
+  "Cache Memory-III": "Write Policies (Write-Through, Write-Back) & Replacement",
+  "Cache Memory-IV": "Multi-Level Cache, Miss Penalty & Memory Stall Cycles",
+  "Cache Memory-V": "Cache Performance, Compulsory/Capacity/Conflict Misses",
+  "Cache Memory-VI": "Cache Mapping, Tag Directory Size & PYQ Mixed",
 
   "Computer network-1": "Concept of Layering, OSI & TCP/IP, Flow & Error Control",
   "Computer network-2": "Routing Algorithms, IP Addressing, IPv4/IPv6, TCP/UDP, Sockets",
