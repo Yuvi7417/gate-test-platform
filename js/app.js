@@ -10708,6 +10708,8 @@ window.initCSEFullMocksSeries = function () {
     "FST - Amit sir AIMT-1",
     "FST - Amit sir AIMT-2",
     "FST - Amit sir AIMT-3",
+    "FST - Amit sir AIMT-4",
+    "FST - Amit sir AIMT-5",
     "FST - Classes CS 2027 - AIMT 1",
     "FST - GFG CSE AIMT - 1",
     "FST - GFG CSE AIMT 2",
